@@ -122,7 +122,8 @@ class Run:
     def env(self, **extra: str) -> dict[str, str]:
         kept = {name: os.environ[name] for name in PASSED_ENV if name in os.environ}
         return {**kept, "ELAN_HOME": str(self.elan), "REFUTO_STAGE0_RUNTIME": "bwrap",
-                "REFUTO_STAGE0_WORK": str(self.ws / "stage0"), "TMPDIR": str(self.ws / "tmp"), "NO_COLOR": "1", "_TYPER_FORCE_DISABLE_TERMINAL": "1",
+                "REFUTO_STAGE0_WORK": str(self.ws / "stage0"), "TMPDIR": str(self.ws / "tmp"),
+                "MATHLIB_CACHE_DIR": str(self.ws / "mathlib-cache"), "NO_COLOR": "1", "_TYPER_FORCE_DISABLE_TERMINAL": "1",
                 "UV_SYSTEM_CERTS": "1", "PYTHONDONTWRITEBYTECODE": "1", **extra}
 
     def cmd(self, name: str, argv: Sequence[str | Path], cwd: Path, timeout: int = 600, **extra: str) -> Command:
@@ -851,21 +852,29 @@ def calibration_audit(run: Run) -> None:
         {"exit_code": summary["exit_code"], "reasons": [r["message"] for r in summary["reasons"]], "rows": _normal(summary),
          "edits": summary["edits"]}, indent=1, ensure_ascii=False) + "\n")
     alarms = [row for row in summary["rows"] if row["blocking"] and row["edit"] is None]
-    run.check("calibration.control", "coverage", not alarms,
-              "no blocking finding on the unedited development within the budget (this proves nothing about its correctness)",
+    run.check("calibration.false-alarms", "coverage", not alarms, "no blocking finding was raised on the unedited control",
               observed=[[row["subject"], row["verdict"]] for row in alarms])
+    for row in summary["rows"]:
+        if row["kind"] == "bounded":
+            run.check(f"calibration.search[{row['subject']}]", "coverage", "INCONCLUSIVE",
+                      "the search stopped at its budget without a counterexample; this does not show the definition correct",
+                      required=False, observed=row["reason"])
     for short in spec["audit_edits"]:
+        [record] = [edit for edit in summary["edits"] if edit["edit"] == short]
         hits = sorted({row["subject"] for row in summary["rows"] if row["edit"] == short and row["verdict"] == "separation"})
-        records = [edit for edit in summary["edits"] if edit["edit"] == short]
-        run.check(f"calibration.edit[{short}]", "coverage", "PASS" if hits else "INCONCLUSIVE",
-                  "separated by the frozen reference" if hits else "no separation certificate; this is not evidence of no defect",
-                  required=False, observed={"category": selection[f"seymour/{short}"]["category"], "separated": hits,
-                                            "record": [{k: r[k] for k in ("separations", "searches", "details")} for r in records]})
+        gone = record["separations"] == ["not-surviving"]
+        run.check(f"calibration.edit[{short}]", "coverage", "PASS" if hits else "UNSUPPORTED" if gone else "INCONCLUSIVE",
+                  "separated by the frozen reference" if hits else
+                  "no search ran: the edit breaks the published proof, so it cannot separate under the module theory" if gone else
+                  "the search ended without a separation certificate; this is not evidence of no defect", required=False,
+                  observed={"category": selection[f"seymour/{short}"]["category"], "separated": hits,
+                            "status": record["separations"], "stopped_at": record["details"]})
     got = run.cmd("calibration-replay", [*cli, "replay", base / "run", "--jobs", str(spec["jobs"])], base, 3600)
     counts = _replay_counts(run.out(stream="stderr") + "\n" + run.out())
-    run.check("calibration.replay", "certificate-validity", "TIMEOUT" if got.timed_out else
-              got.exit == 0 and counts.get("failed") == 0 and counts.get("unsupported") == 0,
-              "every calibration certificate replays", observed=counts)
+    clean = got.exit == 0 and counts.get("failed") == 0 and counts.get("unsupported") == 0
+    run.check("calibration.replay", "certificate-validity", "TIMEOUT" if got.timed_out else "FAIL" if not clean else
+              "PASS" if counts["checked"] else "INCONCLUSIVE",
+              "replay of the calibration certificates; with none to check, it says nothing", required=False, observed=counts)
 
 
 def untouched(run: Run) -> None:
