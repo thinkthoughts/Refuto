@@ -1,0 +1,5 @@
+{"references": [
+  {"upstream": "openai-math", "solution_module": "OAI.Combinatorics.SecondNeighborhood.Main",
+   "theorem": "OAI.SeymourSecondNeighborhood.exists_goodVertex", "oracle": "Seymour.lean",
+   "manuscript_locator": "introduction (Errata developments/seymour.toml claim)"}
+]}

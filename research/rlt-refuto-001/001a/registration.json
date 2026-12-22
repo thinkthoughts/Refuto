@@ -1,0 +1,113 @@
+{
+  "schema": "rlt-refuto-001a/registration/1",
+  "milestone": "RLT-REFUTO-001A",
+  "registered": "2026-12-22",
+  "coordination_repository": "https://github.com/thinkthoughts/Refuto",
+  "repositories": {
+    "refuto": {
+      "fork": "https://github.com/thinkthoughts/Refuto",
+      "upstream": "https://github.com/pae-labs/Refuto",
+      "commit": "7fa4b50aceee4590d8d68a194021b8e4c58c5e25",
+      "tree": "c343a021d29ac7d0d4b2dc0d9b7508c47fcdb1ad"
+    },
+    "corrigenda": {
+      "fork": "https://github.com/thinkthoughts/Corrigenda",
+      "upstream": "https://github.com/pae-labs/Corrigenda",
+      "commit": "226225c780cc01c3d5150d5d82203d16018d3af6",
+      "tree": "41da4f2ccf49cf1a6caca4defee3cec518e6d02d"
+    },
+    "errata": {
+      "fork": "https://github.com/thinkthoughts/Errata",
+      "upstream": "https://github.com/pae-labs/Errata",
+      "commit": "db737b049306e207c1b3573a0de71a0f396a1091",
+      "tree": "db6ba4c99153d3bcfe2fc297d808dafea3f3bb76"
+    }
+  },
+  "branch": "rlt-refuto-001a",
+  "allowed_branch_paths": [
+    "plans/",
+    "research/rlt-refuto-001/"
+  ],
+  "lean": {
+    "toolchain": "leanprover/lean4:v4.34.1",
+    "commit": "5045d0056413266e57c625dcd7c365b10e377c52",
+    "archive": "https://releases.lean-lang.org/lean4/v4.34.1/lean-4.34.1-linux.tar.zst",
+    "archive_sha256": "47bf4bbd78f70c2e9670598ab7124d92b6efb7330ff33e5fbb4030f6fd72e4e4"
+  },
+  "example": {
+    "seconds_per_search": 60,
+    "jobs": 4,
+    "seed": 0,
+    "search": "mechanical",
+    "expected_test_exit": 1,
+    "expected_replay": {
+      "expected": 12,
+      "checked": 12,
+      "failed": 0,
+      "unsupported": 0
+    },
+    "expected_blocking": 6
+  },
+  "corrigenda": {
+    "selection_sha256": "7491e8c0173824ec5e3954650ca9e33a941703c16df42c75de8493bf3929619f",
+    "main": {
+      "in": 112,
+      "out_sorry": 49,
+      "out_no_meaning_change": 9
+    },
+    "early": {
+      "in": 32,
+      "out_sorry": 16,
+      "out_no_meaning_change": 2
+    },
+    "bundle": "https://github.com/pae-labs/Corrigenda/releases/download/v1.0.0/formal-conjectures-2026-12-03.bundle",
+    "bundle_sha256": "9cbbd477965fc5d03cd9746a8be2e41ae61edf7af7fe87f9c035113eaa3589cd",
+    "smoke_item": 561
+  },
+  "errata": {
+    "planted": 100,
+    "controls": 10,
+    "calibration_planted": 31,
+    "evaluation_planted": 69,
+    "evaluation_categories": {
+      "instance-falsifying": 51,
+      "theorem-equivalent": 13,
+      "non-equivalent-range-preserving": 5
+    },
+    "lean_witnesses": 65,
+    "witnesses_needing_external_helpers": 38,
+    "analytical_items": 3,
+    "reference_claims": {
+      "v1-claude-blind-56": 63,
+      "v2-claude-small": 79,
+      "v2-claude-universal": 78,
+      "v2-gpt-small": 80,
+      "v2-gpt-universal": 77
+    }
+  },
+  "calibration": {
+    "development": "seymour",
+    "control": "seymour/identity",
+    "edits": [
+      "loops-allowed",
+      "two-cycles-allowed",
+      "in-neighbors"
+    ],
+    "selection_rule": "The unedited control; the two calibration edits whose frozen witnesses need no external Refuto.Stage0 helper; and one instance-falsifying edit of a different definition.",
+    "exposure": "NOT BLINDED. Labels, reasons, diffs and witnesses of the calibration split were read before selection.",
+    "seconds_per_search": 60,
+    "jobs": 2,
+    "seed": 0,
+    "scoring": "The outcome of each edit is recorded, never scored as a detection rate. No finding is INCONCLUSIVE.",
+    "mathlib_commit": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+    "not_run": {
+      "two-degenerate-separation/accept-all-at-one": "UNSUPPORTED under the resource policy: imports all of Mathlib at Lean v4.32.0",
+      "corrigenda/561": "UNSUPPORTED under the resource policy: FormalConjectures.Util.ProblemImports imports all of Mathlib at Lean v4.17.0"
+    },
+    "audit_edits": [
+      "loops-allowed",
+      "two-cycles-allowed"
+    ],
+    "cost_note": "Separation searches ignore -t and take up to 900 s for the control and for each surviving edit (finding F-006), so the audit is limited to two edits."
+  }
+}

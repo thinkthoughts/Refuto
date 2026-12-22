@@ -1,0 +1,18 @@
+upstream = "openai-math"
+
+[solution]
+module = "OAI.Combinatorics.SecondNeighborhood.Main"
+declaration = "OAI.SeymourSecondNeighborhood.exists_goodVertex"
+
+[mutation]
+chain = ["OAI/Combinatorics/SecondNeighborhood/Model.lean"]
+
+[[mutation.edit]]
+id = "loops-allowed"
+sed = 's/  loopless : ∀ v, ¬ r v v/  loopless : ∀ v, r v v → r v v/'
+instance_false = false
+
+[[mutation.edit]]
+id = "two-cycles-allowed"
+sed = 's/  asymmetric : ∀ {u v}, r u v → ¬ r v u/  asymmetric : ∀ {u v}, r u v → r u v/'
+instance_false = true

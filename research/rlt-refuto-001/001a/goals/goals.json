@@ -1,0 +1,18 @@
+{
+  "note": "Goal statements written by hand for RLT-REFUTO-001A from the example's source, with project definitions unfolded. They are not produced by Refuto. Each certificate must prove the matching statement when Lean compares the two.",
+  "original": [
+    {"subject": "Minimal.bounded", "verdict": "vacuous", "goal": "∀ n : Nat, n < 2 → 5 < n → False"},
+    {"subject": "Minimal.IsEven", "verdict": "always", "goal": "∀ n : Nat, n % 2 ≤ 1"},
+    {"subject": "#1 n < 2", "verdict": "suffices", "goal": "∀ n : Nat, n < 2 → n % 2 ≤ 1"},
+    {"subject": "#2 5 < n", "verdict": "suffices", "goal": "∀ n : Nat, 5 < n → n % 2 ≤ 1"},
+    {"subject": "Minimal.IsEven", "verdict": "opaque", "goal": "∀ (Q : Nat → Prop) (n : Nat), n < 2 → 5 < n → Q n"},
+    {"subject": "Reference/three_not_even", "verdict": "refuted", "goal": "¬ ¬ ((3 : Nat) % 2 ≤ 1)"},
+    {"subject": "Reference/main_contract", "verdict": "proved", "goal": "(∀ n : Nat, (n * (n + 1)) % 2 ≤ 1) ∧ (0 : Nat) ≤ 10 ∧ (1 : Nat) ≤ 10"},
+    {"subject": "Reference/main_one_admissible", "verdict": "proved", "goal": "(1 : Nat) ≤ 10 ∧ ∀ n : Nat, (n * (n + 1)) % 2 ≤ 1"},
+    {"subject": "Reference/main_weak", "verdict": "proved", "goal": "(∀ n : Nat, (n * (n + 1)) % 2 ≤ 1) ∧ (0 : Nat) ≤ 10"}
+  ],
+  "edited": [
+    {"subject": "Reference/main_contract", "verdict": "separation", "goal": "¬ ((∀ n : Nat, (n * (n + 1)) % 2 ≤ 1) ∧ (if (0 : Nat) = 1 then False else (0 : Nat) ≤ 10) ∧ (if (1 : Nat) = 1 then False else (1 : Nat) ≤ 10))"},
+    {"subject": "Reference/main_one_admissible", "verdict": "separation", "goal": "¬ ((if (1 : Nat) = 1 then False else (1 : Nat) ≤ 10) ∧ ∀ n : Nat, (n * (n + 1)) % 2 ≤ 1)"}
+  ]
+}
