@@ -1,0 +1,27 @@
+{
+  "schema": "rlt-refuto-001a/acceptance/1",
+  "milestone": "RLT-REFUTO-001A",
+  "decision": "ACCEPTED",
+  "scope": "required baseline",
+  "accepted_by": "Dan Hawkley (thinkthoughts)",
+  "accepted_on": "2026-12-22",
+  "pins": {
+    "candidate": "3155a19dd4044eac5e9605ab1c60b52a3ff4115b",
+    "refuto_evidence": "a9f1976abbc08c3ced084ebc2cce2399cf7de2df",
+    "refuto_manifest_sha256": "e7644bbce8224d855eadd7acab7ad7d62542fa077c4305ea6a1994a98848fcce",
+    "corrigenda_evidence": "1b6034f0784ba7894e0915e8b4299e7ae05d87d2",
+    "errata_evidence": "fe9e10839b012212be9f1433c278aee873f32615"
+  },
+  "vps_run": {
+    "host": "independent acceptance VPS, Ubuntu 22.04, bubblewrap 0.6.1",
+    "mode": "default, without --calibration",
+    "exit": 0,
+    "seconds": 1432,
+    "required": {"PASS": 100},
+    "not_required": {"PASS": 9, "UNSUPPORTED": 2, "FAIL": 1},
+    "not_required_fail": ["findings.F-001"],
+    "run_manifest_sha256": "d1c49a884ddbb79f68f7f4c500b765235416ded65e1558b482c1436d9e518663",
+    "evidence_held_at": "the acceptance VPS; this repository holds the console transcript only"
+  },
+  "outside_the_acceptance": ["seymour calibration", "optional findings", "Errata witness replay", "Corrigenda builds", "stage 001B and later"]
+}

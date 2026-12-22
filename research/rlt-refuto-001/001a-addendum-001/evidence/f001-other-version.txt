@@ -1,0 +1,7 @@
+# Stand-in executable placed first on PATH as `codex`:
+#   #!/bin/sh
+#   echo "codex-cli 0.150.0"
+# Test: tests/audit/test_old_toolchains.py::test_open_statements_are_audited_and_only_a_correct_proof_counts[None]
+# Result: 1 failed in 327.33s. Lines naming CliError in its subject logs:
+    raise CliError(f"{adapter}: unsupported CLI version {version!r}; expected {PIN[adapter]}. Put that version "
+refuto.search.agent.binaries.CliError: codex: unsupported CLI version 'codex-cli 0.150.0'; expected 0.172.0. Put that version on PATH once; Refuto then keeps its own copy in /root/.cache/refuto/agent-cli/codex-0.172.0

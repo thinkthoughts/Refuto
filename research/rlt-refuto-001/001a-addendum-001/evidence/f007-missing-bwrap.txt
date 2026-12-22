@@ -1,0 +1,16 @@
+$ ACCEPT.sh, with bubblewrap hidden from PATH (development workspace, bubblewrap otherwise installed)
+[PASS] sealed evidence
+[PASS] harness, goals and registration are the candidate's
+
+== host
+[FAIL] host.tools: git, uv and bubblewrap are installed
+
+fatal: cannot change to '/home/claude/nobw-addendum/baseline/corrigenda': No such file or directory
+tar: This does not look like a tar archive
+tar: Exiting with failure status due to previous errors
+[FAIL] corrigenda evidence at 1b6034f0784ba7894e0915e8b4299e7ae05d87d2
+fatal: cannot change to '/home/claude/nobw-addendum/baseline/errata': No such file or directory
+tar: This does not look like a tar archive
+tar: Exiting with failure status due to previous errors
+[FAIL] errata evidence at fe9e10839b012212be9f1433c278aee873f32615
+acceptance exit 1

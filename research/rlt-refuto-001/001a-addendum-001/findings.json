@@ -1,0 +1,28 @@
+{
+  "schema": "rlt-refuto-001a/findings-addendum/1",
+  "amends": "research/rlt-refuto-001/001a/findings.json at a9f1976abbc08c3ced084ebc2cce2399cf7de2df",
+  "findings": [
+    {"id": "F-001", "action": "qualified", "owner": "upstream Refuto", "severity": "low",
+      "original": "A Lean-enabled test fails instead of skipping when the pinned Codex CLI (0.172.0) is absent.",
+      "qualified": "The test fails instead of skipping when the Codex CLI is absent, and also when the codex on PATH reports a version other than 0.172.0. Both were reproduced in the development workspace.",
+      "observations": [
+        {"where": "development workspace", "condition": "codex absent", "exit": 1, "message": "codex is not installed; codex needs version 0.172.0", "status": "CONFIRMED"},
+        {"where": "development workspace", "condition": "stand-in codex reporting 0.150.0", "exit": 1, "message": "unsupported CLI version 'codex-cli 0.150.0'; expected 0.172.0", "status": "CONFIRMED"},
+        {"where": "acceptance VPS", "condition": "not established", "exit": 1, "message": "not captured; the harness reported FAIL, so its subject logs lack the 'codex is not installed' text", "status": "INCONCLUSIVE"}
+      ],
+      "vps_hypothesis": "A codex at another version is on the VPS's PATH. The VPS subject logs have not been read.",
+      "harness_limitation": "The 001A check accepts only the 'not installed' message, so it reports FAIL for any other cause of the same test failure.",
+      "to_settle": "command -v codex && codex --version; grep -rhi CliError ~/rlt-refuto-001a/ws2/f001 --include='*.log' | sort -u"},
+    {"id": "F-007", "action": "registered", "owner": "RLT-REFUTO-001A harness (thinkthoughts), not upstream", "severity": "low",
+      "summary": "A failed start is reported misleadingly by our own acceptance command.",
+      "defects": [
+        "host.tools reports FAIL without naming the missing program, although the harness holds that information.",
+        "ACCEPT.sh continues to the Corrigenda and Errata evidence after the harness stops, and prints FAIL for evidence it never obtained.",
+        "ACCEPT.sh then exits 1 (a required check failed) where README.md documents 2 (the harness could not start)."
+      ],
+      "where": ["research/rlt-refuto-001/001a/ACCEPT.sh", "research/rlt-refuto-001/001a/harness/rlt001a.py (host)"],
+      "reproduce": "Run ACCEPT.sh with bwrap absent from PATH; see evidence/f007-missing-bwrap.txt.",
+      "effect": "The first VPS attempt stopped at host.tools and looked like an evidence failure. It gives no false PASS, and completed runs are unaffected.",
+      "disposition": "OPEN. The accepted candidate stays pinned; a correction belongs to a new candidate."}
+  ]
+}
