@@ -1,0 +1,22 @@
+{
+ "name": "upstream-formal-math",
+ "argv": [
+  "git",
+  "clone",
+  "--quiet",
+  "--filter=blob:none",
+  "--no-checkout",
+  "https://github.com/anthropics/formal-math.git",
+  "/home/rlt/formal/ws/upstreams/formal-math"
+ ],
+ "cwd": "/home/rlt/formal/ws",
+ "exit": 0,
+ "timed_out": false,
+ "seconds": 0.37,
+ "peak_rss_mb": 0,
+ "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "shell": "git clone --quiet --filter=blob:none --no-checkout https://github.com/anthropics/formal-math.git /home/rlt/formal/ws/upstreams/formal-math",
+ "timeout": 900,
+ "extra_env": {}
+}

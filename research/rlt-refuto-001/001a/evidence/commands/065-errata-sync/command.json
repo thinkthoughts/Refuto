@@ -1,0 +1,18 @@
+{
+ "name": "errata-sync",
+ "argv": [
+  "uv",
+  "sync",
+  "--locked"
+ ],
+ "cwd": "/home/rlt/formal/ws/baseline/errata",
+ "exit": 0,
+ "timed_out": false,
+ "seconds": 0.67,
+ "peak_rss_mb": 73,
+ "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "stderr_sha256": "f8c9f78a78e5d72384d282189962e72d861e53741490edbf82d542c652ae5ab6",
+ "shell": "uv sync --locked",
+ "timeout": 900,
+ "extra_env": {}
+}

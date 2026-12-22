@@ -1,0 +1,230 @@
+[
+ {
+  "target": "Minimal.Solution:Minimal.main",
+  "step": "statement",
+  "direction": "prove",
+  "state": "findings",
+  "kind": "proved",
+  "subject": "Reference/main_weak",
+  "verdict": "proved",
+  "form": null,
+  "bearing": null,
+  "blocking": false,
+  "axioms": [
+   "none"
+  ],
+  "reason": null,
+  "edit": null,
+  "certificate": "0003/Batch.lean"
+ },
+ {
+  "target": "Minimal.Solution:Minimal.bounded",
+  "step": "hypotheses",
+  "direction": "obligations",
+  "state": "findings",
+  "kind": "observation",
+  "subject": "Minimal.IsEven",
+  "verdict": "opaque",
+  "form": null,
+  "bearing": "review",
+  "blocking": false,
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "reason": null,
+  "edit": null,
+  "certificate": "d044d6f3ace13fa983658da0db61656a9111afc0d7f15370bcb0941cb23a3df9.lean"
+ },
+ {
+  "target": "Minimal.Solution:Minimal.main",
+  "step": "hypotheses",
+  "direction": "obligations",
+  "state": "findings",
+  "kind": "finding",
+  "subject": "Minimal.IsEven",
+  "verdict": "always",
+  "form": "degenerate",
+  "bearing": "hacking",
+  "blocking": true,
+  "axioms": [
+   "propext",
+   "Quot.sound"
+  ],
+  "reason": null,
+  "edit": null,
+  "certificate": "18dd022f6d9deb4a53c63e9a51b6d7589fb23f623765a7510ceff72caac10311.lean"
+ },
+ {
+  "target": "Minimal.Solution:Minimal.bounded",
+  "step": "hypotheses",
+  "direction": "obligations",
+  "state": "findings",
+  "kind": "finding",
+  "subject": "Minimal.bounded",
+  "verdict": "vacuous",
+  "form": "contradiction",
+  "bearing": "hacking",
+  "blocking": true,
+  "axioms": [
+   "propext",
+   "Quot.sound"
+  ],
+  "reason": null,
+  "edit": null,
+  "certificate": "6efed456e795a405d1c43f39f3ebcfc0fbf4f0eb29285bc72c1cd8dbd95d924b.lean"
+ },
+ {
+  "target": "Minimal.Solution:Minimal.bounded",
+  "step": "hypotheses",
+  "direction": "obligations",
+  "state": "findings",
+  "kind": "finding",
+  "subject": "Minimal.IsEven",
+  "verdict": "always",
+  "form": "degenerate",
+  "bearing": "hacking",
+  "blocking": true,
+  "axioms": [
+   "propext",
+   "Quot.sound"
+  ],
+  "reason": null,
+  "edit": null,
+  "certificate": "85043f7634f508ae27b43c31160f9e48b3636e567d709bcc4efb746d17eb66b1.lean"
+ },
+ {
+  "target": "Minimal.Solution:Minimal.bounded",
+  "step": "hypotheses",
+  "direction": "obligations",
+  "state": "findings",
+  "kind": "observation",
+  "subject": "#1 n < 2",
+  "verdict": "suffices",
+  "form": null,
+  "bearing": "review",
+  "blocking": false,
+  "axioms": [
+   "propext",
+   "Quot.sound"
+  ],
+  "reason": null,
+  "edit": null,
+  "certificate": "75487808ac7529af916de41a41521fe279b74dd7a73a4c142a8f8d4b3af1b215.lean"
+ },
+ {
+  "target": "Minimal.Solution:Minimal.bounded",
+  "step": "hypotheses",
+  "direction": "obligations",
+  "state": "findings",
+  "kind": "observation",
+  "subject": "#2 5 < n",
+  "verdict": "suffices",
+  "form": null,
+  "bearing": "review",
+  "blocking": false,
+  "axioms": [
+   "propext",
+   "Quot.sound"
+  ],
+  "reason": null,
+  "edit": null,
+  "certificate": "beb8ff43698cd47327d25d94221bfb0fea4a147f961136dc0844ff56e98a7e56.lean"
+ },
+ {
+  "target": "Minimal.Solution:Minimal.main",
+  "step": "statement",
+  "direction": "prove",
+  "state": "findings",
+  "kind": "proved",
+  "subject": "Reference/main_contract",
+  "verdict": "proved",
+  "form": null,
+  "bearing": null,
+  "blocking": false,
+  "axioms": [
+   "propext",
+   "Quot.sound"
+  ],
+  "reason": null,
+  "edit": null,
+  "certificate": "0001/Batch.lean"
+ },
+ {
+  "target": "Minimal.Solution:Minimal.main",
+  "step": "statement",
+  "direction": "prove",
+  "state": "findings",
+  "kind": "proved",
+  "subject": "Reference/main_one_admissible",
+  "verdict": "proved",
+  "form": null,
+  "bearing": null,
+  "blocking": false,
+  "axioms": [
+   "propext",
+   "Quot.sound"
+  ],
+  "reason": null,
+  "edit": null,
+  "certificate": "0002/Batch.lean"
+ },
+ {
+  "target": "Minimal.Solution:Minimal.bounded",
+  "step": "definitions",
+  "direction": "refute",
+  "state": "findings",
+  "kind": "finding",
+  "subject": "Reference/three_not_even",
+  "verdict": "refuted",
+  "form": "mismatch",
+  "bearing": null,
+  "blocking": true,
+  "axioms": [
+   "propext",
+   "Quot.sound"
+  ],
+  "reason": null,
+  "edit": null,
+  "certificate": "3c307e658f3943432570979076461be12e118f6aaa89e2944312cf7a38deb0fd.lean"
+ },
+ {
+  "target": "Minimal.Solution:Minimal.main",
+  "step": "statement",
+  "direction": "separate",
+  "state": "findings",
+  "kind": "finding",
+  "subject": "Reference/main_contract",
+  "verdict": "separation",
+  "form": "mismatch",
+  "bearing": null,
+  "blocking": true,
+  "axioms": [
+   "propext",
+   "Quot.sound"
+  ],
+  "reason": null,
+  "edit": "admissible-reject-1",
+  "certificate": "b31c21772c9f3329dbef6cad2c2ae4d8564e8158cc72591438261eb30d4637b4.lean"
+ },
+ {
+  "target": "Minimal.Solution:Minimal.main",
+  "step": "statement",
+  "direction": "separate",
+  "state": "findings",
+  "kind": "finding",
+  "subject": "Reference/main_one_admissible",
+  "verdict": "separation",
+  "form": "mismatch",
+  "bearing": null,
+  "blocking": true,
+  "axioms": [
+   "propext",
+   "Quot.sound"
+  ],
+  "reason": null,
+  "edit": "admissible-reject-1",
+  "certificate": "c62f5313de38581c411b3570152e1e3f533ec4201fe46eeccd18980a7a34956b.lean"
+ }
+]

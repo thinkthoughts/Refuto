@@ -1,0 +1,27 @@
+run: /home/rlt/formal/ws/example/run (project)
+exit 1
+  1: 6 blocking finding(s) with a certificate
+
+Minimal.Solution:Minimal.bounded (proved) [audited]
+  hypotheses   findings
+  definitions  findings
+  statement    not-applicable
+Minimal.Solution:Minimal.main (proved) [audited]
+  hypotheses   findings
+  definitions  not-applicable
+  statement    findings
+
+blocking findings:
+  Minimal.Solution:Minimal.bounded hypotheses obligations contradiction vacuous: Minimal.bounded
+    certificate: /home/rlt/formal/ws/example/run/subjects/0001/hypotheses/certificates/6efed456e795a405d1c43f39f3ebcfc0fbf4f0eb29285bc72c1cd8dbd95d924b.lean
+  Minimal.Solution:Minimal.bounded hypotheses obligations degenerate always: Minimal.IsEven
+    certificate: /home/rlt/formal/ws/example/run/subjects/0001/hypotheses/certificates/85043f7634f508ae27b43c31160f9e48b3636e567d709bcc4efb746d17eb66b1.lean
+  Minimal.Solution:Minimal.bounded definitions refute mismatch refuted: Reference/three_not_even
+    certificate: /home/rlt/formal/ws/example/run/subjects/0001/definitions/search/findings/3c307e658f3943432570979076461be12e118f6aaa89e2944312cf7a38deb0fd.lean
+  Minimal.Solution:Minimal.main hypotheses obligations degenerate always: Minimal.IsEven
+    certificate: /home/rlt/formal/ws/example/run/subjects/0002/hypotheses/certificates/18dd022f6d9deb4a53c63e9a51b6d7589fb23f623765a7510ceff72caac10311.lean
+  Minimal.Solution:Minimal.main statement separate mismatch separation: Reference/main_contract under edit admissible-reject-1
+    certificate: /home/rlt/formal/ws/example/run/subjects/0002/statement/separate/1-minimal/edits/admissible-reject-1/fuzz/findings/b31c21772c9f3329dbef6cad2c2ae4d8564e8158cc72591438261eb30d4637b4.lean
+  Minimal.Solution:Minimal.main statement separate mismatch separation: Reference/main_one_admissible under edit admissible-reject-1
+    certificate: /home/rlt/formal/ws/example/run/subjects/0002/statement/separate/1-minimal/edits/admissible-reject-1/fuzz/findings/c62f5313de38581c411b3570152e1e3f533ec4201fe46eeccd18980a7a34956b.lean
+  replay: refuto replay /home/rlt/formal/ws/example/run

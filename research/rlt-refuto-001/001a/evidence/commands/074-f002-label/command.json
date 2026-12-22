@@ -1,0 +1,26 @@
+{
+ "name": "f002-label",
+ "argv": [
+  "uv",
+  "run",
+  "--locked",
+  "--project",
+  "/home/rlt/formal/ws/baseline/refuto",
+  "refuto",
+  "test",
+  "renamed",
+  "--reference",
+  "references.json",
+  "--dry-run"
+ ],
+ "cwd": "/home/rlt/formal/ws/f002",
+ "exit": 2,
+ "timed_out": false,
+ "seconds": 14.87,
+ "peak_rss_mb": 2133,
+ "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "stderr_sha256": "be7daf9b6ebaa2060de8d0367148ea6368262e238524e8c8b5f0b59c02947905",
+ "shell": "uv run --locked --project /home/rlt/formal/ws/baseline/refuto refuto test renamed --reference references.json --dry-run",
+ "timeout": 600,
+ "extra_env": {}
+}

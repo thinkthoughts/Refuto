@@ -1,0 +1,19 @@
+{
+ "name": "mypy",
+ "argv": [
+  "uv",
+  "run",
+  "--locked",
+  "mypy"
+ ],
+ "cwd": "/home/rlt/formal/ws/baseline/refuto",
+ "exit": 0,
+ "timed_out": false,
+ "seconds": 8.12,
+ "peak_rss_mb": 283,
+ "stdout_sha256": "ca3c81cf64c9c2d67de08bf62aa367ca4a36e38a5581a76cd6a6ab078e2457a2",
+ "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "shell": "uv run --locked mypy",
+ "timeout": 600,
+ "extra_env": {}
+}

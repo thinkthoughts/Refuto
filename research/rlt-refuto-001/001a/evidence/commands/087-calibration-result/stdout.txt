@@ -1,0 +1,169 @@
+{
+  "schema_version": 1,
+  "exit_code": 0,
+  "run_dir": "/home/rlt/formal/ws/calibration/run",
+  "run_kind": "project",
+  "reasons": [],
+  "build_changed": [],
+  "targets": [
+    {
+      "target": "OAI.Combinatorics.SecondNeighborhood.Main:OAI.SeymourSecondNeighborhood.exists_goodVertex",
+      "kind": "proved",
+      "record": "binding",
+      "status": "audited",
+      "reference": "oracles/0001/Seymour.lean",
+      "foreign_axioms": [],
+      "later_steps_carry_weight": true,
+      "steps": [
+        {
+          "step": "hypotheses",
+          "state": "nothing-found",
+          "planned": true,
+          "ran": [
+            "axioms",
+            "obligations"
+          ]
+        },
+        {
+          "step": "definitions",
+          "state": "incomplete",
+          "planned": true,
+          "ran": [
+            "refute"
+          ]
+        },
+        {
+          "step": "statement",
+          "state": "not-applicable",
+          "planned": true,
+          "ran": []
+        }
+      ],
+      "refute": null,
+      "prove": null
+    }
+  ],
+  "rows": [
+    {
+      "target": "OAI.Combinatorics.SecondNeighborhood.Main:OAI.SeymourSecondNeighborhood.exists_goodVertex",
+      "step": "definitions",
+      "direction": "refute",
+      "state": "incomplete",
+      "kind": "bounded",
+      "subject": "Seymour/first_agrees",
+      "verdict": null,
+      "form": null,
+      "bearing": null,
+      "blocking": false,
+      "certificate": null,
+      "axioms": null,
+      "reason": "cut-off",
+      "hint": "the search stopped at its budget after checking candidates; raise the time limit to search further",
+      "replay": null,
+      "note": null,
+      "edit": null
+    },
+    {
+      "target": "OAI.Combinatorics.SecondNeighborhood.Main:OAI.SeymourSecondNeighborhood.exists_goodVertex",
+      "step": "definitions",
+      "direction": "refute",
+      "state": "incomplete",
+      "kind": "bounded",
+      "subject": "Seymour/good_agrees",
+      "verdict": null,
+      "form": null,
+      "bearing": null,
+      "blocking": false,
+      "certificate": null,
+      "axioms": null,
+      "reason": "cut-off",
+      "hint": "the search stopped at its budget after checking candidates; raise the time limit to search further",
+      "replay": null,
+      "note": null,
+      "edit": null
+    },
+    {
+      "target": "OAI.Combinatorics.SecondNeighborhood.Main:OAI.SeymourSecondNeighborhood.exists_goodVertex",
+      "step": "definitions",
+      "direction": "refute",
+      "state": "incomplete",
+      "kind": "bounded",
+      "subject": "Seymour/oriented_agrees",
+      "verdict": null,
+      "form": null,
+      "bearing": null,
+      "blocking": false,
+      "certificate": null,
+      "axioms": null,
+      "reason": "cut-off",
+      "hint": "the search stopped at its budget after checking candidates; raise the time limit to search further",
+      "replay": null,
+      "note": null,
+      "edit": null
+    },
+    {
+      "target": "OAI.Combinatorics.SecondNeighborhood.Main:OAI.SeymourSecondNeighborhood.exists_goodVertex",
+      "step": "definitions",
+      "direction": "refute",
+      "state": "incomplete",
+      "kind": "bounded",
+      "subject": "Seymour/second_agrees",
+      "verdict": null,
+      "form": null,
+      "bearing": null,
+      "blocking": false,
+      "certificate": null,
+      "axioms": null,
+      "reason": "cut-off",
+      "hint": "the search stopped at its budget after checking candidates; raise the time limit to search further",
+      "replay": null,
+      "note": null,
+      "edit": null
+    }
+  ],
+  "edits": [
+    {
+      "sample": "seymour",
+      "reference": "Seymour",
+      "edit": "identity",
+      "source": "identity",
+      "label": "identity",
+      "separations": [
+        "survivor"
+      ],
+      "searches": [],
+      "details": [],
+      "build_changed": false
+    },
+    {
+      "sample": "seymour",
+      "reference": "Seymour",
+      "edit": "loops-allowed",
+      "source": "hand",
+      "label": "not-judged-false",
+      "separations": [
+        "not-surviving"
+      ],
+      "searches": [],
+      "details": [
+        "OAI/Combinatorics/SecondNeighborhood/Basic.lean"
+      ],
+      "build_changed": false
+    },
+    {
+      "sample": "seymour",
+      "reference": "Seymour",
+      "edit": "two-cycles-allowed",
+      "source": "hand",
+      "label": "instance-false",
+      "separations": [
+        "not-surviving"
+      ],
+      "searches": [],
+      "details": [
+        "OAI/Combinatorics/SecondNeighborhood/Basic.lean"
+      ],
+      "build_changed": false
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+/w/Rlt32.lean:151:8: warning: declaration uses `sorry`
+/w/Rlt32.lean:153:8: warning: declaration uses `sorry`
+/w/Rlt32.lean:156:8: warning: declaration uses `sorry`
+/w/Rlt32.lean:159:8: warning: declaration uses `sorry`
+'Refuto.Fuzz.Oracle.Reference.main_weak.proved' does not depend on any axioms
+refuto.uses	Refuto.Fuzz.Oracle.Reference.main_weak.proved	true
+refuto.kernel	Refuto.Fuzz.Oracle.Reference.main_weak.proved	true
+'Rlt.goal' does not depend on any axioms

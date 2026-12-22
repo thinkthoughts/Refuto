@@ -1,0 +1,19 @@
+{
+ "name": "corrigenda-mypy",
+ "argv": [
+  "uv",
+  "run",
+  "--locked",
+  "mypy"
+ ],
+ "cwd": "/home/rlt/formal/ws/baseline/corrigenda",
+ "exit": 0,
+ "timed_out": false,
+ "seconds": 4.04,
+ "peak_rss_mb": 246,
+ "stdout_sha256": "157a09cfcdfdfb5977479c5a1c08345149263a3e990a2ec976ef28aaeec9cae6",
+ "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "shell": "uv run --locked mypy",
+ "timeout": 600,
+ "extra_env": {}
+}

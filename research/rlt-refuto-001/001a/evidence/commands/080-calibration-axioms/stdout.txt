@@ -1,0 +1,1 @@
+'OAI.SeymourSecondNeighborhood.exists_goodVertex' depends on axioms: [propext, Classical.choice, Quot.sound]

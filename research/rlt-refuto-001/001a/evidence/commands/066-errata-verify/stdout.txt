@@ -1,0 +1,12 @@
+{
+  "ok": true,
+  "data_dir": "/home/rlt/formal/ws/baseline/errata",
+  "selection_sha256": "65885caec689d6ec9a825b2f2f57c9ecd0944e5000880d69fe664a364ba3af8e",
+  "checksum_files_checked": 141,
+  "developments_checked": 10,
+  "items_checked": 110,
+  "sed_edits_verified": 100,
+  "witnesses_checked": 68,
+  "reference_suites_checked": 5,
+  "errors": []
+}

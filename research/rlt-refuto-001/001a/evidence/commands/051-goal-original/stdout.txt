@@ -1,0 +1,14 @@
+/w/Rlt50.lean:52:8: warning: declaration uses `sorry`
+/w/Rlt50.lean:54:8: warning: declaration uses `sorry`
+/w/Rlt50.lean:57:8: warning: declaration uses `sorry`
+/w/Rlt50.lean:60:8: warning: declaration uses `sorry`
+/w/Rlt50.lean:71:30: warning: This simp argument is unused:
+  Minimal.Admissible
+
+Hint: Omit it from the simp argument list.
+  [apply] simp at *
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Refuto.Fuzz.Cand.c3c307e658f39434325709790' depends on axioms: [propext, Quot.sound]
+refuto.kernel	Refuto.Fuzz.Cand.c3c307e658f39434325709790	true
+'Rlt.goal' depends on axioms: [propext, Quot.sound]

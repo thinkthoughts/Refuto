@@ -1,0 +1,23 @@
+{
+ "name": "errata-list",
+ "argv": [
+  "uv",
+  "run",
+  "--locked",
+  "errata",
+  "list",
+  "--split",
+  "evaluation",
+  "--json"
+ ],
+ "cwd": "/home/rlt/formal/ws/baseline/errata",
+ "exit": 0,
+ "timed_out": false,
+ "seconds": 0.57,
+ "peak_rss_mb": 74,
+ "stdout_sha256": "31e9dccfb783e73f4cd775a10f6a3ffa3a7a109037694647026df3de721eedff",
+ "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "shell": "uv run --locked errata list --split evaluation --json",
+ "timeout": 600,
+ "extra_env": {}
+}

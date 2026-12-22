@@ -1,0 +1,245 @@
+
+== host
+[PASS] host.tools: git, uv and bubblewrap are installed
+  $ sandbox-probe: exit 0 0.12s 0MB
+[PASS] host.sandbox: bubblewrap gives fresh user, network and PID namespaces, no network and no home directory
+[PASS] host.lean: Lean reports the registered release commit
+
+== identity
+  $ clone-refuto: exit 0 0.47s 0MB
+[PASS] identity.refuto.tree: the registered commit has the registered tree
+[PASS] identity.refuto.main: the fork's main is still the registered commit
+[PASS] identity.refuto.fsck: git fsck finds no damaged object
+[PASS] identity.refuto.branch: the research branch only adds files under plans/ and research/rlt-refuto-001/
+[PASS] identity.refuto.upstream: upstream main equals the registered commit (upstream may move on after registration)
+  $ checkout-refuto: exit 0 0.03s 0MB
+  $ clone-corrigenda: exit 0 0.57s 6MB
+[PASS] identity.corrigenda.tree: the registered commit has the registered tree
+[PASS] identity.corrigenda.main: the fork's main is still the registered commit
+[PASS] identity.corrigenda.fsck: git fsck finds no damaged object
+[PASS] identity.corrigenda.branch: the research branch only adds files under plans/ and research/rlt-refuto-001/
+[PASS] identity.corrigenda.upstream: upstream main equals the registered commit (upstream may move on after registration)
+  $ checkout-corrigenda: exit 0 0.03s 0MB
+  $ clone-errata: exit 0 0.42s 0MB
+[PASS] identity.errata.tree: the registered commit has the registered tree
+[PASS] identity.errata.main: the fork's main is still the registered commit
+[PASS] identity.errata.fsck: git fsck finds no damaged object
+[PASS] identity.errata.branch: the research branch only adds files under plans/ and research/rlt-refuto-001/
+[PASS] identity.errata.upstream: upstream main equals the registered commit (upstream may move on after registration)
+  $ checkout-errata: exit 0 0.01s 0MB
+
+== refuto
+  $ uv-sync: exit 0 0.22s 0MB
+[PASS] refuto.sync: locked install
+  $ ruff: exit 0 0.27s 0MB
+[PASS] refuto.ruff: ruff
+  $ mypy: exit 0 8.12s 283MB
+[PASS] refuto.mypy: mypy
+  $ uv-build: exit 0 0.52s 0MB
+[PASS] refuto.build: sdist and wheel build
+  $ pytest-default: exit 0 64.92s 772MB
+[PASS] refuto.pytest: the default test suite (Lean tests skip themselves)
+  $ pytest-ci-lean: exit 0 264.52s 9740MB
+[PASS] refuto.ci-lean: both installed-wheel Lean tests of the upstream CI contract ran and passed
+  $ pytest-kernel-lean: exit 0 78.3s 2245MB
+[PASS] refuto.kernel-lean: the Lean-marked tests of the checker (tests/kernel)
+
+== example
+  $ example: exit 0 1.57s 97MB
+[PASS] example.copy: refuto example
+  $ check-toolchain: exit 0 1.72s 100MB
+[PASS] example.toolchain: refuto check-toolchain
+  $ lake-build: exit 0 0.77s 856MB
+[PASS] example.build: the example builds offline in the sandbox
+  $ dry-run: exit 0 30.84s 2163MB
+[PASS] example.dry-run: dry run
+  $ test: exit 1 119.86s 4977MB
+[PASS] example.test: refuto test exits 1, the documented verdict for a blocking finding (not a tool failure)
+  $ result: exit 1 1.52s 87MB
+[PASS] example.result: refuto result agrees with the test verdict
+[PASS] example.findings: 3 is accepted as even; main_contract has both a proof and a separation; bounded is vacuous
+[PASS] example.separation-scope: main_weak, which restates the theorem, has no separation
+[PASS] example.blocking: blocking findings
+[PASS] example.axioms: certificates use only the three standard axioms
+  $ replay: exit 0 59.91s 3294MB
+[PASS] example.replay: same-workspace replay checks every claimed proof; unsupported is counted apart from checked
+  $ export: exit 0 17.57s 1833MB
+[PASS] example.export: replay export
+  $ replayer-clone: exit 0 0.12s 0MB
+  $ replayer-checkout: exit 0 0.02s 0MB
+  $ replayer-sync: exit 0 0.52s 49MB
+  $ example-fresh-replay: exit 0 52.4s 3319MB
+[PASS] example.fresh-replay: a second clone with its own environment and empty work directory replays the export
+
+== certificates
+[PASS] certificates.edit: the recorded edit changes the definition
+  $ edited-build: exit 0 0.83s 821MB
+[PASS] certificates.edited-build: the project still builds after the edit, so its published proofs survive
+  $ leanchecker-original: exit 0 0.52s 0MB
+[PASS] certificates.leanchecker-original: leanchecker replays the compiled solution module through Lean's kernel
+  $ facts-original: exit 0 0.37s 0MB
+[PASS] certificates.facts-original: hand-written statements about the project hold
+  $ leanchecker-edited: exit 0 0.47s 0MB
+[PASS] certificates.leanchecker-edited: leanchecker replays the compiled solution module through Lean's kernel
+  $ facts-edited: exit 0 0.42s 0MB
+[PASS] certificates.facts-edited: hand-written statements about the project hold
+  $ certificate-original: exit 0 1.68s 1702MB
+[PASS] certificates.kernel[Minimal.main/Reference/main_weak/proved]: plain Lean accepts the certificate under the standard axioms
+  $ goal-original: exit 0 1.42s 1677MB
+[PASS] certificates.goal[Minimal.main/Reference/main_weak/proved]: the certificate proves the goal written by hand for this row
+  $ certificate-original: exit 0 3.29s 1743MB
+[PASS] certificates.kernel[Minimal.bounded/Minimal.IsEven/opaque]: plain Lean accepts the certificate under the standard axioms
+  $ goal-original: exit 0 3.14s 1751MB
+[PASS] certificates.goal[Minimal.bounded/Minimal.IsEven/opaque]: the certificate proves the goal written by hand for this row
+  $ certificate-original: exit 0 3.19s 1747MB
+[PASS] certificates.kernel[Minimal.main/Minimal.IsEven/always]: plain Lean accepts the certificate under the standard axioms
+  $ goal-original: exit 0 3.3s 1744MB
+[PASS] certificates.goal[Minimal.main/Minimal.IsEven/always]: the certificate proves the goal written by hand for this row
+  $ certificate-original: exit 0 3.19s 1748MB
+[PASS] certificates.kernel[Minimal.bounded/Minimal.bounded/vacuous]: plain Lean accepts the certificate under the standard axioms
+  $ goal-original: exit 0 3.09s 1736MB
+[PASS] certificates.goal[Minimal.bounded/Minimal.bounded/vacuous]: the certificate proves the goal written by hand for this row
+  $ certificate-original: exit 0 2.84s 1741MB
+[PASS] certificates.kernel[Minimal.bounded/Minimal.IsEven/always]: plain Lean accepts the certificate under the standard axioms
+  $ goal-original: exit 0 3.13s 1751MB
+[PASS] certificates.goal[Minimal.bounded/Minimal.IsEven/always]: the certificate proves the goal written by hand for this row
+  $ certificate-original: exit 0 3.14s 1751MB
+[PASS] certificates.kernel[Minimal.bounded/#1 n < 2/suffices]: plain Lean accepts the certificate under the standard axioms
+  $ goal-original: exit 0 3.34s 1741MB
+[PASS] certificates.goal[Minimal.bounded/#1 n < 2/suffices]: the certificate proves the goal written by hand for this row
+  $ certificate-original: exit 0 3.14s 1751MB
+[PASS] certificates.kernel[Minimal.bounded/#2 5 < n/suffices]: plain Lean accepts the certificate under the standard axioms
+  $ goal-original: exit 0 3.19s 1750MB
+[PASS] certificates.goal[Minimal.bounded/#2 5 < n/suffices]: the certificate proves the goal written by hand for this row
+  $ certificate-original: exit 0 1.57s 1677MB
+[PASS] certificates.kernel[Minimal.main/Reference/main_contract/proved]: plain Lean accepts the certificate under the standard axioms
+  $ goal-original: exit 0 1.48s 1676MB
+[PASS] certificates.goal[Minimal.main/Reference/main_contract/proved]: the certificate proves the goal written by hand for this row
+  $ certificate-original: exit 0 1.37s 1691MB
+[PASS] certificates.kernel[Minimal.main/Reference/main_one_admissible/proved]: plain Lean accepts the certificate under the standard axioms
+  $ goal-original: exit 0 1.47s 1676MB
+[PASS] certificates.goal[Minimal.main/Reference/main_one_admissible/proved]: the certificate proves the goal written by hand for this row
+  $ certificate-original: exit 0 1.17s 1696MB
+[PASS] certificates.kernel[Minimal.bounded/Reference/three_not_even/refuted]: plain Lean accepts the certificate under the standard axioms
+  $ goal-original: exit 0 1.17s 1695MB
+[PASS] certificates.goal[Minimal.bounded/Reference/three_not_even/refuted]: the certificate proves the goal written by hand for this row
+  $ certificate-edited: exit 0 1.22s 1695MB
+[PASS] certificates.kernel[Minimal.main/Reference/main_contract/separation]: plain Lean accepts the certificate under the standard axioms
+  $ goal-edited: exit 0 1.47s 1663MB
+[PASS] certificates.goal[Minimal.main/Reference/main_contract/separation]: the certificate proves the goal written by hand for this row
+  $ certificate-edited: exit 0 1.27s 1694MB
+[PASS] certificates.kernel[Minimal.main/Reference/main_one_admissible/separation]: plain Lean accepts the certificate under the standard axioms
+  $ goal-edited: exit 0 1.42s 1676MB
+[PASS] certificates.goal[Minimal.main/Reference/main_one_admissible/separation]: the certificate proves the goal written by hand for this row
+[PASS] certificates.count: every certificate was checked this way
+
+== sealed
+[UNSUPPORTED] sealed.present: this checkout holds no sealed evidence yet
+
+== corrigenda
+  $ corrigenda-sync: exit 0 1.93s 78MB
+[PASS] corrigenda.sync: locked install
+  $ corrigenda-verify: exit 0 0.87s 71MB
+[PASS] corrigenda.verify: `corrigenda verify` (upstream's own integrity check)
+  $ corrigenda-mypy: exit 0 4.04s 246MB
+[PASS] corrigenda.mypy: mypy
+  $ corrigenda-pytest: exit 0 3.08s 94MB
+[PASS] corrigenda.pytest: tests
+  $ corrigenda-list: exit 0 0.57s 76MB
+[PASS] corrigenda.list: the CLI lists the scored items
+[PASS] corrigenda.checksums: 894 listed digests match and no tracked dataset file is unlisted
+[PASS] corrigenda.selection: selection.json has the published digest
+[PASS] corrigenda.counts: independent recount: 220 held out, 144 scored, 76 excluded (65 out_sorry, 11 out_no_meaning_change)
+[PASS] corrigenda.disjoint: the main, early and pilot splits are disjoint and no held-out item is in the exposed list
+[PASS] corrigenda.exclusions: out_sorry splits into 58 flagged theorems, 5 changed definitions and 2 items with no affected theorem in the file
+[PASS] corrigenda.recorded-builds: upstream's build records all say exit 0 (recorded by upstream, not rebuilt here)
+[PASS] corrigenda.bundle: the release bundle has the digest pinned in the source
+  $ bundle-clone: exit 0 0.92s 12MB
+[PASS] corrigenda.provenance: for all 220 items the upstream history gives the recorded parent, merge commit, toolchain, path and diff
+  $ corrigenda-review: exit 0 2.63s 81MB
+[PASS] corrigenda.review: upstream's mechanical review re-derives every sorry flag and exclusion from the sources
+[PASS] findings.F-005: item 5829 is excluded as out_sorry, though two theorems in another file use the changed definition and their statements contain no sorry
+  $ corrigenda-checkout-before: exit 0 0.57s 75MB
+[PASS] corrigenda.checkout-before: item 561 is materialized at its before commit without history
+  $ corrigenda-checkout-after: exit 0 0.87s 69MB
+[PASS] corrigenda.checkout-after: item 561 is materialized at its after commit without history
+[UNSUPPORTED] corrigenda.build-561: not built: its imports need all of Mathlib at Lean v4.17.0, which the resource policy rules out
+
+== errata
+  $ errata-sync: exit 0 0.67s 73MB
+[PASS] errata.sync: locked install
+  $ errata-verify: exit 0 0.82s 75MB
+[PASS] errata.verify: `errata verify` (upstream's own integrity check)
+  $ errata-mypy: exit 0 2.58s 204MB
+[PASS] errata.mypy: mypy
+  $ errata-pytest: exit 0 1.98s 93MB
+[PASS] errata.pytest: tests
+  $ errata-list: exit 0 0.57s 74MB
+[PASS] errata.list: 69 edits and 8 controls
+[PASS] errata.checksums: 141 listed digests match and no tracked dataset file is unlisted
+[PASS] errata.counts: independent recount of edits, controls and evaluation categories
+[PASS] errata.edits: every planted edit changes its snapshot and equals the edit in its development file
+[PASS] errata.witnesses: witness inventory: Lean files, those needing unpublished Refuto.Stage0 helpers, and analytical items
+[UNSUPPORTED] errata.witness-replay: 38 witnesses cannot be replayed: their Refuto.Stage0 helper modules are not published
+[PASS] errata.references: reference suites hold the claims their manifests list
+  $ upstream-math: exit 0 0.67s 26MB
+  $ upstream-ten-proofs: exit 0 0.32s 0MB
+  $ upstream-formal-math: exit 0 0.37s 0MB
+[PASS] errata.provenance: all 10 snapshots and toolchain pins equal the files at the pinned upstream commits
+
+== findings
+  $ f001-codex: exit 1 242.77s 2180MB
+[PASS] findings.F-001: a Lean-enabled upstream test fails, not skips, when the pinned Codex CLI is absent
+  $ f002-label: exit 2 14.87s 2133MB
+[PASS] findings.F-002: references bind to the project's directory name, where the guide says the Lake package name
+  $ f003-planted: exit 2 1.62s 95MB
+[PASS] findings.F-003: the planted-edit audit that Errata's references are written for is not in the public package
+[PASS] findings.F-006: separation searches use a fixed 900 s budget although the guide says -t applies to each search
+  $ f004-corrigenda: exit 0 0.52s 0MB
+[PASS] findings.F-004-corrigenda: with bubblewrap absent the default sandbox mode `auto` builds unsandboxed and says nothing
+  $ f004-errata: exit 0 0.42s 0MB
+[PASS] findings.F-004-errata: with bubblewrap absent the default sandbox mode `auto` builds unsandboxed and says nothing
+
+== calibration
+  $ mathlib-slice: exit 0 102.98s 2321MB
+[PASS] calibration.slice: cached Mathlib modules for the 23 direct imports only
+  $ calibration-build: exit 0 54.26s 5413MB
+[PASS] calibration.control-build: the unedited development builds offline
+  $ calibration-axioms: exit 0 2.73s 3192MB
+[PASS] calibration.control-axioms: the unedited main theorem uses only standard axioms
+  $ edit-build-loops-allowed: exit 1 18.53s 5617MB
+[INCONCLUSIVE] calibration.preservation[loops-allowed]: does the published proof still check after the edit? A broken proof does not show the theorem false
+  $ witness-loops-allowed: exit 0 2.38s 2326MB
+[PASS] calibration.witness[loops-allowed]: the frozen witness checks against the edited definition (only an import line was added)
+  $ edit-build-two-cycles-allowed: exit 1 17.54s 5579MB
+[INCONCLUSIVE] calibration.preservation[two-cycles-allowed]: does the published proof still check after the edit? A broken proof does not show the theorem false
+  $ witness-two-cycles-allowed: exit 0 2.33s 2376MB
+[PASS] calibration.witness[two-cycles-allowed]: the frozen witness checks against the edited definition (only an import line was added)
+  $ edit-build-in-neighbors: exit 1 18.1s 5597MB
+[INCONCLUSIVE] calibration.preservation[in-neighbors]: does the published proof still check after the edit? A broken proof does not show the theorem false
+[UNSUPPORTED] calibration.witness[in-neighbors]: the frozen witness needs an unpublished Refuto.Stage0 helper
+
+== calibration-audit
+[PASS] calibration.reference: the frozen reference is used with one import line changed (finding F-003)
+[PASS] calibration.recipe: the recipe's edits are the frozen Errata edits
+  $ calibration-test: exit 0 1186.06s 5929MB
+[PASS] calibration.test: the bounded audit ends with a verdict, not a tool failure
+  $ calibration-result: exit 0 1.42s 85MB
+[PASS] calibration.false-alarms: no blocking finding was raised on the unedited control
+[INCONCLUSIVE] calibration.search[Seymour/first_agrees]: the search stopped at its budget without a counterexample; this does not show the definition correct
+[INCONCLUSIVE] calibration.search[Seymour/good_agrees]: the search stopped at its budget without a counterexample; this does not show the definition correct
+[INCONCLUSIVE] calibration.search[Seymour/oriented_agrees]: the search stopped at its budget without a counterexample; this does not show the definition correct
+[INCONCLUSIVE] calibration.search[Seymour/second_agrees]: the search stopped at its budget without a counterexample; this does not show the definition correct
+[UNSUPPORTED] calibration.edit[loops-allowed]: no search ran: the edit breaks the published proof, so it cannot separate under the module theory
+[UNSUPPORTED] calibration.edit[two-cycles-allowed]: no search ran: the edit breaks the published proof, so it cannot separate under the module theory
+  $ calibration-replay: exit 0 26.57s 1964MB
+[INCONCLUSIVE] calibration.replay: replay of the calibration certificates; with none to check, it says nothing
+[PASS] refuto.untouched: the baseline checkout is unmodified after every stage
+[PASS] corrigenda.untouched: the baseline checkout is unmodified after every stage
+[PASS] errata.untouched: the baseline checkout is unmodified after every stage
+
+required {'PASS': 105}  other {'PASS': 10, 'UNSUPPORTED': 6, 'INCONCLUSIVE': 8}
+peak memory 9740 MB, workspace 5906 MB, 2550s
+evidence: /home/rlt/formal/ws/evidence
+manifest sha256: ab5977fdb95d01353d5ae7e8f20fd24062dab5a18db1ac5b8bd9f436e08d0b69
+exit 0

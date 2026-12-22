@@ -1,0 +1,21 @@
+{
+ "name": "errata-verify",
+ "argv": [
+  "uv",
+  "run",
+  "--locked",
+  "errata",
+  "verify",
+  "--json"
+ ],
+ "cwd": "/home/rlt/formal/ws/baseline/errata",
+ "exit": 0,
+ "timed_out": false,
+ "seconds": 0.82,
+ "peak_rss_mb": 75,
+ "stdout_sha256": "bc61091c4d413bede46d9ac943afb70a968b3e71ce1c4633734af4f929462b92",
+ "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "shell": "uv run --locked errata verify --json",
+ "timeout": 600,
+ "extra_env": {}
+}

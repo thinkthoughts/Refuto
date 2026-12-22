@@ -1,0 +1,25 @@
+{
+ "name": "export",
+ "argv": [
+  "uv",
+  "run",
+  "--locked",
+  "--project",
+  "/home/rlt/formal/ws/baseline/refuto",
+  "refuto",
+  "replay",
+  "/home/rlt/formal/ws/example/run",
+  "--export",
+  "/home/rlt/formal/ws/example/export"
+ ],
+ "cwd": "/home/rlt/formal/ws/example/fixture",
+ "exit": 0,
+ "timed_out": false,
+ "seconds": 17.57,
+ "peak_rss_mb": 1833,
+ "stdout_sha256": "f3b144c5c8200fd6f930e335b19d65ac2b6688da3254b65623990fa80a38bb10",
+ "stderr_sha256": "6ee3bfe62b0280029b89a30d9fdb03d4e06abf77cd522a2ecd9413e38b5d8970",
+ "shell": "uv run --locked --project /home/rlt/formal/ws/baseline/refuto refuto replay /home/rlt/formal/ws/example/run --export /home/rlt/formal/ws/example/export",
+ "timeout": 600,
+ "extra_env": {}
+}

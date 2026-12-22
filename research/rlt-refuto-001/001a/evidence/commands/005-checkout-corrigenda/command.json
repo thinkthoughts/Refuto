@@ -1,0 +1,22 @@
+{
+ "name": "checkout-corrigenda",
+ "argv": [
+  "git",
+  "-C",
+  "/home/rlt/formal/ws/baseline/corrigenda",
+  "checkout",
+  "--quiet",
+  "--detach",
+  "226225c780cc01c3d5150d5d82203d16018d3af6"
+ ],
+ "cwd": "/home/rlt/formal/ws",
+ "exit": 0,
+ "timed_out": false,
+ "seconds": 0.03,
+ "peak_rss_mb": 0,
+ "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "shell": "git -C /home/rlt/formal/ws/baseline/corrigenda checkout --quiet --detach 226225c780cc01c3d5150d5d82203d16018d3af6",
+ "timeout": 600,
+ "extra_env": {}
+}

@@ -1,0 +1,29 @@
+{
+ "name": "corrigenda-checkout-before",
+ "argv": [
+  "uv",
+  "run",
+  "--locked",
+  "corrigenda",
+  "checkout",
+  "561",
+  "--at",
+  "before",
+  "-w",
+  "/home/rlt/formal/ws/corrigenda-561-before",
+  "--no-build"
+ ],
+ "cwd": "/home/rlt/formal/ws/baseline/corrigenda",
+ "exit": 0,
+ "timed_out": false,
+ "seconds": 0.57,
+ "peak_rss_mb": 75,
+ "stdout_sha256": "8e5b64a371d3e39f32057870c8f9238f09aa32e5ffd4fa57425de5a2ecb17955",
+ "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "shell": "uv run --locked corrigenda checkout 561 --at before -w /home/rlt/formal/ws/corrigenda-561-before --no-build",
+ "timeout": 600,
+ "extra_env": {
+  "CORRIGENDA_UPSTREAM_REPO": "/home/rlt/formal/ws/formal-conjectures.git",
+  "CORRIGENDA_CACHE_DIR": "/home/rlt/formal/ws/corrigenda-cache"
+ }
+}

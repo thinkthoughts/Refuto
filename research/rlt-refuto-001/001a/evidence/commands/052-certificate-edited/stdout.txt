@@ -1,0 +1,9 @@
+/w/Rlt51.lean:52:8: warning: declaration uses `sorry`
+/w/Rlt51.lean:54:8: warning: declaration uses `sorry`
+/w/Rlt51.lean:57:8: warning: declaration uses `sorry`
+/w/Rlt51.lean:60:8: warning: declaration uses `sorry`
+/w/Rlt51.lean:125:8: warning: declaration uses `sorry`
+/w/Rlt51.lean:128:8: warning: declaration uses `sorry`
+/w/Rlt51.lean:131:8: warning: declaration uses `sorry`
+'Refuto.Fuzz.Cand.cb31c21772c9f3329dbef6cad' depends on axioms: [propext, Quot.sound]
+refuto.kernel	Refuto.Fuzz.Cand.cb31c21772c9f3329dbef6cad	true

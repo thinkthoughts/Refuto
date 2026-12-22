@@ -1,0 +1,25 @@
+{
+ "name": "corrigenda-pytest",
+ "argv": [
+  "uv",
+  "run",
+  "--locked",
+  "python",
+  "-m",
+  "pytest",
+  "-q",
+  "-rs",
+  "-p",
+  "no:cacheprovider"
+ ],
+ "cwd": "/home/rlt/formal/ws/baseline/corrigenda",
+ "exit": 0,
+ "timed_out": false,
+ "seconds": 3.08,
+ "peak_rss_mb": 94,
+ "stdout_sha256": "9568cc8a56b1da7a8319357941d4d483425f5793ea4394e88a09fb0a202a1434",
+ "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "shell": "uv run --locked python -m pytest -q -rs -p no:cacheprovider",
+ "timeout": 600,
+ "extra_env": {}
+}

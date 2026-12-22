@@ -1,0 +1,24 @@
+{
+ "name": "calibration-result",
+ "argv": [
+  "uv",
+  "run",
+  "--locked",
+  "--project",
+  "/home/rlt/formal/ws/baseline/refuto",
+  "refuto",
+  "result",
+  "/home/rlt/formal/ws/calibration/run",
+  "--json"
+ ],
+ "cwd": "/home/rlt/formal/ws/calibration",
+ "exit": 0,
+ "timed_out": false,
+ "seconds": 1.42,
+ "peak_rss_mb": 85,
+ "stdout_sha256": "95fca9c15836b088f49673d16dc5dfc65617275ba11e32fd3b6a018d206dea47",
+ "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "shell": "uv run --locked --project /home/rlt/formal/ws/baseline/refuto refuto result /home/rlt/formal/ws/calibration/run --json",
+ "timeout": 600,
+ "extra_env": {}
+}

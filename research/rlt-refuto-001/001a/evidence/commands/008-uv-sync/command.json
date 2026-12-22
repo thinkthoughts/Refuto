@@ -1,0 +1,18 @@
+{
+ "name": "uv-sync",
+ "argv": [
+  "uv",
+  "sync",
+  "--locked"
+ ],
+ "cwd": "/home/rlt/formal/ws/baseline/refuto",
+ "exit": 0,
+ "timed_out": false,
+ "seconds": 0.22,
+ "peak_rss_mb": 0,
+ "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "stderr_sha256": "67605e775d69ae2e229931f19c5ec5991b923279d5aadfc400c8f8475b0ac9be",
+ "shell": "uv sync --locked",
+ "timeout": 900,
+ "extra_env": {}
+}

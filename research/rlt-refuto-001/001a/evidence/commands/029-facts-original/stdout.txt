@@ -1,0 +1,5 @@
+'Rlt.three_accepted' does not depend on any axioms
+'Rlt.three_is_odd' does not depend on any axioms
+'Rlt.no_input' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Minimal.main' does not depend on any axioms
+'Minimal.bounded' depends on axioms: [propext, Quot.sound]

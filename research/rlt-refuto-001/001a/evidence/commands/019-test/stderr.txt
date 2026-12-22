@@ -1,0 +1,11 @@
+run: /home/rlt/formal/ws/example/run
+[1/2] Minimal.Solution:Minimal.bounded: started
+[1/2] Minimal.Solution:Minimal.bounded: hypotheses
+[1/2] Minimal.Solution:Minimal.bounded: definitions
+[1/2] Minimal.Solution:Minimal.bounded: done
+[2/2] Minimal.Solution:Minimal.main: started
+[2/2] Minimal.Solution:Minimal.main: hypotheses
+[2/2] Minimal.Solution:Minimal.main: statement/refute
+[2/2] Minimal.Solution:Minimal.main: statement/prove
+[2/2] Minimal.Solution:Minimal.main: statement/separate
+[2/2] Minimal.Solution:Minimal.main: done

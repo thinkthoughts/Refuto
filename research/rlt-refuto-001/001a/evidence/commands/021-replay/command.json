@@ -1,0 +1,23 @@
+{
+ "name": "replay",
+ "argv": [
+  "uv",
+  "run",
+  "--locked",
+  "--project",
+  "/home/rlt/formal/ws/baseline/refuto",
+  "refuto",
+  "replay",
+  "/home/rlt/formal/ws/example/run"
+ ],
+ "cwd": "/home/rlt/formal/ws/example/fixture",
+ "exit": 0,
+ "timed_out": false,
+ "seconds": 59.91,
+ "peak_rss_mb": 3294,
+ "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "stderr_sha256": "771626602bf8d69c993c123d7a73d284c2db11e31f2f35f0b24a5ed9de9a20db",
+ "shell": "uv run --locked --project /home/rlt/formal/ws/baseline/refuto refuto replay /home/rlt/formal/ws/example/run",
+ "timeout": 1800,
+ "extra_env": {}
+}

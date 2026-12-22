@@ -1,0 +1,4 @@
+Usage: refuto audit [OPTIONS] {DIR}
+Try 'refuto audit -h' for help.
+
+Error: this input requires a research extension

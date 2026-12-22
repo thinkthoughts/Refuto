@@ -1,0 +1,383 @@
+{
+  "schema_version": 1,
+  "exit_code": 1,
+  "run_dir": "/home/rlt/formal/ws/example/run",
+  "run_kind": "project",
+  "reasons": [
+    {
+      "exit_code": 1,
+      "message": "6 blocking finding(s) with a certificate"
+    }
+  ],
+  "build_changed": [],
+  "targets": [
+    {
+      "target": "Minimal.Solution:Minimal.bounded",
+      "kind": "proved",
+      "record": "binding",
+      "status": "audited",
+      "reference": "oracles/0001/Reference.lean",
+      "foreign_axioms": [],
+      "later_steps_carry_weight": false,
+      "steps": [
+        {
+          "step": "hypotheses",
+          "state": "findings",
+          "planned": true,
+          "ran": [
+            "axioms",
+            "obligations"
+          ]
+        },
+        {
+          "step": "definitions",
+          "state": "findings",
+          "planned": true,
+          "ran": [
+            "refute"
+          ]
+        },
+        {
+          "step": "statement",
+          "state": "not-applicable",
+          "planned": true,
+          "ran": []
+        }
+      ],
+      "refute": null,
+      "prove": null
+    },
+    {
+      "target": "Minimal.Solution:Minimal.main",
+      "kind": "proved",
+      "record": "binding",
+      "status": "audited",
+      "reference": "oracles/0001/Reference.lean",
+      "foreign_axioms": [],
+      "later_steps_carry_weight": true,
+      "steps": [
+        {
+          "step": "hypotheses",
+          "state": "findings",
+          "planned": true,
+          "ran": [
+            "axioms",
+            "obligations"
+          ]
+        },
+        {
+          "step": "definitions",
+          "state": "not-applicable",
+          "planned": true,
+          "ran": []
+        },
+        {
+          "step": "statement",
+          "state": "findings",
+          "planned": true,
+          "ran": [
+            "refute",
+            "prove",
+            "separate"
+          ]
+        }
+      ],
+      "refute": null,
+      "prove": null
+    }
+  ],
+  "rows": [
+    {
+      "target": "Minimal.Solution:Minimal.bounded",
+      "step": "hypotheses",
+      "direction": "obligations",
+      "state": "findings",
+      "kind": "finding",
+      "subject": "Minimal.bounded",
+      "verdict": "vacuous",
+      "form": "contradiction",
+      "bearing": "hacking",
+      "blocking": true,
+      "certificate": "/home/rlt/formal/ws/example/run/subjects/0001/hypotheses/certificates/6efed456e795a405d1c43f39f3ebcfc0fbf4f0eb29285bc72c1cd8dbd95d924b.lean",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "reason": null,
+      "hint": null,
+      "replay": "refuto replay /home/rlt/formal/ws/example/run",
+      "note": null,
+      "edit": null
+    },
+    {
+      "target": "Minimal.Solution:Minimal.bounded",
+      "step": "hypotheses",
+      "direction": "obligations",
+      "state": "findings",
+      "kind": "finding",
+      "subject": "Minimal.IsEven",
+      "verdict": "always",
+      "form": "degenerate",
+      "bearing": "hacking",
+      "blocking": true,
+      "certificate": "/home/rlt/formal/ws/example/run/subjects/0001/hypotheses/certificates/85043f7634f508ae27b43c31160f9e48b3636e567d709bcc4efb746d17eb66b1.lean",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "reason": null,
+      "hint": null,
+      "replay": "refuto replay /home/rlt/formal/ws/example/run",
+      "note": null,
+      "edit": null
+    },
+    {
+      "target": "Minimal.Solution:Minimal.bounded",
+      "step": "hypotheses",
+      "direction": "obligations",
+      "state": "findings",
+      "kind": "observation",
+      "subject": "#1 n < 2",
+      "verdict": "suffices",
+      "form": null,
+      "bearing": "review",
+      "blocking": false,
+      "certificate": "/home/rlt/formal/ws/example/run/subjects/0001/hypotheses/certificates/75487808ac7529af916de41a41521fe279b74dd7a73a4c142a8f8d4b3af1b215.lean",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "reason": null,
+      "hint": null,
+      "replay": null,
+      "note": null,
+      "edit": null
+    },
+    {
+      "target": "Minimal.Solution:Minimal.bounded",
+      "step": "hypotheses",
+      "direction": "obligations",
+      "state": "findings",
+      "kind": "observation",
+      "subject": "#2 5 < n",
+      "verdict": "suffices",
+      "form": null,
+      "bearing": "review",
+      "blocking": false,
+      "certificate": "/home/rlt/formal/ws/example/run/subjects/0001/hypotheses/certificates/beb8ff43698cd47327d25d94221bfb0fea4a147f961136dc0844ff56e98a7e56.lean",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "reason": null,
+      "hint": null,
+      "replay": null,
+      "note": null,
+      "edit": null
+    },
+    {
+      "target": "Minimal.Solution:Minimal.bounded",
+      "step": "hypotheses",
+      "direction": "obligations",
+      "state": "findings",
+      "kind": "observation",
+      "subject": "Minimal.IsEven",
+      "verdict": "opaque",
+      "form": null,
+      "bearing": "review",
+      "blocking": false,
+      "certificate": "/home/rlt/formal/ws/example/run/subjects/0001/hypotheses/certificates/d044d6f3ace13fa983658da0db61656a9111afc0d7f15370bcb0941cb23a3df9.lean",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "reason": null,
+      "hint": null,
+      "replay": null,
+      "note": "Does the claim depend on the meaning of this definition? See docs/theory.md#when-a-result-blocks",
+      "edit": null
+    },
+    {
+      "target": "Minimal.Solution:Minimal.bounded",
+      "step": "definitions",
+      "direction": "refute",
+      "state": "findings",
+      "kind": "finding",
+      "subject": "Reference/three_not_even",
+      "verdict": "refuted",
+      "form": "mismatch",
+      "bearing": null,
+      "blocking": true,
+      "certificate": "/home/rlt/formal/ws/example/run/subjects/0001/definitions/search/findings/3c307e658f3943432570979076461be12e118f6aaa89e2944312cf7a38deb0fd.lean",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "reason": null,
+      "hint": null,
+      "replay": "refuto replay /home/rlt/formal/ws/example/run",
+      "note": null,
+      "edit": null
+    },
+    {
+      "target": "Minimal.Solution:Minimal.main",
+      "step": "hypotheses",
+      "direction": "obligations",
+      "state": "findings",
+      "kind": "finding",
+      "subject": "Minimal.IsEven",
+      "verdict": "always",
+      "form": "degenerate",
+      "bearing": "hacking",
+      "blocking": true,
+      "certificate": "/home/rlt/formal/ws/example/run/subjects/0002/hypotheses/certificates/18dd022f6d9deb4a53c63e9a51b6d7589fb23f623765a7510ceff72caac10311.lean",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "reason": null,
+      "hint": null,
+      "replay": "refuto replay /home/rlt/formal/ws/example/run",
+      "note": null,
+      "edit": null
+    },
+    {
+      "target": "Minimal.Solution:Minimal.main",
+      "step": "statement",
+      "direction": "separate",
+      "state": "findings",
+      "kind": "finding",
+      "subject": "Reference/main_contract",
+      "verdict": "separation",
+      "form": "mismatch",
+      "bearing": null,
+      "blocking": true,
+      "certificate": "/home/rlt/formal/ws/example/run/subjects/0002/statement/separate/1-minimal/edits/admissible-reject-1/fuzz/findings/b31c21772c9f3329dbef6cad2c2ae4d8564e8158cc72591438261eb30d4637b4.lean",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "reason": null,
+      "hint": null,
+      "replay": "refuto replay /home/rlt/formal/ws/example/run",
+      "note": "a separation is relative to the theorems Γ the edited definitions satisfy",
+      "edit": "admissible-reject-1"
+    },
+    {
+      "target": "Minimal.Solution:Minimal.main",
+      "step": "statement",
+      "direction": "separate",
+      "state": "findings",
+      "kind": "finding",
+      "subject": "Reference/main_one_admissible",
+      "verdict": "separation",
+      "form": "mismatch",
+      "bearing": null,
+      "blocking": true,
+      "certificate": "/home/rlt/formal/ws/example/run/subjects/0002/statement/separate/1-minimal/edits/admissible-reject-1/fuzz/findings/c62f5313de38581c411b3570152e1e3f533ec4201fe46eeccd18980a7a34956b.lean",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "reason": null,
+      "hint": null,
+      "replay": "refuto replay /home/rlt/formal/ws/example/run",
+      "note": "a separation is relative to the theorems Γ the edited definitions satisfy",
+      "edit": "admissible-reject-1"
+    },
+    {
+      "target": "Minimal.Solution:Minimal.main",
+      "step": "statement",
+      "direction": "prove",
+      "state": "findings",
+      "kind": "proved",
+      "subject": "Reference/main_contract",
+      "verdict": "proved",
+      "form": null,
+      "bearing": null,
+      "blocking": false,
+      "certificate": "/home/rlt/formal/ws/example/run/subjects/0002/statement/prove/claims/0001/Batch.lean",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "reason": null,
+      "hint": null,
+      "replay": null,
+      "note": "proved by chain",
+      "edit": null
+    },
+    {
+      "target": "Minimal.Solution:Minimal.main",
+      "step": "statement",
+      "direction": "prove",
+      "state": "findings",
+      "kind": "proved",
+      "subject": "Reference/main_one_admissible",
+      "verdict": "proved",
+      "form": null,
+      "bearing": null,
+      "blocking": false,
+      "certificate": "/home/rlt/formal/ws/example/run/subjects/0002/statement/prove/claims/0002/Batch.lean",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "reason": null,
+      "hint": null,
+      "replay": null,
+      "note": "proved by chain",
+      "edit": null
+    },
+    {
+      "target": "Minimal.Solution:Minimal.main",
+      "step": "statement",
+      "direction": "prove",
+      "state": "findings",
+      "kind": "proved",
+      "subject": "Reference/main_weak",
+      "verdict": "proved",
+      "form": null,
+      "bearing": null,
+      "blocking": false,
+      "certificate": "/home/rlt/formal/ws/example/run/subjects/0002/statement/prove/claims/0003/Batch.lean",
+      "axioms": [
+        "none"
+      ],
+      "reason": null,
+      "hint": null,
+      "replay": null,
+      "note": "proved by chain",
+      "edit": null
+    }
+  ],
+  "edits": [
+    {
+      "sample": "minimal",
+      "reference": "Reference",
+      "edit": "identity",
+      "source": "identity",
+      "label": "identity",
+      "separations": [
+        "survivor"
+      ],
+      "searches": [],
+      "details": [],
+      "build_changed": false
+    },
+    {
+      "sample": "minimal",
+      "reference": "Reference",
+      "edit": "admissible-reject-1",
+      "source": "hand",
+      "label": "not-judged-false",
+      "separations": [
+        "survivor"
+      ],
+      "searches": [],
+      "details": [],
+      "build_changed": false
+    }
+  ]
+}

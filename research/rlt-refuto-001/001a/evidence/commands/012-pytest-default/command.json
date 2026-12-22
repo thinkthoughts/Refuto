@@ -1,0 +1,29 @@
+{
+ "name": "pytest-default",
+ "argv": [
+  "uv",
+  "run",
+  "--locked",
+  "python",
+  "-m",
+  "pytest",
+  "-q",
+  "-rs",
+  "-p",
+  "no:cacheprovider",
+  "--junitxml=/home/rlt/formal/ws/evidence/junit/default.xml",
+  "tests"
+ ],
+ "cwd": "/home/rlt/formal/ws/baseline/refuto",
+ "exit": 0,
+ "timed_out": false,
+ "seconds": 64.92,
+ "peak_rss_mb": 772,
+ "stdout_sha256": "9f3d9be19a77e116640343872d9f0d4304bff1b97022fed438fc8aa2c25d6069",
+ "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "shell": "uv run --locked python -m pytest -q -rs -p no:cacheprovider --junitxml=/home/rlt/formal/ws/evidence/junit/default.xml tests",
+ "timeout": 1800,
+ "extra_env": {
+  "REFUTO_TEST_DIST": "dist"
+ }
+}

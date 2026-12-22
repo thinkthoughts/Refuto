@@ -1,0 +1,33 @@
+{
+ "name": "test",
+ "argv": [
+  "uv",
+  "run",
+  "--locked",
+  "--project",
+  "/home/rlt/formal/ws/baseline/refuto",
+  "refuto",
+  "test",
+  "minimal",
+  "--reference",
+  "references.json",
+  "--edits",
+  "edits/minimal.toml",
+  "--run-dir",
+  "/home/rlt/formal/ws/example/run",
+  "--jobs",
+  "4",
+  "-t",
+  "60s"
+ ],
+ "cwd": "/home/rlt/formal/ws/example/fixture",
+ "exit": 1,
+ "timed_out": false,
+ "seconds": 119.86,
+ "peak_rss_mb": 4977,
+ "stdout_sha256": "a8d1b545f35c85b43a558f1f848f76346f19992489ea30bc74a95e96f8bd9a51",
+ "stderr_sha256": "3d97050fddd2de46966b1b8e85027a15a4167fe2c39af135820bee17af5298b4",
+ "shell": "uv run --locked --project /home/rlt/formal/ws/baseline/refuto refuto test minimal --reference references.json --edits edits/minimal.toml --run-dir /home/rlt/formal/ws/example/run --jobs 4 -t 60s",
+ "timeout": 1800,
+ "extra_env": {}
+}

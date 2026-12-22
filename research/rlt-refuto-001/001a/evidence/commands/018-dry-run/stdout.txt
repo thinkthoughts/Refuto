@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "build": {
+    "path": "/home/rlt/formal/ws/example/fixture/minimal",
+    "label": "minimal",
+    "toolchain": "leanprover/lean4:v4.34.1",
+    "git_commit": null,
+    "git_dirty": null,
+    "manifest_sha256": "72a4e397dbb7f2cb6533a0586e8fd97abbbd2aec5bdf7e86ebee6f777784a573",
+    "modules": [
+      "Minimal.Challenge",
+      "Minimal.Defs",
+      "Minimal.Solution"
+    ]
+  },
+  "tier": "full",
+  "steps": [
+    "hypotheses",
+    "definitions",
+    "statement"
+  ],
+  "search": "mechanical",
+  "agents": [],
+  "guarded_edits": false,
+  "edits": [
+    "/home/rlt/formal/ws/example/fixture/edits/minimal.toml"
+  ],
+  "targets": [
+    {
+      "target": "Minimal.Solution:Minimal.bounded",
+      "upstream": "minimal",
+      "module": "Minimal.Solution",
+      "theorem": "Minimal.bounded",
+      "challenge_modules": [
+        "Minimal.Challenge"
+      ],
+      "kind": "proved",
+      "record": "binding",
+      "number": 1,
+      "reference": "/home/rlt/formal/ws/example/fixture/Reference.lean",
+      "foreign_axioms": [],
+      "steps": [
+        "hypotheses",
+        "definitions",
+        "statement"
+      ],
+      "excluded": []
+    },
+    {
+      "target": "Minimal.Solution:Minimal.main",
+      "upstream": "minimal",
+      "module": "Minimal.Solution",
+      "theorem": "Minimal.main",
+      "challenge_modules": [
+        "Minimal.Challenge"
+      ],
+      "kind": "proved",
+      "record": "binding",
+      "number": 2,
+      "reference": "/home/rlt/formal/ws/example/fixture/Reference.lean",
+      "foreign_axioms": [],
+      "steps": [
+        "hypotheses",
+        "definitions",
+        "statement"
+      ],
+      "excluded": []
+    }
+  ],
+  "theory": "module",
+  "budget": {
+    "max_total_time": 1800,
+    "jobs": 1,
+    "seed": 0,
+    "proof_jobs": 1,
+    "iterations": null,
+    "agent_jobs": 1
+  }
+}

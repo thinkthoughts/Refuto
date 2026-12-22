@@ -1,0 +1,25 @@
+{
+ "name": "calibration-replay",
+ "argv": [
+  "uv",
+  "run",
+  "--locked",
+  "--project",
+  "/home/rlt/formal/ws/baseline/refuto",
+  "refuto",
+  "replay",
+  "/home/rlt/formal/ws/calibration/run",
+  "--jobs",
+  "2"
+ ],
+ "cwd": "/home/rlt/formal/ws/calibration",
+ "exit": 0,
+ "timed_out": false,
+ "seconds": 26.57,
+ "peak_rss_mb": 1964,
+ "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "stderr_sha256": "f8ec00f45cb422a2f9cbe1c81cf879b1899eec9870f217db087140cb1b3d7832",
+ "shell": "uv run --locked --project /home/rlt/formal/ws/baseline/refuto refuto replay /home/rlt/formal/ws/calibration/run --jobs 2",
+ "timeout": 3600,
+ "extra_env": {}
+}

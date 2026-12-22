@@ -1,0 +1,6 @@
+/w/Rlt43.lean:531:81: warning: `Lean.levelZero` has been deprecated: Use `Lean.Level.zero` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.levelZero` to `Level.zero x`).
+Refuto.Hack.Cert.obeb8ff43698cd47327d25d94 : ∀ (n : ℕ), 5 < n → Minimal.IsEven n
+'Refuto.Hack.Cert.obeb8ff43698cd47327d25d94' depends on axioms: [propext, Quot.sound]
+refuto.kernel	Refuto.Hack.Cert.obeb8ff43698cd47327d25d94	true

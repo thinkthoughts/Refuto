@@ -1,0 +1,37 @@
+✔ [740/753] Built OAI.Combinatorics.SecondNeighborhood.Model (1.2s)
+✔ [741/753] Built OAI.Combinatorics.SecondNeighborhood.SubsetAugmentation (1.4s)
+✖ [743/800] Building OAI.Combinatorics.SecondNeighborhood.Basic (1.6s)
+trace: .> LEAN_PATH=/w/.lake/packages/Cli/.lake/build/lib/lean:/w/.lake/packages/batteries/.lake/build/lib/lean:/w/.lake/packages/Qq/.lake/build/lib/lean:/w/.lake/packages/aesop/.lake/build/lib/lean:/w/.lake/packages/proofwidgets/.lake/build/lib/lean:/w/.lake/packages/importGraph/.lake/build/lib/lean:/w/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/w/.lake/packages/plausible/.lake/build/lib/lean:/w/.lake/packages/mathlib/.lake/build/lib/lean:/w/.lake/build/lib/lean /toolchain/bin/lean /w/OAI/Combinatorics/SecondNeighborhood/Basic.lean -o /w/.lake/build/lib/lean/OAI/Combinatorics/SecondNeighborhood/Basic.olean -i /w/.lake/build/lib/lean/OAI/Combinatorics/SecondNeighborhood/Basic.ilean -c /w/.lake/build/ir/OAI/Combinatorics/SecondNeighborhood/Basic.c --setup /w/.lake/build/ir/OAI/Combinatorics/SecondNeighborhood/Basic.setup.json --json
+error: OAI/Combinatorics/SecondNeighborhood/Basic.lean:12:16: Type mismatch
+  h
+has type
+  r ?m.10 ?m.11 → ¬r ?m.11 ?m.10
+but is expected to have type
+  r u✝ v✝ → r u✝ v✝
+error: OAI/Combinatorics/SecondNeighborhood/Basic.lean:17:24: Function expected at
+  hr.asymmetric (h u✝ v✝ huv)
+but this term has type
+  r u✝ v✝
+
+Note: Expected a function because this term is being applied to the argument
+  (h _ _ hvu)
+error: OAI/Combinatorics/SecondNeighborhood/Basic.lean:130:8: Function expected at
+  hr.asymmetric hvu
+but this term has type
+  r v u
+
+Note: Expected a function because this term is being applied to the argument
+  huv
+✔ [1797/1803] Built OAI.Combinatorics.SecondNeighborhood.Matching (2.0s)
+✔ [1799/1803] Built OAI.Combinatorics.SecondNeighborhood.MatchingExchange (1.9s)
+✔ [1800/1839] Built OAI.Combinatorics.SecondNeighborhood.GenericRankMatching (2.3s)
+✔ [1835/1842] Built OAI.Combinatorics.SecondNeighborhood.MatchingAugmented (2.4s)
+✔ [1837/1842] Built OAI.Combinatorics.SecondNeighborhood.GenericRank (2.2s)
+✔ [1839/1858] Built OAI.Combinatorics.SecondNeighborhood.MatchingCover (1.7s)
+✔ [1848/1859] Built OAI.Combinatorics.SecondNeighborhood.GenericRankSupport (2.0s)
+✔ [1850/1859] Built OAI.Combinatorics.SecondNeighborhood.MaxSupportKernel (1.0s)
+✔ [1852/1859] Built OAI.Combinatorics.SecondNeighborhood.GenericRankColumns (2.1s)
+✔ [1854/1871] Built OAI.Combinatorics.SecondNeighborhood.GenericRankFamily (1.9s)
+✔ [1867/1871] Built OAI.Combinatorics.SecondNeighborhood.KernelBasisLifts (1.0s)
+Some required targets logged failures:
+- OAI.Combinatorics.SecondNeighborhood.Basic

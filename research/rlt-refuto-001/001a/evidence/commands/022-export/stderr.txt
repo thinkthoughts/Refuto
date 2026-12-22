@@ -1,0 +1,1 @@
+Export: 215 files, 1.6 MB (the run: 210 files, 1.5 MB; the build: 3 compiled modules and 2 sources, 104.2 KB). Replaying it needs refuto 0.1.0, the Lean toolchain leanprover/lean4:v4.34.1 and the Stage 0 sandbox (bubblewrap).

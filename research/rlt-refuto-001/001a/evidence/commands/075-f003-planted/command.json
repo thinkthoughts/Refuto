@@ -1,0 +1,28 @@
+{
+ "name": "f003-planted",
+ "argv": [
+  "uv",
+  "run",
+  "--locked",
+  "--project",
+  "/home/rlt/formal/ws/baseline/refuto",
+  "refuto",
+  "audit",
+  "/home/rlt/formal/ws/example/fixture/minimal",
+  "--config",
+  "/home/rlt/formal/ws/f003.toml",
+  "--run-dir",
+  "/home/rlt/formal/ws/f003",
+  "--dry-run"
+ ],
+ "cwd": "/home/rlt/formal/ws",
+ "exit": 2,
+ "timed_out": false,
+ "seconds": 1.62,
+ "peak_rss_mb": 95,
+ "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "stderr_sha256": "d4708199ac1b8905d3d91d1ae870baeb358e91aaa92dfc776a81285d965af108",
+ "shell": "uv run --locked --project /home/rlt/formal/ws/baseline/refuto refuto audit /home/rlt/formal/ws/example/fixture/minimal --config /home/rlt/formal/ws/f003.toml --run-dir /home/rlt/formal/ws/f003 --dry-run",
+ "timeout": 600,
+ "extra_env": {}
+}

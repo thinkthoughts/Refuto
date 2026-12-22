@@ -1,0 +1,6 @@
+Claimed proofs: 12 expected, 12 checked, 0 failed, 0 unsupported.
+  obligations: 6 expected, 6 checked, 0 failed, 0 unsupported
+  refute: 1 expected, 1 checked, 0 failed, 0 unsupported
+  prove: 3 expected, 3 checked, 0 failed, 0 unsupported
+  separate: 2 expected, 2 checked, 0 failed, 0 unsupported
+Replay checks recorded proofs only: it does not finish interrupted work, and a run without findings is not shown to have no counterexample.

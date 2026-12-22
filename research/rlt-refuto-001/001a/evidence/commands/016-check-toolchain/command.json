@@ -1,0 +1,23 @@
+{
+ "name": "check-toolchain",
+ "argv": [
+  "uv",
+  "run",
+  "--locked",
+  "--project",
+  "/home/rlt/formal/ws/baseline/refuto",
+  "refuto",
+  "check-toolchain",
+  "minimal"
+ ],
+ "cwd": "/home/rlt/formal/ws/example/fixture",
+ "exit": 0,
+ "timed_out": false,
+ "seconds": 1.72,
+ "peak_rss_mb": 100,
+ "stdout_sha256": "a3d8ae4d15ea5c510e71e0f1a950bbd678711b8c2efc570c6e3c39067beee096",
+ "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "shell": "uv run --locked --project /home/rlt/formal/ws/baseline/refuto refuto check-toolchain minimal",
+ "timeout": 600,
+ "extra_env": {}
+}

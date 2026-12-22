@@ -1,0 +1,23 @@
+{
+ "name": "example",
+ "argv": [
+  "uv",
+  "run",
+  "--locked",
+  "--project",
+  "/home/rlt/formal/ws/baseline/refuto",
+  "refuto",
+  "example",
+  "/home/rlt/formal/ws/example/fixture"
+ ],
+ "cwd": "/home/rlt/formal/ws/example",
+ "exit": 0,
+ "timed_out": false,
+ "seconds": 1.57,
+ "peak_rss_mb": 97,
+ "stdout_sha256": "2ba056a8e501a8c2c9a79e15c659ea573ddc91417f18b53bfdfee5734a663d83",
+ "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "shell": "uv run --locked --project /home/rlt/formal/ws/baseline/refuto refuto example /home/rlt/formal/ws/example/fixture",
+ "timeout": 600,
+ "extra_env": {}
+}

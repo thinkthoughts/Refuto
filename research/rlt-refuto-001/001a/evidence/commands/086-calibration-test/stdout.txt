@@ -1,0 +1,7 @@
+run: /home/rlt/formal/ws/calibration/run (project)
+exit 0
+
+OAI.Combinatorics.SecondNeighborhood.Main:OAI.SeymourSecondNeighborhood.exists_goodVertex (proved) [audited]
+  hypotheses   nothing-found
+  definitions  incomplete
+  statement    not-applicable

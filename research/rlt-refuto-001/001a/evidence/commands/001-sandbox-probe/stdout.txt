@@ -1,0 +1,7 @@
+user:[4026532318]
+net:[4026532269]
+pid:[4026532267]
+    lo:       0       0    0    0    0     0          0         0        0       0    0    0    0     0       0          0
+no-network
+no-home
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)

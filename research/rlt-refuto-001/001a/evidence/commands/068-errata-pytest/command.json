@@ -1,0 +1,25 @@
+{
+ "name": "errata-pytest",
+ "argv": [
+  "uv",
+  "run",
+  "--locked",
+  "python",
+  "-m",
+  "pytest",
+  "-q",
+  "-rs",
+  "-p",
+  "no:cacheprovider"
+ ],
+ "cwd": "/home/rlt/formal/ws/baseline/errata",
+ "exit": 0,
+ "timed_out": false,
+ "seconds": 1.98,
+ "peak_rss_mb": 93,
+ "stdout_sha256": "e2edb01d708fa49697c4302268a176c486ad7401ab735fd47f7af9d43d08f855",
+ "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "shell": "uv run --locked python -m pytest -q -rs -p no:cacheprovider",
+ "timeout": 600,
+ "extra_env": {}
+}

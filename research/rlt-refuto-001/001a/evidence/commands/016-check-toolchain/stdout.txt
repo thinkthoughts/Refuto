@@ -1,0 +1,10 @@
+[OK] Linux, Python 3.14.6
+[OK] Git — /bin/git
+[OK] Bash — /bin/bash
+[OK] taskset for parallel workers
+[OK] sed --sandbox for definition edits
+[OK] elan — /usr/bin/elan
+[OK] Writable work directory — /home/rlt/formal/ws/stage0
+Project /home/rlt/formal/ws/example/fixture/minimal requires leanprover/lean4:v4.34.1
+[OK] bubblewrap — Lean 4.34.1, Lake version 5.0.0-src+5045d00 (Lean version 4.34.1)
+Toolchain checks passed. Run lake build in the project before refuto test.

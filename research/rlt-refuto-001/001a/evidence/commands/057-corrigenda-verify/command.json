@@ -1,0 +1,21 @@
+{
+ "name": "corrigenda-verify",
+ "argv": [
+  "uv",
+  "run",
+  "--locked",
+  "corrigenda",
+  "verify",
+  "--json"
+ ],
+ "cwd": "/home/rlt/formal/ws/baseline/corrigenda",
+ "exit": 0,
+ "timed_out": false,
+ "seconds": 0.87,
+ "peak_rss_mb": 71,
+ "stdout_sha256": "06b9b5bad41eca5ce9fa25f304e14e2d73498fc68ad765e83f0fd4b99e9c7db5",
+ "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "shell": "uv run --locked corrigenda verify --json",
+ "timeout": 600,
+ "extra_env": {}
+}

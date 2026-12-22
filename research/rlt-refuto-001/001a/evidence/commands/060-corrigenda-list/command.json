@@ -1,0 +1,23 @@
+{
+ "name": "corrigenda-list",
+ "argv": [
+  "uv",
+  "run",
+  "--locked",
+  "corrigenda",
+  "list",
+  "--denominator",
+  "in",
+  "--json"
+ ],
+ "cwd": "/home/rlt/formal/ws/baseline/corrigenda",
+ "exit": 0,
+ "timed_out": false,
+ "seconds": 0.57,
+ "peak_rss_mb": 76,
+ "stdout_sha256": "70c019088a9c4ad1d41ef8f6a1c523d69fbdeb25958f8a5065d0dd26b3421bf0",
+ "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "shell": "uv run --locked corrigenda list --denominator in --json",
+ "timeout": 600,
+ "extra_env": {}
+}

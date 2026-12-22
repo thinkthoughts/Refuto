@@ -1,0 +1,29 @@
+{
+ "name": "dry-run",
+ "argv": [
+  "uv",
+  "run",
+  "--locked",
+  "--project",
+  "/home/rlt/formal/ws/baseline/refuto",
+  "refuto",
+  "test",
+  "minimal",
+  "--reference",
+  "references.json",
+  "--edits",
+  "edits/minimal.toml",
+  "--dry-run",
+  "--json"
+ ],
+ "cwd": "/home/rlt/formal/ws/example/fixture",
+ "exit": 0,
+ "timed_out": false,
+ "seconds": 30.84,
+ "peak_rss_mb": 2163,
+ "stdout_sha256": "8671a5216aeef05841fe53da6ccb9a2ab88789abbc5d031c1e807a9b70b99f22",
+ "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "shell": "uv run --locked --project /home/rlt/formal/ws/baseline/refuto refuto test minimal --reference references.json --edits edits/minimal.toml --dry-run --json",
+ "timeout": 600,
+ "extra_env": {}
+}

@@ -1,0 +1,2 @@
+Refuto.Stage0.Mutant.proved : ¬OAI.SeymourSecondNeighborhood.IsOriented fun x x_1 => True
+'Refuto.Stage0.Mutant.proved' depends on axioms: [propext]

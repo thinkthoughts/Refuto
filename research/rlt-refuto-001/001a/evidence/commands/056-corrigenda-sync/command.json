@@ -1,0 +1,18 @@
+{
+ "name": "corrigenda-sync",
+ "argv": [
+  "uv",
+  "sync",
+  "--locked"
+ ],
+ "cwd": "/home/rlt/formal/ws/baseline/corrigenda",
+ "exit": 0,
+ "timed_out": false,
+ "seconds": 1.93,
+ "peak_rss_mb": 78,
+ "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "stderr_sha256": "40e7c1a9306799d01d34a46aacfd3e462168437c36e459da485e0571c3f1651e",
+ "shell": "uv sync --locked",
+ "timeout": 900,
+ "extra_env": {}
+}

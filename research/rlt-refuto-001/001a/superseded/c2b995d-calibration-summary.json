@@ -1,0 +1,115 @@
+{
+ "exit_code": 0,
+ "reasons": [],
+ "rows": [
+  {
+   "target": "OAI.Combinatorics.SecondNeighborhood.Main:OAI.SeymourSecondNeighborhood.exists_goodVertex",
+   "step": "definitions",
+   "direction": "refute",
+   "state": "incomplete",
+   "kind": "bounded",
+   "subject": "Seymour/first_agrees",
+   "verdict": null,
+   "form": null,
+   "bearing": null,
+   "blocking": false,
+   "axioms": null,
+   "reason": "cut-off",
+   "edit": null,
+   "certificate": null
+  },
+  {
+   "target": "OAI.Combinatorics.SecondNeighborhood.Main:OAI.SeymourSecondNeighborhood.exists_goodVertex",
+   "step": "definitions",
+   "direction": "refute",
+   "state": "incomplete",
+   "kind": "bounded",
+   "subject": "Seymour/good_agrees",
+   "verdict": null,
+   "form": null,
+   "bearing": null,
+   "blocking": false,
+   "axioms": null,
+   "reason": "cut-off",
+   "edit": null,
+   "certificate": null
+  },
+  {
+   "target": "OAI.Combinatorics.SecondNeighborhood.Main:OAI.SeymourSecondNeighborhood.exists_goodVertex",
+   "step": "definitions",
+   "direction": "refute",
+   "state": "incomplete",
+   "kind": "bounded",
+   "subject": "Seymour/oriented_agrees",
+   "verdict": null,
+   "form": null,
+   "bearing": null,
+   "blocking": false,
+   "axioms": null,
+   "reason": "cut-off",
+   "edit": null,
+   "certificate": null
+  },
+  {
+   "target": "OAI.Combinatorics.SecondNeighborhood.Main:OAI.SeymourSecondNeighborhood.exists_goodVertex",
+   "step": "definitions",
+   "direction": "refute",
+   "state": "incomplete",
+   "kind": "bounded",
+   "subject": "Seymour/second_agrees",
+   "verdict": null,
+   "form": null,
+   "bearing": null,
+   "blocking": false,
+   "axioms": null,
+   "reason": "cut-off",
+   "edit": null,
+   "certificate": null
+  }
+ ],
+ "edits": [
+  {
+   "sample": "seymour",
+   "reference": "Seymour",
+   "edit": "identity",
+   "source": "identity",
+   "label": "identity",
+   "separations": [
+    "survivor"
+   ],
+   "searches": [],
+   "details": [],
+   "build_changed": false
+  },
+  {
+   "sample": "seymour",
+   "reference": "Seymour",
+   "edit": "loops-allowed",
+   "source": "hand",
+   "label": "not-judged-false",
+   "separations": [
+    "not-surviving"
+   ],
+   "searches": [],
+   "details": [
+    "OAI/Combinatorics/SecondNeighborhood/Basic.lean"
+   ],
+   "build_changed": false
+  },
+  {
+   "sample": "seymour",
+   "reference": "Seymour",
+   "edit": "two-cycles-allowed",
+   "source": "hand",
+   "label": "instance-false",
+   "separations": [
+    "not-surviving"
+   ],
+   "searches": [],
+   "details": [
+    "OAI/Combinatorics/SecondNeighborhood/Basic.lean"
+   ],
+   "build_changed": false
+  }
+ ]
+}

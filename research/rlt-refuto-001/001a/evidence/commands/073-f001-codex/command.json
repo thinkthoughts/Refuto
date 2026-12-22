@@ -1,0 +1,28 @@
+{
+ "name": "f001-codex",
+ "argv": [
+  "uv",
+  "run",
+  "--locked",
+  "python",
+  "-m",
+  "pytest",
+  "-q",
+  "-p",
+  "no:cacheprovider",
+  "--basetemp=/home/rlt/formal/ws/f001",
+  "tests/audit/test_old_toolchains.py::test_open_statements_are_audited_and_only_a_correct_proof_counts[None]"
+ ],
+ "cwd": "/home/rlt/formal/ws/baseline/refuto",
+ "exit": 1,
+ "timed_out": false,
+ "seconds": 242.77,
+ "peak_rss_mb": 2180,
+ "stdout_sha256": "f33b943c8f50a7682563e709e6df9a689e1b0cf6a71d121040a9e964e9276cb9",
+ "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "shell": "uv run --locked python -m pytest -q -p no:cacheprovider --basetemp=/home/rlt/formal/ws/f001 'tests/audit/test_old_toolchains.py::test_open_statements_are_audited_and_only_a_correct_proof_counts[None]'",
+ "timeout": 1200,
+ "extra_env": {
+  "REFUTO_FUZZ_LEAN": "1"
+ }
+}

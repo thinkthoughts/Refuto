@@ -1,0 +1,19 @@
+{
+ "name": "errata-mypy",
+ "argv": [
+  "uv",
+  "run",
+  "--locked",
+  "mypy"
+ ],
+ "cwd": "/home/rlt/formal/ws/baseline/errata",
+ "exit": 0,
+ "timed_out": false,
+ "seconds": 2.58,
+ "peak_rss_mb": 204,
+ "stdout_sha256": "050c52a2b0c61e8b681ef5c485e0bc03340b8d55148e0acef27d744c8be42033",
+ "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "shell": "uv run --locked mypy",
+ "timeout": 600,
+ "extra_env": {}
+}

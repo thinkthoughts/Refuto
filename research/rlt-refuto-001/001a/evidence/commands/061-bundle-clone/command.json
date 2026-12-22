@@ -1,0 +1,21 @@
+{
+ "name": "bundle-clone",
+ "argv": [
+  "git",
+  "clone",
+  "--quiet",
+  "--bare",
+  "/home/rlt/formal/ws/downloads/formal-conjectures.bundle",
+  "/home/rlt/formal/ws/formal-conjectures.git"
+ ],
+ "cwd": "/home/rlt/formal/ws",
+ "exit": 0,
+ "timed_out": false,
+ "seconds": 0.92,
+ "peak_rss_mb": 12,
+ "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "shell": "git clone --quiet --bare /home/rlt/formal/ws/downloads/formal-conjectures.bundle /home/rlt/formal/ws/formal-conjectures.git",
+ "timeout": 600,
+ "extra_env": {}
+}

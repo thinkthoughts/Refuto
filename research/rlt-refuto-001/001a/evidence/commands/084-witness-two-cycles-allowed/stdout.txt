@@ -1,0 +1,2 @@
+Refuto.Stage0.Mutant.proved : ¬¬OAI.SeymourSecondNeighborhood.IsOriented fun i j => i ≠ j
+'Refuto.Stage0.Mutant.proved' does not depend on any axioms

@@ -1,0 +1,6 @@
+run: /home/rlt/formal/ws/calibration/run
+[1/1] OAI.Combinatorics.SecondNeighborhood.Main:OAI.SeymourSecondNeighborhood.exists_goodVertex: started
+[1/1] OAI.Combinatorics.SecondNeighborhood.Main:OAI.SeymourSecondNeighborhood.exists_goodVertex: hypotheses
+[1/1] OAI.Combinatorics.SecondNeighborhood.Main:OAI.SeymourSecondNeighborhood.exists_goodVertex: definitions
+[1/1] OAI.Combinatorics.SecondNeighborhood.Main:OAI.SeymourSecondNeighborhood.exists_goodVertex: statement/separate
+[1/1] OAI.Combinatorics.SecondNeighborhood.Main:OAI.SeymourSecondNeighborhood.exists_goodVertex: done

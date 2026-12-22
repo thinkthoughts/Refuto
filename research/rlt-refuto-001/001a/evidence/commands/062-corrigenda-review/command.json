@@ -1,0 +1,25 @@
+{
+ "name": "corrigenda-review",
+ "argv": [
+  "uv",
+  "run",
+  "--locked",
+  "corrigenda",
+  "review",
+  "--scope",
+  "all",
+  "--json"
+ ],
+ "cwd": "/home/rlt/formal/ws/baseline/corrigenda",
+ "exit": 0,
+ "timed_out": false,
+ "seconds": 2.63,
+ "peak_rss_mb": 81,
+ "stdout_sha256": "3740d53cacd080256ec05bf7e38057c76aec1f29afa32c123ec5a7c7e44b7252",
+ "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "shell": "uv run --locked corrigenda review --scope all --json",
+ "timeout": 600,
+ "extra_env": {
+  "CORRIGENDA_UPSTREAM_REPO": "/home/rlt/formal/ws/formal-conjectures.git"
+ }
+}

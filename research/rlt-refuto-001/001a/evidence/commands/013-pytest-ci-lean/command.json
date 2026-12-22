@@ -1,0 +1,31 @@
+{
+ "name": "pytest-ci-lean",
+ "argv": [
+  "uv",
+  "run",
+  "--locked",
+  "python",
+  "-m",
+  "pytest",
+  "-q",
+  "-rs",
+  "-p",
+  "no:cacheprovider",
+  "--junitxml=/home/rlt/formal/ws/evidence/junit/ci-lean.xml",
+  "tests/install/test_wheel.py::test_the_installed_wheel_audits_and_replays_a_git_project[explicit]",
+  "tests/install/test_wheel.py::test_the_installed_wheel_tests_the_minimal_fixture[recipe]"
+ ],
+ "cwd": "/home/rlt/formal/ws/baseline/refuto",
+ "exit": 0,
+ "timed_out": false,
+ "seconds": 264.52,
+ "peak_rss_mb": 9740,
+ "stdout_sha256": "2086765fa8a6129f8b2aaa1d7acda5a3d41ec25980f33189506807b54c47abc6",
+ "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "shell": "uv run --locked python -m pytest -q -rs -p no:cacheprovider --junitxml=/home/rlt/formal/ws/evidence/junit/ci-lean.xml 'tests/install/test_wheel.py::test_the_installed_wheel_audits_and_replays_a_git_project[explicit]' 'tests/install/test_wheel.py::test_the_installed_wheel_tests_the_minimal_fixture[recipe]'",
+ "timeout": 1800,
+ "extra_env": {
+  "REFUTO_TEST_DIST": "dist",
+  "REFUTO_FUZZ_LEAN": "1"
+ }
+}
