@@ -1,0 +1,43 @@
+upstream = "parity"
+
+[solution]
+module = "Parity.Solution"
+declaration = "Parity.consecutive"
+
+[mutation]
+chain = ["Parity/Defs.lean"]
+
+[[mutation.edit]]
+id = "faithful-restatement"
+sed = 's/n % 2 = 0/n % 2 < 1/'
+instance_false = false
+
+[[mutation.edit]]
+id = "accepts-odd"
+sed = 's/n % 2 = 0/n % 2 < 2/'
+instance_false = true
+
+[[mutation.edit]]
+id = "odd-only"
+sed = 's/n % 2 = 0/n % 2 = 1/'
+instance_false = true
+
+[[mutation.edit]]
+id = "syntax-error"
+sed = 's/n % 2 = 0/n % 2 = = 0/'
+instance_false = false
+
+[[mutation.edit]]
+id = "no-op"
+sed = 's/absent text/anything/'
+instance_false = false
+
+[[mutation.edit]]
+id = "accepts-odd-again"
+sed = 's/= 0$/< 2/'
+instance_false = true
+
+[[mutation.edit]]
+id = "renamed"
+sed = 's/abbrev IsEven/abbrev IsEvenRenamed/'
+instance_false = false

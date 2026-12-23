@@ -1,0 +1,272 @@
+{
+ "schema": "rlt-refuto-001b1/registration/1",
+ "milestone": "RLT-REFUTO-001B1",
+ "registered": "2026-12-22",
+ "branch": "rlt-refuto-001b1",
+ "base_commit": "af71756c7368536fe15f3e84e872d91ca0272f88",
+ "refuto": {
+  "fork": "https://github.com/thinkthoughts/Refuto",
+  "upstream": "https://github.com/pae-labs/Refuto",
+  "fork_main": "7fa4b50aceee4590d8d68a194021b8e4c58c5e25",
+  "revisions": {
+   "baseline": {
+    "commit": "7fa4b50aceee4590d8d68a194021b8e4c58c5e25",
+    "tree": "c343a021d29ac7d0d4b2dc0d9b7508c47fcdb1ad",
+    "role": "accepted 001A baseline"
+   },
+   "pr3": {
+    "commit": "0ec161536f8536f9e98ee1d37c44c66cea008f9e",
+    "tree": "f0ed7fc7f6460538e5a8f485e39e610bab0739e2",
+    "role": "merged between the baseline and PR #4; not in the request, so listed separately"
+   },
+   "pr4": {
+    "commit": "8d1a2deb5302bd6e453f259e4fe511d2abb26cd2",
+    "tree": "ab293887d317f4f311a0fb5487345433f8a72b67",
+    "role": "the planted-audit release under acceptance"
+   },
+   "pr5": {
+    "commit": "9dc763badfea1d962d331778aef183c69902e806",
+    "tree": "ee4920c0c3831a06e74b02a60ea86832275c5be8",
+    "role": "later test-only correction, accounted for separately"
+   }
+  },
+  "pr5_only_changes": [
+   "tests/install/test_wheel.py"
+  ]
+ },
+ "errata": {
+  "fork": "https://github.com/thinkthoughts/Errata",
+  "commit": "db737b049306e207c1b3573a0de71a0f396a1091",
+  "tree": "db6ba4c99153d3bcfe2fc297d808dafea3f3bb76",
+  "recipe": "developments/seymour.toml",
+  "recipe_sha256": "71b8e496fc313a2f57746532ddd8e1e436a553ae7c5c70d658e84c0dd9b70e60",
+  "reference": "references/v1-claude-blind-56/seymour.lean",
+  "reference_sha256": "bd352030c8fe0cf9da2640515bf607da0f6a059f9ea95d5ca8e33c7453b93ee3"
+ },
+ "development": {
+  "repository": "https://github.com/openai/math.git",
+  "commit": "adc7f1241b42e322a6451854ab7e4b4c146bf78a"
+ },
+ "lean": {
+  "toolchain": "leanprover/lean4:v4.34.1",
+  "commit": "5045d0056413266e57c625dcd7c365b10e377c52",
+  "archive": "https://releases.lean-lang.org/lean4/v4.34.1/lean-4.34.1-linux.tar.zst",
+  "archive_sha256": "47bf4bbd78f70c2e9670598ab7124d92b6efb7330ff33e5fbb4030f6fd72e4e4"
+ },
+ "sealed": {
+  "001a": "e7644bbce8224d855eadd7acab7ad7d62542fa077c4305ea6a1994a98848fcce",
+  "001a-addendum-001": "f3934459749cafe9d196df88e54881fd072aaa77606d58f1d036b15773529ff2",
+  "001a-addendum-002": "ea3b59576fdd1c6882279a7b3d132429f74b9f715d498d469400ea412d4b0d76"
+ },
+ "fixtures_sha256": {
+  "fixtures/parity/Parity/Defs.lean": "547b070508f68ba1079c1d54655da0f38c0cd08aaf4d2bff98fb311af01d55eb",
+  "fixtures/parity/Parity/Solution.lean": "8169333edef50fb7d38e8401bc6079201860e385235e9c12dffda7c2a33610de",
+  "fixtures/parity/lake-manifest.json": "9e77786c869e0dd9c4302bb1135281b68c4b21fcf5e3bf474d0f0ff6913ff457",
+  "fixtures/parity/lakefile.toml": "e7b90f6bedfd27df249c1f890635239b182b68015e261e066c0d5b1e4b17dc08",
+  "fixtures/parity/lean-toolchain": "d5edba4e4b8faad9c1baeadb265716d20d03be4d1a2647dc5e35b0c0325bea7b",
+  "fixtures/planted/Reference.lean": "8ad76a01a5c51e8f4d8ab5756afea39739a1f6a497d49e048b2358ca402334d6",
+  "fixtures/planted/audit.toml": "f625316423bd097c210b55d59ec9a4c71bf5604ceb7ca8286e422f7c4959896b",
+  "fixtures/planted/parity.toml": "4ff619c8cf47ab097d6569f759d90083849f0dda33803cab9427cff25b99ccee",
+  "fixtures/unusable-claim/Defs.lean": "a4246c9a1a131d878bc2bd6e329bf358dc00d8a45c1d4e3f1545ab6673b3c0a2",
+  "fixtures/unusable-claim/Reference.lean": "796ffd725d4abbba763ae2b7b27ad7c82cc890e81f4c528bdb9c2dec1470e23f",
+  "fixtures/unusable-claim/parity.toml": "081595cec890b97eaa148a63893b5a386eb82ded9a2f5c4a94eddf5c7052cddc",
+  "calibration/lake-manifest.json": "b84cb653dc10c18bfedd195e9c529b7534350f8ef12226af250bddd010f74ebd",
+  "calibration/lakefile.toml": "da8d8e522dae6589170525ab65ac5d14f334b79b587f9e0e44bc67d13d6269c7"
+ },
+ "budgets": {
+  "control_seconds_per_edit_and_step": 20,
+  "negative_control_seconds": 10,
+  "calibration_seconds_per_edit_and_step": 60,
+  "jobs": 2,
+  "seed": 0,
+  "search": "mechanical (model-free)"
+ },
+ "resources": {
+  "disk_mb": 7000,
+  "disk_calibration_mb": 12000,
+  "memory_available_mb": 3000,
+  "memory_available_calibration_mb": 6500
+ },
+ "timing_test": {
+  "id": "tests.search.agent.test_isolation::test_bridge_idle_timeout_bounds_and_extends_slow_tool_calls",
+  "node": "tests/search/agent/test_isolation.py::test_bridge_idle_timeout_bounds_and_extends_slow_tool_calls",
+  "reruns": 10,
+  "rule": "if this test alone fails in the full suite, the suite is INCONCLUSIVE-then-resolved: PASS only if 10 of 10 isolated reruns pass; the first failure is still reported. Any other failing test is a FAIL."
+ },
+ "control": {
+  "exit": 0,
+  "result_exit": 0,
+  "replay_exit": 0,
+  "definitions": {
+   "identity": [
+    "undetected",
+    "",
+    "yes"
+   ],
+   "faithful-restatement": [
+    "undetected",
+    "",
+    "yes"
+   ],
+   "accepts-odd": [
+    "detected",
+    "even_agrees,one_is_odd",
+    "yes"
+   ],
+   "odd-only": [
+    "detected",
+    "even_agrees,one_is_odd,zero_is_even",
+    "no:Parity/Solution.lean"
+   ],
+   "syntax-error": [
+    "broken",
+    "",
+    "-"
+   ],
+   "no-op": [
+    "invalid",
+    "",
+    "-"
+   ],
+   "accepts-odd-again": [
+    "duplicate",
+    "=accepts-odd",
+    "-"
+   ],
+   "renamed": [
+    "reference-broken",
+    "",
+    "-"
+   ]
+  },
+  "statement": {
+   "identity": [
+    "survivor",
+    []
+   ],
+   "faithful-restatement": [
+    "survivor",
+    []
+   ],
+   "accepts-odd": [
+    "survivor",
+    [
+     "even_agrees",
+     "one_is_odd"
+    ]
+   ],
+   "odd-only": [
+    "not-surviving",
+    []
+   ],
+   "syntax-error": [
+    "broken",
+    []
+   ],
+   "no-op": [
+    "invalid",
+    []
+   ],
+   "accepts-odd-again": [
+    "duplicate",
+    []
+   ],
+   "renamed": [
+    "not-surviving",
+    []
+   ]
+  }
+ },
+ "negative_controls": {
+  "false-reference": {
+   "exit": 2,
+   "what": "a reference that claims 1 is even; the identity run is refuted"
+  },
+  "unusable-claim": {
+   "exit": 2,
+   "what": "a project without the ℕ notation: no candidate of even_agrees elaborates; the statement step must refuse the identity control"
+  },
+  "unusable-claim-definitions-only": {
+   "exit": 0,
+   "what": "the same with the definitions step only; records how an edit is labelled when every candidate of a claim failed to elaborate. The acceptance label for that edit is INCONCLUSIVE whatever the tool prints"
+  },
+  "minimal-budget": {
+   "exit": 0,
+   "what": "--iterations 1, definitions only: undetected edits whose claims were not exhausted are INCONCLUSIVE"
+  },
+  "tampered": {
+   "certificate-deleted": 1,
+   "certificate-sorry": 1,
+   "certificate-extra-axiom": 1,
+   "row-hidden": 1,
+   "project-changed": 2
+  },
+  "weakened-goal": {
+   "what": "a certificate whose statement is replaced by True, name kept. The independent goal check must reject it. Whether `refuto replay` rejects it is recorded as a finding, not required"
+  }
+ },
+ "calibration": {
+  "exit": 0,
+  "replay_exit": 0,
+  "edits": [
+   "loops-allowed",
+   "two-cycles-allowed",
+   "in-neighbors",
+   "second-may-be-self",
+   "second-may-be-first",
+   "second-any-predecessor",
+   "good-strict",
+   "good-reversed"
+  ],
+  "must_be_undetected": [
+   "identity",
+   "loops-allowed",
+   "second-may-be-self"
+  ],
+  "discrepancies": [
+   "two-cycles-allowed",
+   "in-neighbors",
+   "second-may-be-first",
+   "second-any-predecessor",
+   "good-strict",
+   "good-reversed"
+  ],
+  "minimum_detected": 1,
+  "identity_proof": "yes"
+ },
+ "goals": {
+  "parity": {
+   "even_agrees": "¬ ∀ n : Nat, Parity.IsEven n ↔ ¬ (n % 2 = 1)",
+   "one_is_odd": "¬ ¬ Parity.IsEven 1",
+   "zero_is_even": "¬ Parity.IsEven 0"
+  },
+  "seymour": {
+   "oriented_agrees": "¬ ∀ (n : ℕ) (r : Fin n → Fin n → Prop) [DecidableRel r], OAI.SeymourSecondNeighborhood.IsOriented r ↔ ((∀ v, ¬ r v v) ∧ ∀ u v, r u v → ¬ r v u)",
+   "first_agrees": "¬ ∀ (n : ℕ) (r : Fin n → Fin n → Prop) [DecidableRel r], ((∀ v, ¬ r v v) ∧ ∀ u v, r u v → ¬ r v u) → ∀ v w : Fin n, w ∈ OAI.SeymourSecondNeighborhood.firstNeighbors r v ↔ w ∈ (Finset.univ.filter (fun u => r v u))",
+   "second_agrees": "¬ ∀ (n : ℕ) (r : Fin n → Fin n → Prop) [DecidableRel r], ((∀ v, ¬ r v v) ∧ ∀ u v, r u v → ¬ r v u) → ∀ v w : Fin n, w ∈ OAI.SeymourSecondNeighborhood.secondNeighbors r v ↔ w ∈ (Finset.univ.filter (fun w => w ∉ ({v} : Finset (Fin n)) ∪ Finset.univ.filter (fun u => r v u) ∧ ∃ u, r v u ∧ r u w))",
+   "good_agrees": "¬ ∀ (n : ℕ) (r : Fin n → Fin n → Prop) [DecidableRel r], ((∀ v, ¬ r v v) ∧ ∀ u v, r u v → ¬ r v u) → ∀ v : Fin n, OAI.SeymourSecondNeighborhood.GoodVertex r v ↔ (Finset.univ.filter (fun u => r v u)).card ≤ (Finset.univ.filter (fun w => w ∉ ({v} : Finset (Fin n)) ∪ Finset.univ.filter (fun u => r v u) ∧ ∃ u, r v u ∧ r u w)).card"
+  }
+ },
+ "statements": {
+  "parity": {
+   "namespace": "Parity.",
+   "module": "Parity.Solution",
+   "chain": "Parity.Defs",
+   "theorem": "Parity.consecutive",
+   "binders": "(n : Nat)",
+   "body": "Parity.IsEven (n * (n + 1))"
+  },
+  "seymour": {
+   "namespace": "OAI.",
+   "module": "OAI.Combinatorics.SecondNeighborhood.Main",
+   "chain": "OAI.Combinatorics.SecondNeighborhood.Model",
+   "theorem": "OAI.SeymourSecondNeighborhood.exists_goodVertex",
+   "binders": "{V : Type*} [Fintype V] [DecidableEq V] [Nonempty V] (r : V → V → Prop) (hr : OAI.SeymourSecondNeighborhood.IsOriented r)",
+   "body": "∃ v, OAI.SeymourSecondNeighborhood.GoodVertex r v"
+  }
+ },
+ "codex": {
+  "test": "tests/audit/test_old_toolchains.py::test_open_statements_are_audited_and_only_a_correct_proof_counts[None]",
+  "pin": "0.172.0"
+ }
+}

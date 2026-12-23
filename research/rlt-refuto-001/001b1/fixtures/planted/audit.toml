@@ -1,0 +1,7 @@
+[audit]
+steps = ["definitions", "statement"]
+
+[planted]
+sample = "parity.toml"
+reference = "Reference.lean"
+selection = "hand"
