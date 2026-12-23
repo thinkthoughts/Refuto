@@ -1,0 +1,5 @@
+/w/Rlt75.lean:37:8: warning: declaration uses `sorry`
+/w/Rlt75.lean:39:8: warning: declaration uses `sorry`
+/w/Rlt75.lean:41:8: warning: declaration uses `sorry`
+'Refuto.Fuzz.Cand.cc082d218eaf19398d683a464' does not depend on any axioms
+refuto.kernel	Refuto.Fuzz.Cand.cc082d218eaf19398d683a464	true

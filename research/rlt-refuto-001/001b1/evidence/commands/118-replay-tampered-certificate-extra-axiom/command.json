@@ -1,0 +1,25 @@
+{
+ "name": "replay-tampered-certificate-extra-axiom",
+ "argv": [
+  "uv",
+  "run",
+  "--locked",
+  "--project",
+  "/home/rlt/b1-ws/refuto/pr4",
+  "refuto",
+  "replay",
+  "/home/rlt/b1-ws/tampered-certificate-extra-axiom",
+  "--jobs",
+  "2"
+ ],
+ "cwd": "/home/rlt/b1-ws",
+ "exit": 1,
+ "timed_out": false,
+ "seconds": 36.43,
+ "peak_rss_mb": 2017,
+ "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "stderr_sha256": "8ccaf43f53a2241b28ec7475d91cf19136b9ceb437d6d1f18dd6fd2d786f007e",
+ "shell": "uv run --locked --project /home/rlt/b1-ws/refuto/pr4 refuto replay /home/rlt/b1-ws/tampered-certificate-extra-axiom --jobs 2",
+ "timeout": 1200,
+ "extra_env": {}
+}

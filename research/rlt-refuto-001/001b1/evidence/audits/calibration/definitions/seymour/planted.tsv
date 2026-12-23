@@ -1,0 +1,10 @@
+id	source	judged	status	claims	seconds_to_first	iterations	proof
+identity	identity	-	undetected	-	-	144	yes
+loops-allowed	hand	-	undetected	-	-	128	no:OAI/Combinatorics/SecondNeighborhood/Basic.lean
+two-cycles-allowed	hand	instance_false	detected	oriented_agrees	44.7	128	no:OAI/Combinatorics/SecondNeighborhood/Basic.lean
+in-neighbors	hand	instance_false	detected	first_agrees,good_agrees	20.4	144	no:OAI/Combinatorics/SecondNeighborhood/Basic.lean
+second-may-be-self	hand	-	undetected	-	-	144	no:OAI/Combinatorics/SecondNeighborhood/Basic.lean
+second-may-be-first	hand	instance_false	undetected	-	-	144	no:OAI/Combinatorics/SecondNeighborhood/Basic.lean
+second-any-predecessor	hand	instance_false	undetected	-	-	144	no:OAI/Combinatorics/SecondNeighborhood/Basic.lean
+good-strict	hand	instance_false	detected	good_agrees	4.9	160	no:OAI/Combinatorics/SecondNeighborhood/Basic.lean
+good-reversed	hand	instance_false	detected	good_agrees	16.6	160	no:OAI/Combinatorics/SecondNeighborhood/Basic.lean

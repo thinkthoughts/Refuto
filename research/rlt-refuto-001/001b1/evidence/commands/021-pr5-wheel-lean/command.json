@@ -1,0 +1,31 @@
+{
+ "name": "pr5-wheel-lean",
+ "argv": [
+  "uv",
+  "run",
+  "--locked",
+  "python",
+  "-m",
+  "pytest",
+  "-q",
+  "-rs",
+  "-p",
+  "no:cacheprovider",
+  "--junitxml=/home/rlt/b1-ws/evidence/junit/pr5-wheel-lean.xml",
+  "tests/install/test_wheel.py::test_the_installed_wheel_audits_and_replays_a_git_project[explicit]",
+  "tests/install/test_wheel.py::test_the_installed_wheel_tests_the_minimal_fixture[recipe]"
+ ],
+ "cwd": "/home/rlt/b1-ws/refuto/pr5",
+ "exit": 0,
+ "timed_out": false,
+ "seconds": 235.88,
+ "peak_rss_mb": 2257,
+ "stdout_sha256": "70793ea65e0319955836a7c329f8e0c1a23e0f0ae636d04e5bec157d1baf74b0",
+ "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "shell": "uv run --locked python -m pytest -q -rs -p no:cacheprovider --junitxml=/home/rlt/b1-ws/evidence/junit/pr5-wheel-lean.xml 'tests/install/test_wheel.py::test_the_installed_wheel_audits_and_replays_a_git_project[explicit]' 'tests/install/test_wheel.py::test_the_installed_wheel_tests_the_minimal_fixture[recipe]'",
+ "timeout": 1800,
+ "extra_env": {
+  "REFUTO_TEST_DIST": "dist",
+  "REFUTO_FUZZ_LEAN": "1"
+ }
+}

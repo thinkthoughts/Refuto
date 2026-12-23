@@ -1,0 +1,37 @@
+{
+  "argv": [
+    "audit",
+    "/home/rlt/b1-ws/unusable-claim/parity",
+    "--config",
+    "audit.toml",
+    "--run-dir",
+    "run",
+    "--max-total-time",
+    "10s",
+    "--jobs",
+    "2"
+  ],
+  "parameters": {
+    "cmd": "audit",
+    "directory": "/home/rlt/b1-ws/unusable-claim/parity",
+    "config": "/home/rlt/b1-ws/unusable-claim/audit.toml",
+    "config_sha256": "49bdbfb9e2cffae7a552fec687666f303a4e7fb0b9ad749d34ce335517e65c45",
+    "run_dir": "/home/rlt/b1-ws/unusable-claim/run",
+    "max_total_time": 10,
+    "jobs": 2,
+    "workers": 1,
+    "seed": 0,
+    "proof_jobs": 1,
+    "iterations": null,
+    "agent_jobs": 1,
+    "sample": "parity",
+    "oracle": "oracles/0001/Reference.lean",
+    "edits": "hand",
+    "lean_option": [],
+    "control": null
+  },
+  "config": "4406f8d47308f5ec2fe7f1e95a291a6fef1a2f69ff4cdc6447030ad96b7a5c3a",
+  "refuto_commit": "8d1a2deb5302bd6e453f259e4fe511d2abb26cd2",
+  "dirty": false,
+  "started": "2026-12-23T06:19:47Z"
+}

@@ -1,0 +1,22 @@
+{
+ "name": "checkout-pr4",
+ "argv": [
+  "git",
+  "-C",
+  "/home/rlt/b1-ws/refuto/pr4",
+  "checkout",
+  "--quiet",
+  "--detach",
+  "8d1a2deb5302bd6e453f259e4fe511d2abb26cd2"
+ ],
+ "cwd": "/home/rlt/b1-ws",
+ "exit": 0,
+ "timed_out": false,
+ "seconds": 0.03,
+ "peak_rss_mb": 0,
+ "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "shell": "git -C /home/rlt/b1-ws/refuto/pr4 checkout --quiet --detach 8d1a2deb5302bd6e453f259e4fe511d2abb26cd2",
+ "timeout": 600,
+ "extra_env": {}
+}

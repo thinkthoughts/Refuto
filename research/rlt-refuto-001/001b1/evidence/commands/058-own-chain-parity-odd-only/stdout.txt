@@ -1,0 +1,2 @@
+✔ [2/2] Built Parity.Defs (268ms)
+Build completed successfully (2 jobs).

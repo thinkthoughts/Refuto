@@ -1,0 +1,25 @@
+{
+ "name": "replay-tampered-project-changed",
+ "argv": [
+  "uv",
+  "run",
+  "--locked",
+  "--project",
+  "/home/rlt/b1-ws/refuto/pr4",
+  "refuto",
+  "replay",
+  "/home/rlt/b1-ws/tampered-project-changed",
+  "--jobs",
+  "2"
+ ],
+ "cwd": "/home/rlt/b1-ws",
+ "exit": 2,
+ "timed_out": false,
+ "seconds": 8.26,
+ "peak_rss_mb": 1989,
+ "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "stderr_sha256": "0de3b016ad8f1c1c16ce511116c548877bdfa71ba12dd1e19d122438d0b0fceb",
+ "shell": "uv run --locked --project /home/rlt/b1-ws/refuto/pr4 refuto replay /home/rlt/b1-ws/tampered-project-changed --jobs 2",
+ "timeout": 1200,
+ "extra_env": {}
+}

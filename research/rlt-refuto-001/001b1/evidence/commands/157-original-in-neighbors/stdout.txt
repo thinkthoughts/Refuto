@@ -1,0 +1,39 @@
+/w/Rlt156.lean:67:8: warning: declaration uses `sorry`
+/w/Rlt156.lean:70:8: warning: declaration uses `sorry`
+/w/Rlt156.lean:73:8: warning: declaration uses `sorry`
+/w/Rlt156.lean:76:8: warning: declaration uses `sorry`
+/w/Rlt156.lean:97:6: error: refuto: not refuted
+h :
+  ∀ (n : ℕ) (r : Fin n → Fin n → Prop) [inst : DecidableRel r],
+    RefOriented r → ∀ (v w : Fin n), w ∈ firstNeighbors r v ↔ w ∈ refFirst r v
+⊢ (1 ∈ firstNeighbors (fun x0 x1 => (x0, x1) ∈ [(0, 1)]) 0 ↔ 1 ∈ refFirst (fun x0 x1 => (x0, x1) ∈ [(0, 1)]) 0) → False
+/w/Rlt156.lean:90:46: warning: This simp argument is unused:
+  secondNeighbors
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [firstNeighbors, GoodVertex, refFirst, refSecond, RefGood]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/w/Rlt156.lean:90:63: warning: This simp argument is unused:
+  GoodVertex
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [firstNeighbors, secondNeighbors, refFirst, refSecond, RefGood]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/w/Rlt156.lean:90:85: warning: This simp argument is unused:
+  refSecond
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [firstNeighbors, secondNeighbors, GoodVertex, refFirst, RefGood]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/w/Rlt156.lean:90:96: warning: This simp argument is unused:
+  RefGood
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [firstNeighbors, secondNeighbors, GoodVertex, refFirst, refSecond]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Refuto.Fuzz.Cand.ced7bd9f1cb5c28d4fe735dec' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+refuto.kernel	Refuto.Fuzz.Cand.ced7bd9f1cb5c28d4fe735dec	true

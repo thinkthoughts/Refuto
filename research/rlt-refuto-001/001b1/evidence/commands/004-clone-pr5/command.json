@@ -1,0 +1,22 @@
+{
+ "name": "clone-pr5",
+ "argv": [
+  "git",
+  "clone",
+  "--quiet",
+  "--no-local",
+  "--no-checkout",
+  "/home/rlt/b1-ws/refuto/pr4",
+  "/home/rlt/b1-ws/refuto/pr5"
+ ],
+ "cwd": "/home/rlt/b1-ws",
+ "exit": 0,
+ "timed_out": false,
+ "seconds": 0.07,
+ "peak_rss_mb": 0,
+ "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "shell": "git clone --quiet --no-local --no-checkout /home/rlt/b1-ws/refuto/pr4 /home/rlt/b1-ws/refuto/pr5",
+ "timeout": 600,
+ "extra_env": {}
+}

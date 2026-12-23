@@ -1,0 +1,12 @@
+sssss.........ssssssss.                                                  [100%]
+=========================== short test summary info ============================
+SKIPPED [5] tests/conftest.py:33: set REFUTO_MATHLIB=<Lake package with Mathlib>
+SKIPPED [1] tests/kernel/test_retain.py:92: set REFUTO_OLD_ELAN to an elan home with leanprover/lean4:v4.36.0
+SKIPPED [1] tests/kernel/test_retain.py:125: set REFUTO_OLD_ELAN to an elan home with leanprover/lean4:v4.36.0
+SKIPPED [1] tests/kernel/test_retain.py:153: set REFUTO_OLD_ELAN to an elan home with leanprover/lean4:v4.36.0
+SKIPPED [1] tests/kernel/test_retain.py:170: set REFUTO_OLD_ELAN to an elan home with leanprover/lean4:v4.36.0
+SKIPPED [1] tests/kernel/test_retain.py:92: set REFUTO_OLD_ELAN to an elan home with leanprover/lean4:v4.17.0
+SKIPPED [1] tests/kernel/test_retain.py:125: set REFUTO_OLD_ELAN to an elan home with leanprover/lean4:v4.17.0
+SKIPPED [1] tests/kernel/test_retain.py:153: set REFUTO_OLD_ELAN to an elan home with leanprover/lean4:v4.17.0
+SKIPPED [1] tests/kernel/test_retain.py:170: set REFUTO_OLD_ELAN to an elan home with leanprover/lean4:v4.17.0
+10 passed, 13 skipped, 197 deselected in 58.86s

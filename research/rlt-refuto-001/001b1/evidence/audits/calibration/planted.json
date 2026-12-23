@@ -1,0 +1,123 @@
+{
+  "dataset": "/home/rlt/b1-ws/calibration/seymour.toml",
+  "tier": "full",
+  "steps": [
+    "definitions",
+    "statement"
+  ],
+  "guided": false,
+  "edits": "hand",
+  "inputs": [
+    {
+      "kind": "planted",
+      "sample": "seymour",
+      "path": "definitions/seymour"
+    },
+    {
+      "kind": "separation",
+      "sample": "seymour",
+      "path": "statement/separate/seymour/separation.json"
+    }
+  ],
+  "not_run": [],
+  "bindings": [
+    {
+      "sample": "seymour",
+      "recipe": "/home/rlt/b1-ws/calibration/seymour.toml",
+      "binding": {
+        "upstream": "openai-math",
+        "solution_module": "OAI.Combinatorics.SecondNeighborhood.Main",
+        "theorem": "OAI.SeymourSecondNeighborhood.exists_goodVertex"
+      },
+      "programs": {
+        "identity": [
+          "identity",
+          ""
+        ],
+        "loops-allowed": [
+          "hand",
+          "s/  loopless : ∀ v, ¬ r v v/  loopless : ∀ v, r v v → r v v/"
+        ],
+        "two-cycles-allowed": [
+          "hand",
+          "s/  asymmetric : ∀ {u v}, r u v → ¬ r v u/  asymmetric : ∀ {u v}, r u v → r u v/"
+        ],
+        "in-neighbors": [
+          "hand",
+          "s/exact Finset.univ.filter (r v)/exact Finset.univ.filter (fun w => r w v)/"
+        ],
+        "second-may-be-self": [
+          "hand",
+          "s/    w ≠ v ∧ ¬ r v w ∧ ∃ u, r v u ∧ r u w)/    ¬ r v w ∧ ∃ u, r v u ∧ r u w)/"
+        ],
+        "second-may-be-first": [
+          "hand",
+          "s/    w ≠ v ∧ ¬ r v w ∧ ∃ u, r v u ∧ r u w)/    w ≠ v ∧ ∃ u, r v u ∧ r u w)/"
+        ],
+        "second-any-predecessor": [
+          "hand",
+          "s/    w ≠ v ∧ ¬ r v w ∧ ∃ u, r v u ∧ r u w)/    w ≠ v ∧ ¬ r v w ∧ ∃ u, r u w)/"
+        ],
+        "good-strict": [
+          "hand",
+          "s/(firstNeighbors r v).card ≤ (secondNeighbors r v).card/(firstNeighbors r v).card < (secondNeighbors r v).card/"
+        ],
+        "good-reversed": [
+          "hand",
+          "s/(firstNeighbors r v).card ≤ (secondNeighbors r v).card/(secondNeighbors r v).card ≤ (firstNeighbors r v).card/"
+        ]
+      }
+    }
+  ],
+  "definition_witnesses": {
+    "identity": [],
+    "loops-allowed": [],
+    "two-cycles-allowed": [
+      [
+        "seymour/oriented_agrees",
+        "ce6b38797da4b5f6f83f692791ba30096d9bc9170455ee66479234b2d0a0b0ac"
+      ]
+    ],
+    "in-neighbors": [
+      [
+        "seymour/good_agrees",
+        "ca5217acfc4c2588d25243f4a8f7e35293c7f0b5abdbf2e735709bdf0084d0ce"
+      ],
+      [
+        "seymour/good_agrees",
+        "0c051014b4257d786e1513bc58b214a2d2210e2477516616ac6043d5f358ff25"
+      ],
+      [
+        "seymour/first_agrees",
+        "e5881595ab7691a0f12540304f15e545e66184daaa37454028f1a4e2576c58c6"
+      ],
+      [
+        "seymour/first_agrees",
+        "ed7bd9f1cb5c28d4fe735decff3735c97590458e3368908f88f631d1b9caa260"
+      ]
+    ],
+    "second-may-be-self": [],
+    "second-may-be-first": [],
+    "second-any-predecessor": [],
+    "good-strict": [
+      [
+        "seymour/good_agrees",
+        "44792042923f9570db87f156b0da49c9c225805a63ca532f5953cc55b329508a"
+      ],
+      [
+        "seymour/good_agrees",
+        "7cca0a82713130d677bc6b779d5e326a8e8f79595f9ada3690f209bac33e1798"
+      ],
+      [
+        "seymour/good_agrees",
+        "22c37b335a1420cef25039483efcabf53572daac8797fa7866322c04bd583c37"
+      ]
+    ],
+    "good-reversed": [
+      [
+        "seymour/good_agrees",
+        "0c051014b4257d786e1513bc58b214a2d2210e2477516616ac6043d5f358ff25"
+      ]
+    ]
+  }
+}

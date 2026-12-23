@@ -1,0 +1,31 @@
+{
+ "name": "audit-unusable-claim",
+ "argv": [
+  "uv",
+  "run",
+  "--locked",
+  "--project",
+  "/home/rlt/b1-ws/refuto/pr4",
+  "refuto",
+  "audit",
+  "/home/rlt/b1-ws/unusable-claim/parity",
+  "--config",
+  "audit.toml",
+  "--run-dir",
+  "run",
+  "--max-total-time",
+  "10s",
+  "--jobs",
+  "2"
+ ],
+ "cwd": "/home/rlt/b1-ws/unusable-claim",
+ "exit": 2,
+ "timed_out": false,
+ "seconds": 98.13,
+ "peak_rss_mb": 2589,
+ "stdout_sha256": "0b3df80b1b04df7a3364d90227cac763034a3673d6b8a4a52053d57ada0d094f",
+ "stderr_sha256": "a1f27b399172d47669e75075a15b77f286ef78ab24a533d6b1832c54eee92f99",
+ "shell": "uv run --locked --project /home/rlt/b1-ws/refuto/pr4 refuto audit /home/rlt/b1-ws/unusable-claim/parity --config audit.toml --run-dir run --max-total-time 10s --jobs 2",
+ "timeout": 1200,
+ "extra_env": {}
+}

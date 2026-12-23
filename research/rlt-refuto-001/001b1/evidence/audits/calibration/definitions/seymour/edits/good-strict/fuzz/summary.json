@@ -1,0 +1,16 @@
+{
+  "target_set": "seymour",
+  "iterations": 160,
+  "checked": 142,
+  "rounds": 10,
+  "errors": 0,
+  "unfinished": 15,
+  "seconds": 60.1,
+  "targets": 4,
+  "with_signature": 4,
+  "found": 1,
+  "stalled": 0,
+  "exhausted": 0,
+  "unelaborated": 0,
+  "rejected": 0
+}

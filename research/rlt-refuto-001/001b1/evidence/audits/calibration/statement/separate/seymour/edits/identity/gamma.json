@@ -1,0 +1,1990 @@
+{
+  "baseline": "original-gamma.json",
+  "modules": [
+    "OAI.Combinatorics.SecondNeighborhood.Model",
+    "OAI.Combinatorics.SecondNeighborhood.Basic",
+    "OAI.Combinatorics.SecondNeighborhood.PruningDefinitions",
+    "OAI.Combinatorics.SecondNeighborhood.ReductionCore",
+    "OAI.Combinatorics.SecondNeighborhood.Deletion",
+    "OAI.Combinatorics.SecondNeighborhood.ExtremalCounting",
+    "OAI.Combinatorics.SecondNeighborhood.MatrixMaps",
+    "OAI.Combinatorics.SecondNeighborhood.Reindex",
+    "OAI.Combinatorics.SecondNeighborhood.TransitiveBlowup",
+    "OAI.Combinatorics.SecondNeighborhood.AugmentedGraph",
+    "OAI.Combinatorics.SecondNeighborhood.ExtremalImages",
+    "OAI.Combinatorics.SecondNeighborhood.KernelRestriction",
+    "OAI.Combinatorics.SecondNeighborhood.MatrixMapsCommute",
+    "OAI.Combinatorics.SecondNeighborhood.MinimalCounterexample",
+    "OAI.Combinatorics.SecondNeighborhood.ExtremalCompatibility",
+    "OAI.Combinatorics.SecondNeighborhood.SubsetDeficit",
+    "OAI.Combinatorics.SecondNeighborhood.CoverPruning",
+    "OAI.Combinatorics.SecondNeighborhood.KernelConflict",
+    "OAI.Combinatorics.SecondNeighborhood.AugmentedMatching",
+    "OAI.Combinatorics.SecondNeighborhood.ExtremalContradiction",
+    "OAI.Combinatorics.SecondNeighborhood.KernelIndependence",
+    "OAI.Combinatorics.SecondNeighborhood.CompositeRankBound",
+    "OAI.Combinatorics.SecondNeighborhood.Reduction",
+    "OAI.Combinatorics.SecondNeighborhood.GenericRankCoefficients",
+    "OAI.Combinatorics.SecondNeighborhood.MatrixMapsPolynomial",
+    "OAI.Combinatorics.SecondNeighborhood.GenericRankGlobalMinors",
+    "OAI.Combinatorics.SecondNeighborhood.GenericRankSelection",
+    "OAI.Combinatorics.SecondNeighborhood.RankBoundFromMinors",
+    "OAI.Combinatorics.SecondNeighborhood.AugmentedRankBound",
+    "OAI.Combinatorics.SecondNeighborhood.Pruning",
+    "OAI.Combinatorics.SecondNeighborhood.Main"
+  ],
+  "rows": [
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.Model",
+      "name": "OAI.SeymourSecondNeighborhood.IsOriented.asymmetric",
+      "status": "unchanged",
+      "axioms": []
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.Model",
+      "name": "OAI.SeymourSecondNeighborhood.IsOriented.loopless",
+      "status": "unchanged",
+      "axioms": []
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.Basic",
+      "name": "OAI.SeymourSecondNeighborhood.first_second_disjoint",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.Basic",
+      "name": "OAI.SeymourSecondNeighborhood.no_two_step_self",
+      "status": "unchanged",
+      "axioms": []
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.Basic",
+      "name": "OAI.SeymourSecondNeighborhood.secondNeighbors_eq_image_sdiff",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.Basic",
+      "name": "OAI.SeymourSecondNeighborhood.mem_image",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.Basic",
+      "name": "OAI.SeymourSecondNeighborhood.mem_secondNeighbors",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.Basic",
+      "name": "OAI.SeymourSecondNeighborhood.mem_image_image_singleton",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.Basic",
+      "name": "OAI.SeymourSecondNeighborhood.image_empty",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.Basic",
+      "name": "OAI.SeymourSecondNeighborhood.image_relation_mono",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.Basic",
+      "name": "OAI.SeymourSecondNeighborhood.self_not_mem_firstNeighbors",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.Basic",
+      "name": "OAI.SeymourSecondNeighborhood.sink_firstNeighbors_eq_empty",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.Basic",
+      "name": "OAI.SeymourSecondNeighborhood.mem_firstNeighbors",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.Basic",
+      "name": "OAI.SeymourSecondNeighborhood.self_not_mem_secondNeighbors",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.Basic",
+      "name": "OAI.SeymourSecondNeighborhood.image_mono",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.Basic",
+      "name": "OAI.SeymourSecondNeighborhood.image_univ_eq_univ",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.Basic",
+      "name": "OAI.SeymourSecondNeighborhood.image_union",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.Basic",
+      "name": "OAI.SeymourSecondNeighborhood.sink_goodVertex",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.Basic",
+      "name": "OAI.SeymourSecondNeighborhood.firstNeighbors_subset_image",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.Basic",
+      "name": "OAI.SeymourSecondNeighborhood.image_singleton",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.Basic",
+      "name": "OAI.SeymourSecondNeighborhood.exists_sink_implies_conjecture",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.Basic",
+      "name": "OAI.SeymourSecondNeighborhood.IsOriented.of_asymmetric",
+      "status": "unchanged",
+      "axioms": []
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.Basic",
+      "name": "OAI.SeymourSecondNeighborhood.IsOriented.mono",
+      "status": "unchanged",
+      "axioms": []
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.Basic",
+      "name": "OAI.SeymourSecondNeighborhood.sink_secondNeighbors_eq_empty",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.PruningDefinitions",
+      "name": "OAI.SeymourSecondNeighborhood.Pruning.mem_H",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.PruningDefinitions",
+      "name": "OAI.SeymourSecondNeighborhood.Pruning.PruningResult.subset_left",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.PruningDefinitions",
+      "name": "OAI.SeymourSecondNeighborhood.Pruning.H_eq_empty_of_conflictFree",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.PruningDefinitions",
+      "name": "OAI.SeymourSecondNeighborhood.Pruning.exists_pruning_of_conflictFree",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.PruningDefinitions",
+      "name": "OAI.SeymourSecondNeighborhood.Pruning.conflictFree_left_not_covers_Z",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.PruningDefinitions",
+      "name": "OAI.SeymourSecondNeighborhood.Pruning.PruningResult.no_conflicts",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.PruningDefinitions",
+      "name": "OAI.SeymourSecondNeighborhood.Pruning.rightImage_mono",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.PruningDefinitions",
+      "name": "OAI.SeymourSecondNeighborhood.Pruning.PruningResult.subset_right",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.PruningDefinitions",
+      "name": "OAI.SeymourSecondNeighborhood.Pruning.Z_eq_inter",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.PruningDefinitions",
+      "name": "OAI.SeymourSecondNeighborhood.Pruning.leftImage_mono",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.PruningDefinitions",
+      "name": "OAI.SeymourSecondNeighborhood.Pruning.PruningResult.retain_right",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.PruningDefinitions",
+      "name": "OAI.SeymourSecondNeighborhood.Pruning.mem_Z",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.PruningDefinitions",
+      "name": "OAI.SeymourSecondNeighborhood.Pruning.rightImage_empty",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.PruningDefinitions",
+      "name": "OAI.SeymourSecondNeighborhood.Pruning.leftImage_empty",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.PruningDefinitions",
+      "name": "OAI.SeymourSecondNeighborhood.Pruning.pruningResult_self",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.PruningDefinitions",
+      "name": "OAI.SeymourSecondNeighborhood.Pruning.mem_uncoveredZ",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.PruningDefinitions",
+      "name": "OAI.SeymourSecondNeighborhood.Pruning.PruningResult.deletion_bound",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.PruningDefinitions",
+      "name": "OAI.SeymourSecondNeighborhood.Pruning.conflictFree_right_not_covers_Z",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.PruningDefinitions",
+      "name": "OAI.SeymourSecondNeighborhood.Pruning.ConflictFree.mono",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.PruningDefinitions",
+      "name": "OAI.SeymourSecondNeighborhood.Pruning.PruningResult.retain_left",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.PruningDefinitions",
+      "name": "OAI.SeymourSecondNeighborhood.Pruning.conflict_corner_mem_H",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.PruningDefinitions",
+      "name": "OAI.SeymourSecondNeighborhood.Pruning.mem_leftImage",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.PruningDefinitions",
+      "name": "OAI.SeymourSecondNeighborhood.Pruning.conflictFree_iff_disjoint",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.PruningDefinitions",
+      "name": "OAI.SeymourSecondNeighborhood.Pruning.exists_rightCovers_iff",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.PruningDefinitions",
+      "name": "OAI.SeymourSecondNeighborhood.Pruning.Covered.mono",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.PruningDefinitions",
+      "name": "OAI.SeymourSecondNeighborhood.Pruning.conflict_corner_mem_Z",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.PruningDefinitions",
+      "name": "OAI.SeymourSecondNeighborhood.Pruning.Z_eq_empty_of_conflictFree",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.PruningDefinitions",
+      "name": "OAI.SeymourSecondNeighborhood.Pruning.uncoveredZ_eq_sdiff",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.PruningDefinitions",
+      "name": "OAI.SeymourSecondNeighborhood.Pruning.mem_rightImage",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.PruningDefinitions",
+      "name": "OAI.SeymourSecondNeighborhood.Pruning.exists_leftCovers_iff",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.ReductionCore",
+      "name": "OAI.SeymourSecondNeighborhood.Counterexample.first_nonempty",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.ReductionCore",
+      "name": "OAI.SeymourSecondNeighborhood.arcSet_mono",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.ReductionCore",
+      "name": "OAI.SeymourSecondNeighborhood.counterexample_iff_not_conjecture",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.ReductionCore",
+      "name": "OAI.SeymourSecondNeighborhood.mem_arcSet",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.Deletion",
+      "name": "OAI.SeymourSecondNeighborhood.deficitPotential_step",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.Deletion",
+      "name": "OAI.SeymourSecondNeighborhood.deficitPotential_empty",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.ExtremalCounting",
+      "name": "OAI.SeymourSecondNeighborhood.Extremal.objective_lt_of_pruning",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.ExtremalCounting",
+      "name": "OAI.SeymourSecondNeighborhood.Extremal.uncoveredZ_card_le",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.ExtremalCounting",
+      "name": "OAI.SeymourSecondNeighborhood.Extremal.uncoveredCount_add_images",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.ExtremalCounting",
+      "name": "OAI.SeymourSecondNeighborhood.Extremal.exists_maximizing_pair",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.MatrixMaps",
+      "name": "OAI.SeymourSecondNeighborhood.Pruning.matrixN_apply",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.MatrixMaps",
+      "name": "OAI.SeymourSecondNeighborhood.Pruning.matrixL_apply",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.MatrixMaps",
+      "name": "OAI.SeymourSecondNeighborhood.Pruning.matrixB_apply",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.MatrixMaps",
+      "name": "OAI.SeymourSecondNeighborhood.Pruning.SupportedCoefficients.of_ne_zero",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.MatrixMaps",
+      "name": "OAI.SeymourSecondNeighborhood.Pruning.matrixA_apply",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.Reindex",
+      "name": "OAI.SeymourSecondNeighborhood.mem_firstNeighbors_reindex",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.Reindex",
+      "name": "OAI.SeymourSecondNeighborhood.mem_secondNeighbors_reindex",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.Reindex",
+      "name": "OAI.SeymourSecondNeighborhood.counterexample_reindex",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.Reindex",
+      "name": "OAI.SeymourSecondNeighborhood.firstNeighbors_reindex",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.Reindex",
+      "name": "OAI.SeymourSecondNeighborhood.secondNeighbors_reindex",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.Reindex",
+      "name": "OAI.SeymourSecondNeighborhood.card_firstNeighbors_reindex",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.Reindex",
+      "name": "OAI.SeymourSecondNeighborhood.card_secondNeighbors_reindex",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.Reindex",
+      "name": "OAI.SeymourSecondNeighborhood.exists_counterexample_fin",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.Reindex",
+      "name": "OAI.SeymourSecondNeighborhood.counterexample_reindex_iff",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.Reindex",
+      "name": "OAI.SeymourSecondNeighborhood.isOriented_reindex",
+      "status": "unchanged",
+      "axioms": [
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.TransitiveBlowup",
+      "name": "OAI.SeymourSecondNeighborhood.blowup_source_sdiff_card_le",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.TransitiveBlowup",
+      "name": "OAI.SeymourSecondNeighborhood.blowup_second_sdiff_subset",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.TransitiveBlowup",
+      "name": "OAI.SeymourSecondNeighborhood.blowup_isOriented",
+      "status": "unchanged",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.TransitiveBlowup",
+      "name": "OAI.SeymourSecondNeighborhood.blowup_image_eq_univ_of_full_support",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.TransitiveBlowup",
+      "name": "OAI.SeymourSecondNeighborhood.blowup_mem_image_of_mem_base_image",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.TransitiveBlowup",
+      "name": "OAI.SeymourSecondNeighborhood.card_add_card_lt_twice_of_sdiff",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.TransitiveBlowup",
+      "name": "OAI.SeymourSecondNeighborhood.blowup_strictSubsetGrowth",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.TransitiveBlowup",
+      "name": "OAI.SeymourSecondNeighborhood.blowup_boundary_product_subset",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.TransitiveBlowup",
+      "name": "OAI.SeymourSecondNeighborhood.blowup_positiveIndegree",
+      "status": "unchanged",
+      "axioms": []
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.TransitiveBlowup",
+      "name": "OAI.SeymourSecondNeighborhood.blowup_fst_injOn_sdiff",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.AugmentedGraph",
+      "name": "OAI.SeymourSecondNeighborhood.Pruning.mem_alphaEdges",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.AugmentedGraph",
+      "name": "OAI.SeymourSecondNeighborhood.Pruning.alphaEdges_image",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.AugmentedGraph",
+      "name": "OAI.SeymourSecondNeighborhood.Pruning.augmented_matching_card",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.AugmentedGraph",
+      "name": "OAI.SeymourSecondNeighborhood.Pruning.originalEdges_isMatching",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.AugmentedGraph",
+      "name": "OAI.SeymourSecondNeighborhood.Pruning.originalLift_injective",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.AugmentedGraph",
+      "name": "OAI.SeymourSecondNeighborhood.Pruning.alphaEdges_isMatching",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.AugmentedGraph",
+      "name": "OAI.SeymourSecondNeighborhood.Pruning.original_alpha_left_ne",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.AugmentedGraph",
+      "name": "OAI.SeymourSecondNeighborhood.Pruning.betaLift_injective",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.AugmentedGraph",
+      "name": "OAI.SeymourSecondNeighborhood.Pruning.augmented_matching_eq_three_images",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.AugmentedGraph",
+      "name": "OAI.SeymourSecondNeighborhood.Pruning.betaEdges_isMatching",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.AugmentedGraph",
+      "name": "OAI.SeymourSecondNeighborhood.Pruning.mem_betaEdges",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.AugmentedGraph",
+      "name": "OAI.SeymourSecondNeighborhood.Pruning.mem_originalEdges",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.AugmentedGraph",
+      "name": "OAI.SeymourSecondNeighborhood.Pruning.betaEdges_image",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.AugmentedGraph",
+      "name": "OAI.SeymourSecondNeighborhood.Pruning.alphaLift_injective",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.AugmentedGraph",
+      "name": "OAI.SeymourSecondNeighborhood.Pruning.original_beta_right_ne",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.ExtremalImages",
+      "name": "OAI.SeymourSecondNeighborhood.Extremal.row_rightImage",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.ExtremalImages",
+      "name": "OAI.SeymourSecondNeighborhood.Extremal.card_eq_sum_card_row",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.ExtremalImages",
+      "name": "OAI.SeymourSecondNeighborhood.Extremal.column_leftImage",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.ExtremalImages",
+      "name": "OAI.SeymourSecondNeighborhood.Extremal.card_eq_sum_card_column",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.ExtremalImages",
+      "name": "OAI.SeymourSecondNeighborhood.Extremal.mem_row",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.ExtremalImages",
+      "name": "OAI.SeymourSecondNeighborhood.Extremal.mem_diagonal",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.ExtremalImages",
+      "name": "OAI.SeymourSecondNeighborhood.Extremal.strict_rightImage_growth",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.ExtremalImages",
+      "name": "OAI.SeymourSecondNeighborhood.Extremal.strict_leftImage_growth",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.ExtremalImages",
+      "name": "OAI.SeymourSecondNeighborhood.Extremal.diagonal_mem",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.ExtremalImages",
+      "name": "OAI.SeymourSecondNeighborhood.Extremal.mem_column",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.KernelRestriction",
+      "name": "OAI.SeymourSecondNeighborhood.Pruning.mem_range_fiberIndex",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.KernelRestriction",
+      "name": "OAI.SeymourSecondNeighborhood.Pruning.matrixN_transpose_mulVec_fiber",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.KernelRestriction",
+      "name": "OAI.SeymourSecondNeighborhood.Pruning.fiberIndex_injective",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.KernelRestriction",
+      "name": "OAI.SeymourSecondNeighborhood.Pruning.restrictFiber_mem_kernelD",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.KernelRestriction",
+      "name": "OAI.SeymourSecondNeighborhood.Pruning.matrixB_mulVec_fiber",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.KernelRestriction",
+      "name": "OAI.SeymourSecondNeighborhood.Pruning.restrictFiber_mem_kernelD_transpose",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.MatrixMapsCommute",
+      "name": "OAI.SeymourSecondNeighborhood.Pruning.matrixN_mul_matrixL_apply",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.MatrixMapsCommute",
+      "name": "OAI.SeymourSecondNeighborhood.Pruning.matrixA_mul_matrixB_apply",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.MatrixMapsCommute",
+      "name": "OAI.SeymourSecondNeighborhood.Pruning.matrixN_mul_matrixL_eq_matrixA_mul_matrixB",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.MinimalCounterexample",
+      "name": "OAI.SeymourSecondNeighborhood.card_firstNeighbors_induced",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.MinimalCounterexample",
+      "name": "OAI.SeymourSecondNeighborhood.card_secondNeighbors_induced",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.MinimalCounterexample",
+      "name": "OAI.SeymourSecondNeighborhood.secondNeighbors_induced_map",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.MinimalCounterexample",
+      "name": "OAI.SeymourSecondNeighborhood.counterexample_induced",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.MinimalCounterexample",
+      "name": "OAI.SeymourSecondNeighborhood.NonemptyBoundary.positiveIndegree",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.MinimalCounterexample",
+      "name": "OAI.SeymourSecondNeighborhood.exists_minimal_counterexample",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.MinimalCounterexample",
+      "name": "OAI.SeymourSecondNeighborhood.firstNeighbors_induced_map",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.MinimalCounterexample",
+      "name": "OAI.SeymourSecondNeighborhood.isOriented_induced",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.MinimalCounterexample",
+      "name": "OAI.SeymourSecondNeighborhood.OrderMinimal.nonemptyBoundary",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.ExtremalCompatibility",
+      "name": "OAI.SeymourSecondNeighborhood.Extremal.diagonal_subset_rightCandidate",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.ExtremalCompatibility",
+      "name": "OAI.SeymourSecondNeighborhood.Extremal.row_ne_univ_of_compatible",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.ExtremalCompatibility",
+      "name": "OAI.SeymourSecondNeighborhood.Extremal.uncoveredZ_card_le_uncovered",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.ExtremalCompatibility",
+      "name": "OAI.SeymourSecondNeighborhood.Extremal.Admissible.diagonal_right",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.ExtremalCompatibility",
+      "name": "OAI.SeymourSecondNeighborhood.Extremal.diagonal_admissible",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.ExtremalCompatibility",
+      "name": "OAI.SeymourSecondNeighborhood.Extremal.Admissible.strict_leftImage_growth",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.ExtremalCompatibility",
+      "name": "OAI.SeymourSecondNeighborhood.Extremal.diagonal_right_conflictFree",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.ExtremalCompatibility",
+      "name": "OAI.SeymourSecondNeighborhood.Extremal.diagonal_subset_leftCandidate",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.ExtremalCompatibility",
+      "name": "OAI.SeymourSecondNeighborhood.Extremal.column_ne_univ_of_compatible",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.ExtremalCompatibility",
+      "name": "OAI.SeymourSecondNeighborhood.Extremal.row_nonempty_of_diagonal",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.ExtremalCompatibility",
+      "name": "OAI.SeymourSecondNeighborhood.Extremal.Admissible.compatible",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.ExtremalCompatibility",
+      "name": "OAI.SeymourSecondNeighborhood.Extremal.Admissible.diagonal_left",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.ExtremalCompatibility",
+      "name": "OAI.SeymourSecondNeighborhood.Extremal.Admissible.strict_rightImage_growth",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.ExtremalCompatibility",
+      "name": "OAI.SeymourSecondNeighborhood.Extremal.column_nonempty_of_diagonal",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.ExtremalCompatibility",
+      "name": "OAI.SeymourSecondNeighborhood.Extremal.mem_rightCandidate",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.ExtremalCompatibility",
+      "name": "OAI.SeymourSecondNeighborhood.Extremal.H_candidates_subset_uncovered",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.ExtremalCompatibility",
+      "name": "OAI.SeymourSecondNeighborhood.Extremal.uncoveredZ_subset_uncovered",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.ExtremalCompatibility",
+      "name": "OAI.SeymourSecondNeighborhood.Extremal.H_candidates_card_le_uncovered",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.ExtremalCompatibility",
+      "name": "OAI.SeymourSecondNeighborhood.Extremal.mem_leftCandidate",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.ExtremalCompatibility",
+      "name": "OAI.SeymourSecondNeighborhood.Extremal.mem_uncovered",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.ExtremalCompatibility",
+      "name": "OAI.SeymourSecondNeighborhood.Extremal.diagonal_compatible",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.ExtremalCompatibility",
+      "name": "OAI.SeymourSecondNeighborhood.Extremal.diagonal_left_conflictFree",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.ExtremalCompatibility",
+      "name": "OAI.SeymourSecondNeighborhood.Extremal.pruning_preserves_diagonal",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.SubsetDeficit",
+      "name": "OAI.SeymourSecondNeighborhood.subsetDeficit_of_minimal",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.SubsetDeficit",
+      "name": "OAI.SeymourSecondNeighborhood.deficitPotential_terminal",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.CoverPruning",
+      "name": "OAI.SeymourSecondNeighborhood.Pruning.exists_pruning_of_augmented_matching_bound",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.KernelConflict",
+      "name": "OAI.SeymourSecondNeighborhood.Pruning.conflict_kernel_product_eq_zero",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.KernelConflict",
+      "name": "OAI.SeymourSecondNeighborhood.Pruning.matrixD_supported",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.AugmentedMatching",
+      "name": "OAI.SeymourSecondNeighborhood.Pruning.betaEdges_isMaximumMatching",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.AugmentedMatching",
+      "name": "OAI.SeymourSecondNeighborhood.Pruning.alphaEdges_isMaximumMatching",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.AugmentedMatching",
+      "name": "OAI.SeymourSecondNeighborhood.Pruning.exists_augmented_maximum_matching",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.ExtremalContradiction",
+      "name": "OAI.SeymourSecondNeighborhood.Extremal.no_strictSubsetGrowth_of_pruning",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.ExtremalContradiction",
+      "name": "OAI.SeymourSecondNeighborhood.Extremal.complement_gain",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.KernelIndependence",
+      "name": "OAI.SeymourSecondNeighborhood.Pruning.matrixB_lifts_linearIndependent",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.KernelIndependence",
+      "name": "OAI.SeymourSecondNeighborhood.Pruning.kernelB_vanishes_at_matched_left",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.KernelIndependence",
+      "name": "OAI.SeymourSecondNeighborhood.Pruning.card_le_finrank_ker_matrixA_of_lifts",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.KernelIndependence",
+      "name": "OAI.SeymourSecondNeighborhood.Pruning.matrixB_lift_mem_ker_matrixA",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.KernelIndependence",
+      "name": "OAI.SeymourSecondNeighborhood.Pruning.card_add_rank_matrixN_mul_matrixL_le_card_H_of_lifts",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.CompositeRankBound",
+      "name": "OAI.SeymourSecondNeighborhood.Pruning.card_add_rank_matrixL_add_rank_matrixN_le_card_Z_add_card_H_of_lifts",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.CompositeRankBound",
+      "name": "OAI.SeymourSecondNeighborhood.Pruning.matrix_rank_add_rank_le_rank_mul_add_card",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.CompositeRankBound",
+      "name": "OAI.SeymourSecondNeighborhood.Pruning.matrixL_rank_add_matrixN_rank_le_rank_composite_add_card_Z",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.Reduction",
+      "name": "OAI.SeymourSecondNeighborhood.counterexample_reduction",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.GenericRankCoefficients",
+      "name": "OAI.SeymourSecondNeighborhood.Pruning.exists_coefficients_localMaximalRanks",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.GenericRankCoefficients",
+      "name": "OAI.SeymourSecondNeighborhood.Pruning.selectedB_supported",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.GenericRankCoefficients",
+      "name": "OAI.SeymourSecondNeighborhood.Pruning.matrixD_eq_eval_supported",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.GenericRankCoefficients",
+      "name": "OAI.SeymourSecondNeighborhood.Pruning.selectedA_supported",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.MatrixMapsPolynomial",
+      "name": "OAI.SeymourSecondNeighborhood.Pruning.eval_matrixLPolynomial",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.MatrixMapsPolynomial",
+      "name": "OAI.SeymourSecondNeighborhood.Pruning.eval_matrixNPolynomial_transpose",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.MatrixMapsPolynomial",
+      "name": "OAI.SeymourSecondNeighborhood.Pruning.matrixNPolynomial_apply",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.MatrixMapsPolynomial",
+      "name": "OAI.SeymourSecondNeighborhood.Pruning.eval_matrixNPolynomial",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.MatrixMapsPolynomial",
+      "name": "OAI.SeymourSecondNeighborhood.Pruning.matrixLPolynomial_apply",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.GenericRankGlobalMinors",
+      "name": "OAI.SeymourSecondNeighborhood.Pruning.det_matrixLMatchingMinor_ne_zero",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.GenericRankGlobalMinors",
+      "name": "OAI.SeymourSecondNeighborhood.Pruning.eval_matrixLMatchingMinor",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.GenericRankGlobalMinors",
+      "name": "OAI.SeymourSecondNeighborhood.Pruning.eval_matrixNTransposeMatchingMinor",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.GenericRankGlobalMinors",
+      "name": "OAI.SeymourSecondNeighborhood.Pruning.matrixNTransposeSupport_iff_rightCovers",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.GenericRankGlobalMinors",
+      "name": "OAI.SeymourSecondNeighborhood.Pruning.matrixLSupport_iff_leftCovers",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.GenericRankGlobalMinors",
+      "name": "OAI.SeymourSecondNeighborhood.Pruning.det_matrixNTransposeMatchingMinor_ne_zero",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.GenericRankSelection",
+      "name": "OAI.SeymourSecondNeighborhood.Pruning.exists_pruning_rank_coefficients",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.GenericRankSelection",
+      "name": "OAI.SeymourSecondNeighborhood.Pruning.matrixNTranspose_supported_on_matchingSupport",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.GenericRankSelection",
+      "name": "OAI.SeymourSecondNeighborhood.Pruning.matrixL_supported_on_matchingSupport",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.RankBoundFromMinors",
+      "name": "OAI.SeymourSecondNeighborhood.Pruning.original_add_auxiliary_card_le_corners",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.AugmentedRankBound",
+      "name": "OAI.SeymourSecondNeighborhood.Pruning.augmented_matching_card_le_corners",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.Pruning",
+      "name": "OAI.SeymourSecondNeighborhood.Pruning.pruning",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OAI.Combinatorics.SecondNeighborhood.Main",
+      "name": "OAI.SeymourSecondNeighborhood.exists_goodVertex",
+      "status": "unchanged",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    }
+  ],
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "strict": true,
+  "model": {
+    "symbol": null,
+    "drift": [],
+    "reference": false
+  },
+  "reference": {
+    "model": {
+      "symbol": null,
+      "drift": [],
+      "reference": true
+    },
+    "conflicts": [],
+    "elaborated": true
+  }
+}

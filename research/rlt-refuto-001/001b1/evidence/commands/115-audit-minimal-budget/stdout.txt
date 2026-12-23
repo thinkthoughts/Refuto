@@ -1,0 +1,60 @@
+/home/rlt/b1-ws/minimal-budget/run/definitions/parity
+{
+  "bindings": 1,
+  "states": {
+    "hypotheses": {
+      "not-applicable": 0,
+      "findings": 0,
+      "not-run": 1,
+      "incomplete": 0,
+      "nothing-found": 0
+    },
+    "definitions": {
+      "not-applicable": 0,
+      "findings": 0,
+      "not-run": 1,
+      "incomplete": 0,
+      "nothing-found": 0
+    },
+    "statement": {
+      "not-applicable": 1,
+      "findings": 0,
+      "not-run": 0,
+      "incomplete": 0,
+      "nothing-found": 0
+    }
+  },
+  "directions": {
+    "hypotheses": {
+      "axioms": 0,
+      "obligations": 0
+    },
+    "definitions": {
+      "refute": 0
+    },
+    "statement": {
+      "refute": 0,
+      "prove": 0,
+      "separate": 0
+    }
+  },
+  "search_coverage": {
+    "search": 0,
+    "single-checks": 0,
+    "incomplete": 0,
+    "no-search": 1
+  },
+  "findings": {
+    "contradiction": 0,
+    "degenerate": 0,
+    "mismatch": 0
+  },
+  "observations": 0,
+  "proved_readings": 0,
+  "not_proved_readings": 0,
+  "later_steps_without_weight": 0,
+  "unmatched_theorems": 0,
+  "unreadable_runs": 0,
+  "edits": 8
+}
+/home/rlt/b1-ws/minimal-budget/run/report.json

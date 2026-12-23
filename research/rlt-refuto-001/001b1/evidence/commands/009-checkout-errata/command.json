@@ -1,0 +1,22 @@
+{
+ "name": "checkout-errata",
+ "argv": [
+  "git",
+  "-C",
+  "/home/rlt/b1-ws/errata",
+  "checkout",
+  "--quiet",
+  "--detach",
+  "db737b049306e207c1b3573a0de71a0f396a1091"
+ ],
+ "cwd": "/home/rlt/b1-ws",
+ "exit": 0,
+ "timed_out": false,
+ "seconds": 0.01,
+ "peak_rss_mb": 0,
+ "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "shell": "git -C /home/rlt/b1-ws/errata checkout --quiet --detach db737b049306e207c1b3573a0de71a0f396a1091",
+ "timeout": 600,
+ "extra_env": {}
+}

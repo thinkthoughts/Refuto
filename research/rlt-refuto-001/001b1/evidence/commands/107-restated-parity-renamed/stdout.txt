@@ -1,0 +1,2 @@
+/w/Rlt106.lean:43:39: error(lean.unknownIdentifier): Unknown identifier `Parity.IsEven`
+rlt.statement	Lean.Expr.app   (Lean.Expr.app (Lean.Expr.const `sorryAx [Lean.Level.succ (Lean.Level.zero)]) (Lean.Expr.sort (Lean.Level.zero)))   (Lean.Expr.const `Bool.true [])

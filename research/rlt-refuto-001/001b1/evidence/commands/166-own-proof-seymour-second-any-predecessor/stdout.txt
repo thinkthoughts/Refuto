@@ -1,0 +1,23 @@
+✖ [741/751] Building OAI.Combinatorics.SecondNeighborhood.Basic (1.6s)
+trace: .> LEAN_PATH=/w/.lake/packages/Cli/.lake/build/lib/lean:/w/.lake/packages/batteries/.lake/build/lib/lean:/w/.lake/packages/Qq/.lake/build/lib/lean:/w/.lake/packages/aesop/.lake/build/lib/lean:/w/.lake/packages/proofwidgets/.lake/build/lib/lean:/w/.lake/packages/importGraph/.lake/build/lib/lean:/w/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/w/.lake/packages/plausible/.lake/build/lib/lean:/w/.lake/packages/mathlib/.lake/build/lib/lean:/w/.lake/build/lib/lean /toolchain/bin/lean /w/OAI/Combinatorics/SecondNeighborhood/Basic.lean -o /w/.lake/build/lib/lean/OAI/Combinatorics/SecondNeighborhood/Basic.olean -i /w/.lake/build/lib/lean/OAI/Combinatorics/SecondNeighborhood/Basic.ilean -c /w/.lake/build/ir/OAI/Combinatorics/SecondNeighborhood/Basic.c --setup /w/.lake/build/ir/OAI/Combinatorics/SecondNeighborhood/Basic.setup.json --json
+error: OAI/Combinatorics/SecondNeighborhood/Basic.lean:43:70: unsolved goals
+V : Type u_1
+inst✝¹ : Fintype V
+inst✝ : DecidableEq V
+r : V → V → Prop
+v w : V
+⊢ ¬w = v → ¬r v w → ((∃ u, r u w) ↔ ∃ u, r v u ∧ r u w)
+✔ [748/764] Built OAI.Combinatorics.SecondNeighborhood.SubsetAugmentation (1.6s)
+✔ [1797/1803] Built OAI.Combinatorics.SecondNeighborhood.Matching (1.7s)
+✔ [1799/1839] Built OAI.Combinatorics.SecondNeighborhood.GenericRankMatching (2.5s)
+✔ [1831/1842] Built OAI.Combinatorics.SecondNeighborhood.MatchingExchange (1.7s)
+✔ [1834/1842] Built OAI.Combinatorics.SecondNeighborhood.GenericRankSupport (1.9s)
+✔ [1836/1842] Built OAI.Combinatorics.SecondNeighborhood.MatchingAugmented (2.3s)
+✔ [1839/1859] Built OAI.Combinatorics.SecondNeighborhood.MatchingCover (1.8s)
+✔ [1845/1859] Built OAI.Combinatorics.SecondNeighborhood.GenericRank (2.4s)
+✔ [1849/1866] Built OAI.Combinatorics.SecondNeighborhood.GenericRankColumns (2.1s)
+✔ [1850/1866] Built OAI.Combinatorics.SecondNeighborhood.GenericRankFamily (2.2s)
+✔ [1854/1871] Built OAI.Combinatorics.SecondNeighborhood.KernelBasisLifts (2.4s)
+✔ [1860/1871] Built OAI.Combinatorics.SecondNeighborhood.MaxSupportKernel (1.9s)
+Some required targets logged failures:
+- OAI.Combinatorics.SecondNeighborhood.Basic

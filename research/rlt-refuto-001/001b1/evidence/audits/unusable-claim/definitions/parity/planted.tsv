@@ -1,0 +1,4 @@
+id	source	judged	status	claims	seconds_to_first	iterations	proof
+identity	identity	-	undetected	-	-	128	yes
+faithful-restatement	hand	-	undetected	-	-	128	yes
+accepts-odd	hand	instance_false	undetected	-	-	128	yes

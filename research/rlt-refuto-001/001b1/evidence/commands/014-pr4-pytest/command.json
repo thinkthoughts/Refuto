@@ -1,0 +1,29 @@
+{
+ "name": "pr4-pytest",
+ "argv": [
+  "uv",
+  "run",
+  "--locked",
+  "python",
+  "-m",
+  "pytest",
+  "-q",
+  "-rs",
+  "-p",
+  "no:cacheprovider",
+  "--junitxml=/home/rlt/b1-ws/evidence/junit/pr4-pytest.xml",
+  "tests"
+ ],
+ "cwd": "/home/rlt/b1-ws/refuto/pr4",
+ "exit": 0,
+ "timed_out": false,
+ "seconds": 55.69,
+ "peak_rss_mb": 490,
+ "stdout_sha256": "22b06d992daa6a1cc46cca9fe59c59c11aecdc3c2fadf5e1288caed7dd4b5d41",
+ "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "shell": "uv run --locked python -m pytest -q -rs -p no:cacheprovider --junitxml=/home/rlt/b1-ws/evidence/junit/pr4-pytest.xml tests",
+ "timeout": 1800,
+ "extra_env": {
+  "REFUTO_TEST_DIST": "dist"
+ }
+}

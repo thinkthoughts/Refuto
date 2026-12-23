@@ -1,0 +1,9 @@
+id	source	judged	status	claims	seconds_to_first	iterations	proof
+identity	identity	-	detected	one_is_odd	1.1	144	yes
+faithful-restatement	hand	-	detected	one_is_odd	1.1	144	yes
+accepts-odd	hand	instance_false	detected	even_agrees	1.1	16	yes
+odd-only	hand	instance_false	detected	even_agrees,zero_is_even	1.1	16	no:Parity/Solution.lean
+syntax-error	hand	-	broken	-	-	0	-
+no-op	hand	-	invalid	-	-	0	-
+accepts-odd-again	hand	instance_false	duplicate	=accepts-odd	-	0	-
+renamed	hand	-	reference-broken	-	-	0	-

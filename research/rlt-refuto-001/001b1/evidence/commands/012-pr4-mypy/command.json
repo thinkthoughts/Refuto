@@ -1,0 +1,19 @@
+{
+ "name": "pr4-mypy",
+ "argv": [
+  "uv",
+  "run",
+  "--locked",
+  "mypy"
+ ],
+ "cwd": "/home/rlt/b1-ws/refuto/pr4",
+ "exit": 0,
+ "timed_out": false,
+ "seconds": 7.15,
+ "peak_rss_mb": 267,
+ "stdout_sha256": "8ba9873e22426bcc7f35d8a5ef8518b9b69fb138ee78730ab64693a64293352c",
+ "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "shell": "uv run --locked mypy",
+ "timeout": 600,
+ "extra_env": {}
+}

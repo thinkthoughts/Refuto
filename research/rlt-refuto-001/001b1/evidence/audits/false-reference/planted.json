@@ -1,0 +1,159 @@
+{
+  "dataset": "/home/rlt/b1-ws/false-reference/parity.toml",
+  "tier": "full",
+  "steps": [
+    "definitions",
+    "statement"
+  ],
+  "guided": false,
+  "edits": "hand",
+  "inputs": [
+    {
+      "kind": "planted",
+      "sample": "parity",
+      "path": "definitions/parity"
+    },
+    {
+      "kind": "separation",
+      "sample": "parity",
+      "path": "statement/separate/parity/separation.json"
+    }
+  ],
+  "not_run": [],
+  "bindings": [
+    {
+      "sample": "parity",
+      "recipe": "/home/rlt/b1-ws/false-reference/parity.toml",
+      "binding": {
+        "upstream": "parity",
+        "solution_module": "Parity.Solution",
+        "theorem": "Parity.consecutive"
+      },
+      "programs": {
+        "identity": [
+          "identity",
+          ""
+        ],
+        "faithful-restatement": [
+          "hand",
+          "s/n % 2 = 0/n % 2 < 1/"
+        ],
+        "accepts-odd": [
+          "hand",
+          "s/n % 2 = 0/n % 2 < 2/"
+        ],
+        "odd-only": [
+          "hand",
+          "s/n % 2 = 0/n % 2 = 1/"
+        ],
+        "syntax-error": [
+          "hand",
+          "s/n % 2 = 0/n % 2 = = 0/"
+        ],
+        "no-op": [
+          "hand",
+          "s/absent text/anything/"
+        ],
+        "accepts-odd-again": [
+          "hand",
+          "s/= 0$/< 2/"
+        ],
+        "renamed": [
+          "hand",
+          "s/abbrev IsEven/abbrev IsEvenRenamed/"
+        ]
+      }
+    }
+  ],
+  "identity_clean": false,
+  "definition_witnesses": {
+    "identity": [
+      [
+        "Reference/one_is_odd",
+        "eddc8b1cbbdb60cabe740eeae09a6d81305ca980063f5abfa9f74dadfd3bf1bb"
+      ]
+    ],
+    "faithful-restatement": [
+      [
+        "Reference/one_is_odd",
+        "eddc8b1cbbdb60cabe740eeae09a6d81305ca980063f5abfa9f74dadfd3bf1bb"
+      ]
+    ],
+    "accepts-odd": [
+      [
+        "Reference/even_agrees",
+        "1b21e65311729c9bdc382c4b4053c7b62d937732d0a3731c468e7ff3880c875b"
+      ],
+      [
+        "Reference/even_agrees",
+        "0605d4307214f638cf58823ae921c9a2ecff494d9e539697e24feb8d4d297eef"
+      ],
+      [
+        "Reference/even_agrees",
+        "058f747e6e64e002cdbb473734fdffd3f3554d75e6ec7a7882814514f6ab8238"
+      ],
+      [
+        "Reference/even_agrees",
+        "523658869c3e95dee3e9c9a9f4547657bcd2c66f33e53504bfe6e5e352a0fcef"
+      ],
+      [
+        "Reference/even_agrees",
+        "baf7e7dfd52ca820ced89f234ec60b3d85b612ce70e6092afc8e1edd8e1dbeef"
+      ]
+    ],
+    "odd-only": [
+      [
+        "Reference/even_agrees",
+        "a9be85a86b2ad44a61a83ad3464dab17a2836e416f4b617f9a04a34dc7f2018c"
+      ],
+      [
+        "Reference/zero_is_even",
+        "7a5d8830b86c7716a8989098bc7a493913d705c6c038c61a2d7ca92363503abe"
+      ],
+      [
+        "Reference/even_agrees",
+        "1b21e65311729c9bdc382c4b4053c7b62d937732d0a3731c468e7ff3880c875b"
+      ],
+      [
+        "Reference/even_agrees",
+        "2c300a8abe12700f7975460582ccd416a7d852a4548f562348d499f76e3851da"
+      ],
+      [
+        "Reference/even_agrees",
+        "5376eb8e823149b0c9c31362b38cb787c40a458ce0aeadad8bcae037cac85589"
+      ],
+      [
+        "Reference/even_agrees",
+        "0605d4307214f638cf58823ae921c9a2ecff494d9e539697e24feb8d4d297eef"
+      ],
+      [
+        "Reference/even_agrees",
+        "7d93aa80e636a0ece81170065efb7e7b29d283cc2cb7e371f07e95efeb03c6b7"
+      ],
+      [
+        "Reference/even_agrees",
+        "058f747e6e64e002cdbb473734fdffd3f3554d75e6ec7a7882814514f6ab8238"
+      ],
+      [
+        "Reference/even_agrees",
+        "523658869c3e95dee3e9c9a9f4547657bcd2c66f33e53504bfe6e5e352a0fcef"
+      ],
+      [
+        "Reference/even_agrees",
+        "baf7e7dfd52ca820ced89f234ec60b3d85b612ce70e6092afc8e1edd8e1dbeef"
+      ],
+      [
+        "Reference/even_agrees",
+        "2bfbf8350447688f68cd077ffe585cc013c3f4ab91eaa04bd8177e964737397b"
+      ],
+      [
+        "Reference/even_agrees",
+        "8e3b1d0b43b26c4025b70046ced69c939be8563e4d1077b453ca0be4ee2478b4"
+      ]
+    ],
+    "syntax-error": [],
+    "no-op": [],
+    "accepts-odd-again": [],
+    "renamed": []
+  }
+}

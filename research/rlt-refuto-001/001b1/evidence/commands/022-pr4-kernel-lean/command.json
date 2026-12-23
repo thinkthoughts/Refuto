@@ -1,0 +1,31 @@
+{
+ "name": "pr4-kernel-lean",
+ "argv": [
+  "uv",
+  "run",
+  "--locked",
+  "python",
+  "-m",
+  "pytest",
+  "-q",
+  "-rs",
+  "-p",
+  "no:cacheprovider",
+  "--junitxml=/home/rlt/b1-ws/evidence/junit/pr4-kernel-lean.xml",
+  "-m",
+  "lean",
+  "tests/kernel"
+ ],
+ "cwd": "/home/rlt/b1-ws/refuto/pr4",
+ "exit": 0,
+ "timed_out": false,
+ "seconds": 60.55,
+ "peak_rss_mb": 2215,
+ "stdout_sha256": "ab939c97a6a3ff3c31bb71513f5ad068d13cada4925e61b900bcfac01db8f6eb",
+ "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "shell": "uv run --locked python -m pytest -q -rs -p no:cacheprovider --junitxml=/home/rlt/b1-ws/evidence/junit/pr4-kernel-lean.xml -m lean tests/kernel",
+ "timeout": 1800,
+ "extra_env": {
+  "REFUTO_FUZZ_LEAN": "1"
+ }
+}

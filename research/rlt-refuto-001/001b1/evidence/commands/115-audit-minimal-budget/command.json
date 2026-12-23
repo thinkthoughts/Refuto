@@ -1,0 +1,33 @@
+{
+ "name": "audit-minimal-budget",
+ "argv": [
+  "uv",
+  "run",
+  "--locked",
+  "--project",
+  "/home/rlt/b1-ws/refuto/pr4",
+  "refuto",
+  "audit",
+  "/home/rlt/b1-ws/minimal-budget/parity",
+  "--config",
+  "audit.toml",
+  "--run-dir",
+  "run",
+  "--max-total-time",
+  "10s",
+  "--jobs",
+  "2",
+  "--iterations",
+  "1"
+ ],
+ "cwd": "/home/rlt/b1-ws/minimal-budget",
+ "exit": 0,
+ "timed_out": false,
+ "seconds": 50.27,
+ "peak_rss_mb": 1989,
+ "stdout_sha256": "0d604caa56df2a28dd0be378262f3dc84f71db3795a3cd039521428884e01d66",
+ "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "shell": "uv run --locked --project /home/rlt/b1-ws/refuto/pr4 refuto audit /home/rlt/b1-ws/minimal-budget/parity --config audit.toml --run-dir run --max-total-time 10s --jobs 2 --iterations 1",
+ "timeout": 1200,
+ "extra_env": {}
+}

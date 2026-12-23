@@ -1,0 +1,8 @@
+/w/Rlt95.lean:37:8: warning: declaration uses `sorry`
+/w/Rlt95.lean:39:8: warning: declaration uses `sorry`
+/w/Rlt95.lean:41:8: warning: declaration uses `sorry`
+/w/Rlt95.lean:56:6: error: refuto: not refuted
+h : ∀ (n : ℕ), Parity.IsEven n ↔ ¬n % 2 = 1
+⊢ (Parity.IsEven 8 ↔ ¬8 % 2 = 1) → False
+'Refuto.Fuzz.Cand.c23dcc404c4fe11a1e248f513' depends on axioms: [sorryAx]
+refuto.kernel	Refuto.Fuzz.Cand.c23dcc404c4fe11a1e248f513	true

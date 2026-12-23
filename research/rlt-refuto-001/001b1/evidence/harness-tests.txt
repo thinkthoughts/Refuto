@@ -1,0 +1,11 @@
+test_every_recorded_cause_has_its_own_class (test_harness.Codex.test_every_recorded_cause_has_its_own_class) ... ok
+test_a_search_without_a_finding_is_never_a_pass_for_a_discrepancy (test_harness.Decisions.test_a_search_without_a_finding_is_never_a_pass_for_a_discrepancy) ... ok
+test_a_tampered_certificate_stays_well_formed (test_harness.Decisions.test_a_tampered_certificate_stays_well_formed) ... ok
+test_only_the_registered_timing_test_may_be_rerun (test_harness.Decisions.test_only_the_registered_timing_test_may_be_rerun) ... ok
+test_statements_and_moved_constants (test_harness.Decisions.test_statements_and_moved_constants) ... ok
+test_each_missing_tool_is_named_and_nothing_runs (test_harness.Start.test_each_missing_tool_is_named_and_nothing_runs) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.024s
+
+OK

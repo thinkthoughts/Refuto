@@ -1,0 +1,9 @@
+✖ [3/3] Building Parity.Solution (240ms)
+trace: .> LEAN_PATH=/w/.lake/build/lib/lean /toolchain/bin/lean /w/Parity/Solution.lean -o /w/.lake/build/lib/lean/Parity/Solution.olean -i /w/.lake/build/lib/lean/Parity/Solution.ilean -c /w/.lake/build/ir/Parity/Solution.c --setup /w/.lake/build/ir/Parity/Solution.setup.json --json
+error: Parity/Solution.lean:10:2: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  a ≥ 0
+where
+ a := ↑(n * (n + 1)) / 2
+Some required targets logged failures:
+- Parity.Solution

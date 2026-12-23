@@ -1,0 +1,29 @@
+{
+ "name": "pr5-pytest",
+ "argv": [
+  "uv",
+  "run",
+  "--locked",
+  "python",
+  "-m",
+  "pytest",
+  "-q",
+  "-rs",
+  "-p",
+  "no:cacheprovider",
+  "--junitxml=/home/rlt/b1-ws/evidence/junit/pr5-pytest.xml",
+  "tests"
+ ],
+ "cwd": "/home/rlt/b1-ws/refuto/pr5",
+ "exit": 0,
+ "timed_out": false,
+ "seconds": 55.83,
+ "peak_rss_mb": 489,
+ "stdout_sha256": "12ce82a0cdd0eaa8e3a609b513627ed364b852306ba1b2b9fedb0ca79cd918a4",
+ "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "shell": "uv run --locked python -m pytest -q -rs -p no:cacheprovider --junitxml=/home/rlt/b1-ws/evidence/junit/pr5-pytest.xml tests",
+ "timeout": 1800,
+ "extra_env": {
+  "REFUTO_TEST_DIST": "dist"
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "schema": "rlt-refuto-001b1/findings/1",
+ "revision": "8d1a2deb5302bd6e453f259e4fe511d2abb26cd2",
+ "earlier": {
+  "F-001": "Still present upstream. The harness now classifies the cause: codex-absent here, codex-version expected on the acceptance VPS.",
+  "F-002": "Still present: the guide says Lake package name, the label is the directory name.",
+  "F-003": "Resolved by PR #4 for the mechanical audit: Errata's seymour recipe and frozen reference run unmodified.",
+  "F-004, F-005": "Outside 001B1; not re-examined.",
+  "F-006": "The 900 s constant is still used by the ordinary `refuto test` separation. Planted audits honour --max-total-time in both steps.",
+  "F-007": "Corrected in this harness, with regression controls. The sealed 001A command is unchanged."
+ },
+ "findings": [
+  {"id": "F-008", "repository": "Refuto", "severity": "medium", "kind": "result label",
+   "summary": "An edit is labelled `undetected`, with exit 0, when no candidate of the claim that would expose it could be elaborated.",
+   "where": "src/refuto/checks/planted.py, run_edit: `search-incomplete` requires summary.checked == summary.errors + summary.unelaborated over all claims together, so one usable claim hides an unusable one. A claim that was never searched is hidden in the same way.",
+   "observed": "Definitions step: 99 of 100 candidates unelaborated, all 99 of even_agrees; label `undetected`. With --iterations 1, two of three claims have 0 candidates; label `undetected`.",
+   "contrast": "The statement step checks each claim and refuses the same control with exit 2.",
+   "suggestion": "Judge usability per claim, and show per-claim coverage beside the label."},
+  {"id": "F-009", "repository": "Refuto", "severity": "medium", "kind": "replay strength",
+   "summary": "Replay of a planted run accepts a certificate whose statement was replaced by `True`.",
+   "where": "src/refuto/search/loop.py, _replay: it reruns the stored file and reads its name, axioms and kernel row; the key is recomputed from the ledger's assignment, not from the file.",
+   "observed": "One definitions-step certificate rewritten to `theorem <same name> : True := trivial`: exit 0. The same replay rejects a deleted certificate, `sorry`, an extra axiom, a hidden row and a changed project.",
+   "scope": "This concerns altered run directories. All 28 certificates generated here state the right goal.",
+   "suggestion": "Render the candidate again from the reference and the recorded assignment, and compare it with the file."},
+  {"id": "F-010", "repository": "Refuto", "severity": "low", "kind": "reporting",
+   "summary": "`refuto result` on a planted run lists separations but not the discrepancies certified by the definitions step; that step is shown as `incomplete`.",
+   "observed": "The control certifies discrepancies for two edits in the definitions step; only planted.tsv shows them. The guide does name that file."},
+  {"id": "F-011", "repository": "Refuto", "severity": "low", "kind": "documentation",
+   "summary": "The search writes natural numbers as `ℕ`, so a project without Mathlib must declare that notation. The guide does not say so.",
+   "observed": "Without it, every candidate with a natural-number input fails to elaborate, which leads to F-008. The bundled example declares it."},
+  {"id": "F-012", "repository": "Errata", "severity": "low", "kind": "mutation scope",
+   "summary": "seymour/second-may-be-self changes the elaborated statement of the main theorem, not only a definition's meaning.",
+   "observed": "Dropping `w ≠ v` removes the only use of [DecidableEq V], so secondNeighbors and GoodVertex lose that argument and `GoodVertex r v` elaborates to another expression. The other seven hand edits leave the statement's expression unchanged.",
+   "effect": "The source text and the mathematical reading for oriented graphs are unchanged. A proof that stops compiling under this edit may do so because of the changed signature."},
+  {"id": "F-013", "repository": "Refuto", "severity": "low", "kind": "timing test",
+   "summary": "tests/search/agent/test_isolation.py::test_bridge_idle_timeout_bounds_and_extends_slow_tool_calls failed once in one full suite run at 8d1a2de.",
+   "observed": "One failure before registration. Afterwards 90 of 90 isolated runs passed (30 per revision at the baseline, PR #4 and PR #5, half of them under CPU load), and both formal suites passed. It depends on 50 ms and 500 ms limits; the cause is not established."}
+ ]
+}
