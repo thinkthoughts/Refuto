@@ -1,0 +1,36 @@
+{
+  "schema": "rlt-refuto-001b1/acceptance/1",
+  "milestone": "RLT-REFUTO-001B1",
+  "decision": "ACCEPTED",
+  "accepted_by": "Dan Hawkley (thinkthoughts)",
+  "accepted_on": "2026-12-23",
+  "pins": {
+    "registration": "ecfe52aa562a68fd5e6b3eebdc5a64dd199bc027",
+    "candidate": "1716cd5f3dec137d8c11b7573bbc5841faa815d3",
+    "evidence": "380df367d81f71dd2546a05ccbc63e7de2ad7eb9",
+    "evidence_manifest_sha256": "c69ec5700dc7ecfc24d0a8ff61603bb3f002e93c11d365d06043861c48f7c04b",
+    "refuto_under_acceptance": "8d1a2deb5302bd6e453f259e4fe511d2abb26cd2",
+    "refuto_pr5": "9dc763badfea1d962d331778aef183c69902e806",
+    "errata": "db737b049306e207c1b3573a0de71a0f396a1091"
+  },
+  "vps_run": {
+    "source": "reported by the operator; the run's evidence and console log stay on the VPS",
+    "host": "Ubuntu 22.04.5 LTS, bubblewrap 0.6.1",
+    "exit": 0,
+    "seconds": 4950,
+    "required": {"PASS": 196},
+    "not_required": {"PASS": 20, "INCONCLUSIVE": 4, "UNSUPPORTED": 8, "FAIL": 1},
+    "peak_memory_mb": 5705,
+    "peak_disk_mb": 6143,
+    "run_manifest_sha256": "18fd11f0b3a9d3054132e1b3ea8c95ce7ca4da51bfa84217f435dd656ecc1376",
+    "run_manifest_verified_by_operator": true,
+    "certified": ["two-cycles-allowed", "in-neighbors", "good-strict", "good-reversed"],
+    "inconclusive": ["second-may-be-first", "second-any-predecessor"],
+    "equivalent_controls_without_alarm": ["loops-allowed", "second-may-be-self"],
+    "generated_certificates": "all passed the kernel, goal and discrimination checks",
+    "findings_reproduced": ["F-008", "F-009", "F-010"],
+    "F-001_cause": "codex-version"
+  },
+  "outside_the_acceptance": ["the nine Errata developments that import all of Mathlib", "frozen Refuto.Stage0 witnesses",
+    "model-driven search", "cross-kernel verification", "later stages"]
+}
