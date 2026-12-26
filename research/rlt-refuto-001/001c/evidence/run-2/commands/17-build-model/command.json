@@ -1,0 +1,12 @@
+{
+ "name": "build-model",
+ "argv": [
+  "lake",
+  "build",
+  "OAI.Combinatorics.SecondNeighborhood.Model"
+ ],
+ "cwd": "/home/claude/c2ws/up/openai-math-stage0/lean",
+ "exit": 0,
+ "seconds": 14.02,
+ "peak_memory_mb": 1661
+}

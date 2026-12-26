@@ -1,0 +1,55 @@
+
+== integrity
+  $ clone-errata: exit 0 1.77s 17MB
+  $ tags: exit 0 0.07s 0MB
+[PASS] identity.tag: annotated tag v1.1.0, its commit, and the untouched v1.0.0
+  $ checkout: exit 0 0.01s 0MB
+[PASS] sums.entries: every SHA256SUMS entry matches our own digest
+  $ previous-sums-main: exit 0 0.07s 0MB
+[PASS] sums.unchanged-main: entries of the previous revision db737b0
+  $ previous-sums-tag: exit 0 0.07s 0MB
+[PASS] sums.unchanged-tag: entries of the previous release v1.0.0
+[PASS] helpers.count: helper modules supplied
+  $ clone-refuto: exit 0 0.82s 17MB
+  $ fetch-refuto-all: exit 0 0.47s 0MB
+  $ resolve-frozen: exit 128 0.01s 0MB
+  $ list-objects: exit 0 0.03s 0MB
+[BLOCKED] helpers.frozen: no public ref of Refuto reaches 8d6d290, so byte identity cannot be checked independently
+
+== inventory
+[PASS] inventory.witnesses: 65 witnesses: 60 negations and the five named re-proofs
+[PASS] inventory.naming-helpers: witnesses that name a helper, qualified or through `open`
+[PASS] inventory.binding: every target instance is a theorem declared in the development's helper module, so all 65 need that module
+  $ export-spec: exit 0 1.57s 68MB
+[PASS] specification.export: the exported counts
+[PASS] specification.content: every exported row equals the one we build from the frozen data, in 11 fields
+  $ errata-verify: exit 0 0.47s 0MB
+
+== replay
+  $ up-init: exit 0 0.01s 0MB
+  $ up-remote: exit 0 0.0s 0MB
+  $ up-sparse: exit 0 0.01s 0MB
+  $ up-fetch: exit 0 0.52s 0MB
+  $ up-checkout: exit 0 0.57s 37MB
+  $ mathlib-cache: exit 0 195.19s 1486MB
+  $ build-model: exit 0 14.02s 1661MB
+  $ up-head: exit 0 0.01s 0MB
+  $ up-status: exit 0 0.37s 0MB
+  $ lean-version: exit 0 3.88s 819MB
+[PASS] replay.provision: the pinned upstream commit, clean, with its own toolchain and cached Mathlib for the target's imports
+  $ replay: exit 0 37.94s 2135MB
+[PASS] replay.command: the recommended command
+[PASS] replay.witness: the negation is kernel-accepted, has the target type and uses standard axioms; the target instance fails under the edit
+[PASS] replay.control: the unedited development passes all its instances
+[PASS] replay.negative-inventory: the seven negative tests
+[PASS] negative.reject-sorry-witness: rejected for the registered reason
+[PASS] negative.reject-custom-axiom-witness: rejected for the registered reason
+[PASS] negative.reject-run-cmd-forged-stdout: rejected for the registered reason
+[PASS] negative.reject-wrong-polarity: rejected for the registered reason
+[PASS] negative.reject-unedited-target-stage1-gate: rejected for the registered reason
+[PASS] negative.reject-wrong-goal-type: rejected for the registered reason
+[PASS] negative.reject-aborted-tactic-sorryax-kernel-gate: rejected for the registered reason
+
+{'PASS': 22, 'BLOCKED': 1}  258s  {'disk_used_mb': 3402, 'peak_memory_mb': 2135}
+manifest sha256: b4db13a52e45372c4787bb3e0a5b1a157022e5092b274a721d4c661c25be3fc4
+exit 3

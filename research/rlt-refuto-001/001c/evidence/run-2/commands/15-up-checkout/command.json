@@ -1,0 +1,14 @@
+{
+ "name": "up-checkout",
+ "argv": [
+  "git",
+  "checkout",
+  "--quiet",
+  "--detach",
+  "adc7f1241b42e322a6451854ab7e4b4c146bf78a"
+ ],
+ "cwd": "/home/claude/c2ws/up/openai-math-stage0",
+ "exit": 0,
+ "seconds": 0.57,
+ "peak_memory_mb": 37
+}

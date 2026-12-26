@@ -1,0 +1,16 @@
+{
+ "name": "checkout",
+ "argv": [
+  "git",
+  "-C",
+  "/home/claude/c2ws/errata",
+  "checkout",
+  "--quiet",
+  "--detach",
+  "d49e1e2b0c82884b5c1b3ab559ac803b8a95a497"
+ ],
+ "cwd": "/home/claude/c2ws",
+ "exit": 0,
+ "seconds": 0.01,
+ "peak_memory_mb": 0
+}

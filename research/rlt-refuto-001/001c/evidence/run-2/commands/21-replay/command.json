@@ -1,0 +1,23 @@
+{
+ "name": "replay",
+ "argv": [
+  "uv",
+  "run",
+  "--locked",
+  "python",
+  "scripts/replay_witnesses.py",
+  "run",
+  "--upstream-root",
+  "/home/claude/c2ws/up",
+  "--item",
+  "seymour/in-neighbors",
+  "--include-controls",
+  "--negative-tests",
+  "--out-json",
+  "/home/claude/c2ws/evidence/receipt.json"
+ ],
+ "cwd": "/home/claude/c2ws/errata",
+ "exit": 0,
+ "seconds": 37.94,
+ "peak_memory_mb": 2135
+}

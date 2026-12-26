@@ -1,0 +1,14 @@
+{
+ "schema": "rlt-refuto-001c/findings/1", "errata": "d49e1e2b0c82884b5c1b3ab559ac803b8a95a497",
+ "outcomes": {"C1": "PASS", "C2": "PASS except helper byte identity: BLOCKED", "C3": "PASS", "C4": "PASS", "C5": "sealed after the time budget"},
+ "missing_helper_finding": "Resolved within the tested scope: all ten helper modules are published, every one of the 65 witnesses resolves to one, and seymour/in-neighbors replays. The other 64 witnesses were not replayed.",
+ "discrepancies": [
+  {"id": "D1", "kind": "blocked", "summary": "Refuto revision 8d6d290 is not publicly available, so byte identity with it rests on the maintainer's statement.",
+   "observed": "No public ref of pae-labs/Refuto reaches it, no public history holds a stage0 Lean file, and GitHub's commit page answers 404. The field `frozen_from_refuto_commit`, named in the issue comment, was not found in the release's JSON, TOML or Python files."},
+  {"id": "D2", "kind": "clarification", "summary": "The previous release had 141 checksum entries. 140 are unchanged, and the 141st, NOTICE, changed to describe the new files.", "consistent_with_maintainer": true},
+  {"id": "D3", "kind": "observation", "summary": "The replay script counts any failure as a passed negative test, so a broken build would pass all seven.",
+   "where": "scripts/replay_witnesses.py, run_negative_tests: rejected = res.status == \"fail\"", "effect_here": "none: each of the seven failed for its own expected reason"},
+  {"id": "D4", "kind": "observation", "summary": "The smallest example still provisions the whole upstream project configuration: 41 pinned packages."}
+ ],
+ "harness_errors": "Two, in run 1; see amendment-001.json. Neither concerns the release."
+}

@@ -1,0 +1,15 @@
+{
+ "name": "clone-refuto",
+ "argv": [
+  "git",
+  "clone",
+  "--quiet",
+  "--bare",
+  "https://github.com/pae-labs/Refuto",
+  "/home/claude/c2ws/refuto.git"
+ ],
+ "cwd": "/home/claude/c2ws",
+ "exit": 0,
+ "seconds": 0.82,
+ "peak_memory_mb": 17
+}

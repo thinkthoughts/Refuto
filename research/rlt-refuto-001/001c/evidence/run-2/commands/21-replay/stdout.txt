@@ -1,0 +1,12 @@
+[upstream] openai-math: pinned adc7f1241b42 ready
+[PASS] seymour/in-neighbors (¬inst, lvls=0->0, 10.5s) kernel-verified
+[CTRL PASS] seymour (17 instances, 1.7s) all evidence instances verified (exit 0)
+[NEG PASS] reject-sorry-witness: Witness rejected by static policy: forbidden token 'sorry'
+[NEG PASS] reject-custom-axiom-witness: Witness rejected by static policy: forbidden token 'axiom '
+[NEG PASS] reject-run-cmd-forged-stdout: Witness rejected by static policy: forbidden token 'run_cmd'
+[NEG PASS] reject-wrong-polarity: Type mismatch: Refuto.Stage0.Mutant.proved does not match target instance goal
+[NEG PASS] reject-unedited-target-stage1-gate: Stage 1 gate failed: target instance 'cycle3_first_zero' still verified under edit (killed=[])
+[NEG PASS] reject-wrong-goal-type: Type mismatch: Refuto.Stage0.Mutant.proved does not match target instance goal
+[NEG PASS] reject-aborted-tactic-sorryax-kernel-gate: Disallowed kernel axioms: ['sorryAx']
+Wrote receipt JSON to /home/claude/c2ws/evidence/receipt.json
+Summary: witnesses=1/1, controls=1/1, negative=7/7

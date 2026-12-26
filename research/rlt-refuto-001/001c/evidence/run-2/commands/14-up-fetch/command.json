@@ -1,0 +1,17 @@
+{
+ "name": "up-fetch",
+ "argv": [
+  "git",
+  "fetch",
+  "--quiet",
+  "--depth",
+  "1",
+  "--filter=blob:none",
+  "origin",
+  "adc7f1241b42e322a6451854ab7e4b4c146bf78a"
+ ],
+ "cwd": "/home/claude/c2ws/up/openai-math-stage0",
+ "exit": 0,
+ "seconds": 0.52,
+ "peak_memory_mb": 0
+}

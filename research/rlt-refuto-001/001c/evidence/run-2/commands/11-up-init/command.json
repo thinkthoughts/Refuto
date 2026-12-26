@@ -1,0 +1,12 @@
+{
+ "name": "up-init",
+ "argv": [
+  "git",
+  "init",
+  "--quiet"
+ ],
+ "cwd": "/home/claude/c2ws/up/openai-math-stage0",
+ "exit": 0,
+ "seconds": 0.01,
+ "peak_memory_mb": 0
+}

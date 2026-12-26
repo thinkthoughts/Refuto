@@ -1,0 +1,12 @@
+{
+ "name": "up-status",
+ "argv": [
+  "git",
+  "status",
+  "--porcelain"
+ ],
+ "cwd": "/home/claude/c2ws/up/openai-math-stage0",
+ "exit": 0,
+ "seconds": 0.37,
+ "peak_memory_mb": 0
+}

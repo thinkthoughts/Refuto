@@ -1,0 +1,14 @@
+{
+ "name": "clone-errata",
+ "argv": [
+  "git",
+  "clone",
+  "--quiet",
+  "https://github.com/pae-labs/Errata",
+  "/home/claude/c2ws/errata"
+ ],
+ "cwd": "/home/claude/c2ws",
+ "exit": 0,
+ "seconds": 1.77,
+ "peak_memory_mb": 17
+}

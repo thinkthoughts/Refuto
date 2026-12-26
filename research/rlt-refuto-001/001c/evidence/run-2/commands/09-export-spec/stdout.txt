@@ -1,0 +1,1 @@
+Wrote 65 witness specs to /home/claude/c2ws/evidence/witness-spec.json

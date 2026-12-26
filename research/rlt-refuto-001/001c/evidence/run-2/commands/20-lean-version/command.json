@@ -1,0 +1,13 @@
+{
+ "name": "lean-version",
+ "argv": [
+  "lake",
+  "env",
+  "lean",
+  "--version"
+ ],
+ "cwd": "/home/claude/c2ws/up/openai-math-stage0/lean",
+ "exit": 0,
+ "seconds": 3.88,
+ "peak_memory_mb": 819
+}

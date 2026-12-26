@@ -1,0 +1,90 @@
+{
+  "ok": true,
+  "errata_data_dir": "/home/claude/c2ws/errata",
+  "selection_sha256": "65885caec689d6ec9a825b2f2f57c9ecd0944e5000880d69fe664a364ba3af8e",
+  "witnesses_total": 1,
+  "witnesses_passed": 1,
+  "controls_total": 1,
+  "controls_passed": 1,
+  "negative_tests_total": 7,
+  "negative_tests_passed": 7,
+  "witness_results": [
+    {
+      "edit_id": "seymour/in-neighbors",
+      "development": "seymour",
+      "instance": "cycle3_first_zero",
+      "instance_false": true,
+      "status": "pass",
+      "elapsed_seconds": 10.506,
+      "evidence_killed_instances": [
+        "cycle3_first_zero",
+        "cycle3_good_zero",
+        "trans3_first_zero",
+        "trans3_not_good_zero",
+        "trans3_good_two",
+        "path3_not_good_one"
+      ],
+      "instance_level_params": 0,
+      "proved_level_params": 0,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "detail": "kernel-verified"
+    }
+  ],
+  "control_results": [
+    {
+      "development": "seymour",
+      "status": "pass",
+      "elapsed_seconds": 1.688,
+      "checked_instances": 17,
+      "detail": "all evidence instances verified (exit 0)"
+    }
+  ],
+  "negative_results": [
+    {
+      "name": "reject-sorry-witness",
+      "status": "pass",
+      "rejected_as_expected": true,
+      "detail": "Witness rejected by static policy: forbidden token 'sorry'"
+    },
+    {
+      "name": "reject-custom-axiom-witness",
+      "status": "pass",
+      "rejected_as_expected": true,
+      "detail": "Witness rejected by static policy: forbidden token 'axiom '"
+    },
+    {
+      "name": "reject-run-cmd-forged-stdout",
+      "status": "pass",
+      "rejected_as_expected": true,
+      "detail": "Witness rejected by static policy: forbidden token 'run_cmd'"
+    },
+    {
+      "name": "reject-wrong-polarity",
+      "status": "pass",
+      "rejected_as_expected": true,
+      "detail": "Type mismatch: Refuto.Stage0.Mutant.proved does not match target instance goal"
+    },
+    {
+      "name": "reject-unedited-target-stage1-gate",
+      "status": "pass",
+      "rejected_as_expected": true,
+      "detail": "Stage 1 gate failed: target instance 'cycle3_first_zero' still verified under edit (killed=[])"
+    },
+    {
+      "name": "reject-wrong-goal-type",
+      "status": "pass",
+      "rejected_as_expected": true,
+      "detail": "Type mismatch: Refuto.Stage0.Mutant.proved does not match target instance goal"
+    },
+    {
+      "name": "reject-aborted-tactic-sorryax-kernel-gate",
+      "status": "pass",
+      "rejected_as_expected": true,
+      "detail": "Disallowed kernel axioms: ['sorryAx']"
+    }
+  ]
+}

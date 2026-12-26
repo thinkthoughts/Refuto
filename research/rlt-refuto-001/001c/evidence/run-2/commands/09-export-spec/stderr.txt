@@ -1,0 +1,5 @@
+Using CPython 3.14.6
+Creating virtual environment at: .venv
+   Building errata @ file:///home/claude/c2ws/errata
+      Built errata @ file:///home/claude/c2ws/errata
+Installed 22 packages in 26ms

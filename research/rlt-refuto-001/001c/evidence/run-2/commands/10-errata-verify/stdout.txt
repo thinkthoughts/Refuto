@@ -1,0 +1,8 @@
+Status:       OK
+Data dir:     /home/claude/c2ws/errata
+Selection:    65885caec689d6ec9a825b2f2f57c9ecd0944e5000880d69fe664a364ba3af8e
+Checksums:    151
+Developments: 10
+Items:        110 (100 sed edits verified)
+Witnesses:    68
+Ref suites:   5

@@ -1,0 +1,16 @@
+{
+ "name": "fetch-refuto-all",
+ "argv": [
+  "git",
+  "-C",
+  "/home/claude/c2ws/refuto.git",
+  "fetch",
+  "--quiet",
+  "origin",
+  "+refs/*:refs/all/*"
+ ],
+ "cwd": "/home/claude/c2ws",
+ "exit": 0,
+ "seconds": 0.47,
+ "peak_memory_mb": 0
+}

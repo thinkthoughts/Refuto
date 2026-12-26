@@ -1,0 +1,14 @@
+{
+ "name": "errata-verify",
+ "argv": [
+  "uv",
+  "run",
+  "--locked",
+  "errata",
+  "verify"
+ ],
+ "cwd": "/home/claude/c2ws/errata",
+ "exit": 0,
+ "seconds": 0.47,
+ "peak_memory_mb": 0
+}
