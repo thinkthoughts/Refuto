@@ -1,0 +1,3 @@
+id	source	judged	status	claims	seconds_to_first	iterations	proof
+identity	identity	-	undetected	-	-	320	yes
+accepts-odd	hand	instance_false	detected	even_agrees	0.9	16	yes

@@ -1,0 +1,258 @@
+{
+  "header": {
+    "references": "/home/rlt/b2-ws/reproducer/corrected/run/references.json",
+    "shapes": "/home/rlt/b2-ws/reproducer/corrected/run/shapes.json",
+    "inputs": [
+      {
+        "id": "planted-1",
+        "kind": "planted",
+        "path": "/home/rlt/b2-ws/reproducer/corrected/run"
+      }
+    ]
+  },
+  "counts": {
+    "bindings": 1,
+    "states": {
+      "hypotheses": {
+        "not-applicable": 0,
+        "findings": 0,
+        "not-run": 1,
+        "incomplete": 0,
+        "nothing-found": 0
+      },
+      "definitions": {
+        "not-applicable": 0,
+        "findings": 0,
+        "not-run": 1,
+        "incomplete": 0,
+        "nothing-found": 0
+      },
+      "statement": {
+        "not-applicable": 1,
+        "findings": 0,
+        "not-run": 0,
+        "incomplete": 0,
+        "nothing-found": 0
+      }
+    },
+    "directions": {
+      "hypotheses": {
+        "axioms": 0,
+        "obligations": 0
+      },
+      "definitions": {
+        "refute": 0
+      },
+      "statement": {
+        "refute": 0,
+        "prove": 0,
+        "separate": 0
+      }
+    },
+    "search_coverage": {
+      "search": 0,
+      "single-checks": 0,
+      "incomplete": 0,
+      "no-search": 1
+    },
+    "findings": {
+      "contradiction": 0,
+      "degenerate": 0,
+      "mismatch": 0
+    },
+    "observations": 0,
+    "proved_readings": 0,
+    "not_proved_readings": 0,
+    "later_steps_without_weight": 0,
+    "unmatched_theorems": 0,
+    "unreadable_runs": 0,
+    "edits": 2
+  },
+  "bindings": [
+    {
+      "upstream": "parity",
+      "solution_module": "Parity.Solution",
+      "theorem": "Parity.zero",
+      "reference": "oracles/0001/Reference.lean",
+      "manuscript_locator": null,
+      "later_steps_carry_weight": true,
+      "steps": [
+        {
+          "step": "hypotheses",
+          "state": "not-run",
+          "ran": [],
+          "undetermined": [
+            {
+              "subject": "Parity.zero",
+              "direction": "obligations",
+              "reason": "no-run"
+            }
+          ],
+          "findings": [],
+          "observations": [],
+          "proved": []
+        },
+        {
+          "step": "definitions",
+          "state": "not-run",
+          "ran": [],
+          "undetermined": [
+            {
+              "subject": "Reference/even_agrees",
+              "direction": "refute",
+              "reason": "not-run-or-no-verdict"
+            }
+          ],
+          "findings": [],
+          "observations": [],
+          "proved": []
+        },
+        {
+          "step": "statement",
+          "state": "not-applicable",
+          "ran": [],
+          "undetermined": [],
+          "findings": [],
+          "observations": [],
+          "proved": []
+        }
+      ],
+      "claims": [
+        {
+          "oracle": "Reference",
+          "claim": "even_agrees",
+          "shape": "instantiable",
+          "step": "definitions",
+          "inputs": [],
+          "outcomes": [],
+          "undetermined": [
+            "refute",
+            "prove",
+            "separate"
+          ],
+          "unchecked": [],
+          "conjunct": null,
+          "searches": []
+        }
+      ],
+      "coverage": [],
+      "hypotheses_runs": [],
+      "undispatched": []
+    }
+  ],
+  "unmatched": [],
+  "unreadable": [],
+  "edits": [
+    {
+      "sample": "parity",
+      "upstream": "parity",
+      "reference": "Reference",
+      "edit": "identity",
+      "source": "identity",
+      "label": "identity",
+      "sed": "",
+      "searches": [
+        {
+          "input": "planted-1",
+          "run": "definitions/parity",
+          "seed": 0,
+          "status": "undetected",
+          "refuted": [],
+          "detections": [],
+          "iterations": 320,
+          "proof": "yes"
+        }
+      ],
+      "separations": [],
+      "binding": [
+        "parity",
+        "Parity.Solution",
+        "Parity.zero"
+      ]
+    },
+    {
+      "sample": "parity",
+      "upstream": "parity",
+      "reference": "Reference",
+      "edit": "accepts-odd",
+      "source": "hand",
+      "label": "instance-false",
+      "sed": "s/n % 2 = 0/n % 2 < 2/",
+      "searches": [
+        {
+          "input": "planted-1",
+          "run": "definitions/parity",
+          "seed": 0,
+          "status": "detected",
+          "refuted": [
+            "even_agrees"
+          ],
+          "detections": [
+            {
+              "target": "Reference/even_agrees",
+              "object": "[[\"n\", \"1:ℕ\"]]",
+              "certificate": {
+                "input": "planted-1",
+                "path": "definitions/parity/edits/accepts-odd/fuzz/findings/36eaf26406986e81b04b8c30002d4301cbbac78a28b27cf6740276b44dc2d020.lean"
+              },
+              "axioms": []
+            },
+            {
+              "target": "Reference/even_agrees",
+              "object": "[[\"n\", \"3:ℕ\"]]",
+              "certificate": {
+                "input": "planted-1",
+                "path": "definitions/parity/edits/accepts-odd/fuzz/findings/0042d7d5fb4f185340cbce8d389c4bf0114c8adf422c2ed6e1ee5402f41858d8.lean"
+              },
+              "axioms": []
+            },
+            {
+              "target": "Reference/even_agrees",
+              "object": "[[\"n\", \"5:ℕ\"]]",
+              "certificate": {
+                "input": "planted-1",
+                "path": "definitions/parity/edits/accepts-odd/fuzz/findings/7cade29fb4510a2a4be2b1afe6cac2d1afa202ff25ac2bcc38b493732aaa14dc.lean"
+              },
+              "axioms": []
+            },
+            {
+              "target": "Reference/even_agrees",
+              "object": "[[\"n\", \"9:ℕ\"]]",
+              "certificate": {
+                "input": "planted-1",
+                "path": "definitions/parity/edits/accepts-odd/fuzz/findings/74f5f4b64607b53e56b52d18d40921c63da1cf03bb905dbfc64f7a9ea858a3d8.lean"
+              },
+              "axioms": []
+            },
+            {
+              "target": "Reference/even_agrees",
+              "object": "[[\"n\", \"7:ℕ\"]]",
+              "certificate": {
+                "input": "planted-1",
+                "path": "definitions/parity/edits/accepts-odd/fuzz/findings/28923d7fe138ac95421b0c24585d9cfc2e06b81b46102ad48b8af937ff76996f.lean"
+              },
+              "axioms": []
+            },
+            {
+              "target": "Reference/even_agrees",
+              "object": "[[\"n\", \"11:ℕ\"]]",
+              "certificate": {
+                "input": "planted-1",
+                "path": "definitions/parity/edits/accepts-odd/fuzz/findings/12a1d547d797dce68d9e6e0380bb2c41b768bc6670536d6bd610bdf6afebe4d3.lean"
+              },
+              "axioms": []
+            }
+          ],
+          "iterations": 16,
+          "proof": "yes"
+        }
+      ],
+      "separations": [],
+      "binding": [
+        "parity",
+        "Parity.Solution",
+        "Parity.zero"
+      ]
+    }
+  ]
+}

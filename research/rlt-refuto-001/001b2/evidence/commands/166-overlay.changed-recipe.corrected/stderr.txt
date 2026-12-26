@@ -1,0 +1,2 @@
+/home/rlt/b2-ws/cases/165-planted-definitions-changed-recipe-corrected/run: parity: the saved recipe does not give the planned edits
+Replayed: the search certificates. Not replayed: the certificates of step 1 and of proved readings.

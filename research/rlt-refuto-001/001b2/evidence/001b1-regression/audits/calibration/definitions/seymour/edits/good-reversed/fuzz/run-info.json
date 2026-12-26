@@ -1,0 +1,37 @@
+{
+  "argv": [
+    "audit",
+    "/home/rlt/b2-ws/b1/calibration/openai-math",
+    "--config",
+    "audit.toml",
+    "--run-dir",
+    "run",
+    "--max-total-time",
+    "60s",
+    "--jobs",
+    "2"
+  ],
+  "parameters": {
+    "cmd": "audit",
+    "directory": "/home/rlt/b2-ws/b1/calibration/openai-math",
+    "config": "/home/rlt/b2-ws/b1/calibration/audit.toml",
+    "config_sha256": "8b9c9a1d6ba77114a20bc91c8e02ab3114e8b609be0e83017a9458eaecf1b1e2",
+    "run_dir": "/home/rlt/b2-ws/b1/calibration/run",
+    "max_total_time": 60,
+    "jobs": 2,
+    "workers": 1,
+    "seed": 0,
+    "proof_jobs": 1,
+    "iterations": null,
+    "agent_jobs": 1,
+    "sample": "seymour",
+    "oracle": "oracles/0001/seymour.lean",
+    "edits": "hand",
+    "lean_option": [],
+    "control": null
+  },
+  "config": "6f694b1b1e87d6426c4f9ddb4cebffd8e4ab183fc3c089e2b3127ecc0565e3d0",
+  "refuto_commit": "5abbb9936ce8aa7b93cf6d761fcb93e158a6c887",
+  "dirty": false,
+  "started": "2026-12-26T03:45:23Z"
+}

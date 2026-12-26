@@ -1,0 +1,83 @@
+{
+  "dataset": "/home/rlt/b2-ws/b1/minimal-budget/parity.toml",
+  "tier": "full",
+  "steps": [
+    "definitions"
+  ],
+  "guided": false,
+  "edits": "hand",
+  "inputs": [
+    {
+      "kind": "planted",
+      "sample": "parity",
+      "path": "definitions/parity"
+    }
+  ],
+  "not_run": [
+    {
+      "sample": "parity",
+      "step": "statement",
+      "reason": "not-requested"
+    }
+  ],
+  "bindings": [
+    {
+      "sample": "parity",
+      "recipe": "/home/rlt/b2-ws/b1/minimal-budget/parity.toml",
+      "binding": {
+        "upstream": "parity",
+        "solution_module": "Parity.Solution",
+        "theorem": "Parity.consecutive"
+      },
+      "programs": {
+        "identity": [
+          "identity",
+          ""
+        ],
+        "faithful-restatement": [
+          "hand",
+          "s/n % 2 = 0/n % 2 < 1/"
+        ],
+        "accepts-odd": [
+          "hand",
+          "s/n % 2 = 0/n % 2 < 2/"
+        ],
+        "odd-only": [
+          "hand",
+          "s/n % 2 = 0/n % 2 = 1/"
+        ],
+        "syntax-error": [
+          "hand",
+          "s/n % 2 = 0/n % 2 = = 0/"
+        ],
+        "no-op": [
+          "hand",
+          "s/absent text/anything/"
+        ],
+        "accepts-odd-again": [
+          "hand",
+          "s/= 0$/< 2/"
+        ],
+        "renamed": [
+          "hand",
+          "s/abbrev IsEven/abbrev IsEvenRenamed/"
+        ]
+      }
+    }
+  ],
+  "definition_witnesses": {
+    "identity": [],
+    "faithful-restatement": [],
+    "accepts-odd": [],
+    "odd-only": [
+      [
+        "Reference/even_agrees",
+        "aca93969454625cf63d07fde37b794623b53042cf7478da854afde1accca3717"
+      ]
+    ],
+    "syntax-error": [],
+    "no-op": [],
+    "accepts-odd-again": [],
+    "renamed": []
+  }
+}

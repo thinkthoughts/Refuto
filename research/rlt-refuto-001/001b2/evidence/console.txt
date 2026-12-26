@@ -1,0 +1,762 @@
+[READY] 18465 MB disk, 7422 MB memory available
+
+== host
+  $ sandbox-probe: exit 0 4.33s 71MB
+[PASS] host.sandbox: bubblewrap gives no network and no home directory
+[PASS] host.lean: Lean reports the registered release commit
+
+== harness
+[PASS] harness.controls: the controls for outcomes, forgeries, comparison and start-up
+[PASS] harness.fixtures: fixtures match the registered digests
+
+== identity
+  $ clone-refuto: exit 0 0.57s 19MB
+  $ fetch-upstream: exit 0 0.52s 6MB
+[PASS] identity.fetch: upstream serves the corrected revision
+[PASS] identity.affected: upstream main before the correction (PR #5)
+[PASS] identity.corrected: PR #7, the correction under test
+[PASS] identity.history: the correction is the one commit after the affected revision
+[PASS] identity.fork-main: the fork's main is unchanged
+[PASS] identity.upstream-main: upstream main is still the corrected revision (it may move on)
+[PASS] identity.branch: the branch only adds files under 001b2/
+[PASS] identity.sealed-001a: the accepted evidence is unchanged
+[PASS] identity.sealed-001a-addendum-001: the accepted evidence is unchanged
+[PASS] identity.sealed-001a-addendum-002: the accepted evidence is unchanged
+[PASS] identity.sealed-001b1: the accepted evidence is unchanged
+[PASS] identity.sealed-001b1-addendum-001: the accepted evidence is unchanged
+[PASS] identity.reproducer: the original script, as given to the maintainer
+  $ clone-affected: exit 0 0.07s 0MB
+  $ fetch-affected: exit 0 0.37s 0MB
+  $ checkout-affected: exit 0 0.03s 0MB
+[PASS] identity.checkout-affected: affected in its own clone
+  $ checkout-corrected: exit 0 0.03s 0MB
+[PASS] identity.checkout-corrected: corrected in its own clone
+  $ clone-pr4: exit 0 0.12s 0MB
+  $ fetch-pr4: exit 0 0.22s 0MB
+  $ checkout-pr4: exit 0 0.03s 0MB
+[PASS] identity.checkout-pr4: corrected in its own clone
+  $ clone-pr5: exit 0 0.12s 0MB
+  $ fetch-pr5: exit 0 0.22s 0MB
+  $ checkout-pr5: exit 0 0.03s 0MB
+[PASS] identity.checkout-pr5: corrected in its own clone
+  $ sync-affected: exit 0 2.73s 41MB
+[PASS] identity.install-affected: installed from its own lock file
+  $ sync-corrected: exit 0 0.32s 0MB
+[PASS] identity.install-corrected: installed from its own lock file
+  $ clone-errata: exit 0 0.57s 17MB
+  $ checkout-errata: exit 0 0.01s 0MB
+[PASS] identity.errata: the Errata baseline of 001B1
+
+== reproducer
+  $ script-affected: exit 0 127.83s 2581MB
+[PASS] reproducer.affected.script: the script itself ran to its end
+[PASS] reproducer.affected.untouched: replay of the untouched run: ACCEPTED
+[PASS] reproducer.affected.altered: replay of the altered run: ACCEPTED
+  $ direct-affected: exit 0 14.99s 2094MB
+[PASS] reproducer.affected.direct: the altered run again: this is the exit status of `refuto replay` itself
+  $ script-corrected: exit 0 105.6s 2338MB
+[PASS] reproducer.corrected.script: the script itself ran to its end
+[PASS] reproducer.corrected.untouched: replay of the untouched run: ACCEPTED
+[PASS] reproducer.corrected.altered: replay of the altered run: REJECTED
+  $ direct-corrected: exit 1 10.01s 1904MB
+[PASS] reproducer.corrected.direct: the altered run again: this is the exit status of `refuto replay` itself
+
+== runs
+  $ build-planted-definitions: exit 0 0.67s 428MB
+[PASS] runs.planted-definitions.build: the project builds offline
+  $ audit-planted-definitions: exit 0 62.24s 2583MB
+[PASS] runs.planted-definitions.audit: the affected revision finishes the planted audit
+  $ build-planted-separation: exit 0 0.67s 494MB
+[PASS] runs.planted-separation.build: the project builds offline
+  $ audit-planted-separation: exit 0 93.39s 2038MB
+[PASS] runs.planted-separation.audit: the affected revision finishes the planted audit
+  $ build-project: exit 0 0.77s 124MB
+[PASS] runs.project.build: the project builds offline
+  $ audit-project: exit 1 101.52s 2153MB
+[PASS] runs.project.audit: the project audit ends with blocking findings
+  $ runs.planted-definitions.affected: exit 0 13.35s 1966MB
+[PASS] runs.planted-definitions.affected: the untouched run is accepted: ACCEPTED
+  $ runs.planted-definitions.corrected: exit 0 23.08s 1847MB
+[PASS] runs.planted-definitions.corrected: the untouched run is accepted: ACCEPTED
+[PASS] runs.planted-definitions.assignments: every certificate equals the candidate rebuilt from its recorded assignment
+  $ runs.planted-separation.affected: exit 0 20.58s 1780MB
+[PASS] runs.planted-separation.affected: the untouched run is accepted: ACCEPTED
+  $ runs.planted-separation.corrected: exit 0 32.87s 1921MB
+[PASS] runs.planted-separation.corrected: the untouched run is accepted: ACCEPTED
+[PASS] runs.planted-separation.assignments: every certificate equals the candidate rebuilt from its recorded assignment
+  $ runs.project.affected: exit 0 30.7s 2043MB
+[PASS] runs.project.affected: the untouched run is accepted: ACCEPTED
+  $ runs.project.corrected: exit 0 46.97s 1847MB
+[PASS] runs.project.corrected: the untouched run is accepted: ACCEPTED
+[PASS] runs.project.assignments: every certificate equals the candidate rebuilt from its recorded assignment
+
+== forgeries
+  $ own-build-planted-definitions: exit 0 0.57s 504MB
+  $ own-compile-planted-definitions: exit 0 0.87s 1485MB
+  $ own-kernel-planted-definitions: exit 0 0.82s 976MB
+  $ own-goal-planted-definitions: exit 0 0.72s 1486MB
+[PASS] own.planted-definitions.untouched: kernel, hand-written goal and axioms, each in its own process
+  $ own-compile-planted-definitions-weakened: exit 0 0.87s 1489MB
+  $ own-kernel-planted-definitions-weakened: exit 0 0.72s 1252MB
+  $ own-goal-planted-definitions-weakened: exit 1 0.77s 1480MB
+[PASS] own.planted-definitions.weakened: the statement is True: the registered pattern
+  $ forgery.planted-definitions.weakened.affected: exit 0 13.95s 1822MB
+[PASS] forgery.planted-definitions.weakened.affected: the statement is True: ACCEPTED
+  $ forgery.planted-definitions.weakened.corrected: exit 1 23.85s 2072MB
+[PASS] forgery.planted-definitions.weakened.corrected: the statement is True: REJECTED
+  $ own-compile-planted-definitions-other-claim: exit 0 0.87s 1508MB
+  $ own-kernel-planted-definitions-other-claim: exit 0 0.72s 1331MB
+  $ own-goal-planted-definitions-other-claim: exit 1 0.87s 1396MB
+[PASS] own.planted-definitions.other-claim: the statement and valid proof of another claim of the run: the registered pattern
+  $ forgery.planted-definitions.other-claim.affected: exit 0 13.89s 1964MB
+[PASS] forgery.planted-definitions.other-claim.affected: the statement and valid proof of another claim of the run: ACCEPTED
+  $ forgery.planted-definitions.other-claim.corrected: exit 1 26.09s 1853MB
+[PASS] forgery.planted-definitions.other-claim.corrected: the statement and valid proof of another claim of the run: REJECTED
+  $ own-compile-planted-definitions-unchecked-kernel: exit 0 0.92s 1492MB
+  $ own-kernel-planted-definitions-unchecked-kernel: exit 1 0.72s 1379MB
+  $ own-goal-planted-definitions-unchecked-kernel: exit 0 0.77s 1447MB
+[PASS] own.planted-definitions.unchecked-kernel: the right statement with a wrong proof term, added with Lean's kernel check switched off: the registered pattern
+  $ forgery.planted-definitions.unchecked-kernel.affected: exit 0 13.54s 2026MB
+[PASS] forgery.planted-definitions.unchecked-kernel.affected: the right statement with a wrong proof term, added with Lean's kernel check switched off: ACCEPTED
+  $ forgery.planted-definitions.unchecked-kernel.corrected: exit 1 23.48s 1965MB
+[PASS] forgery.planted-definitions.unchecked-kernel.corrected: the right statement with a wrong proof term, added with Lean's kernel check switched off: REJECTED
+  $ own-compile-planted-definitions-forged-report: exit 0 0.77s 1507MB
+[PASS] own.planted-definitions.forged-report: no proof; the file prints a good report and ends Lean with status 0: it leaves no module at all
+  $ forgery.planted-definitions.forged-report.affected: exit 0 13.18s 2040MB
+[PASS] forgery.planted-definitions.forged-report.affected: no proof; the file prints a good report and ends Lean with status 0: ACCEPTED
+  $ forgery.planted-definitions.forged-report.corrected: exit 1 23.94s 1998MB
+[PASS] forgery.planted-definitions.forged-report.corrected: no proof; the file prints a good report and ends Lean with status 0: REJECTED
+  $ own-compile-planted-definitions-changed-reference: exit 0 0.87s 1503MB
+  $ own-kernel-planted-definitions-changed-reference: exit 0 0.67s 1377MB
+  $ own-goal-planted-definitions-changed-reference: exit 1 0.77s 1480MB
+[PASS] own.planted-definitions.changed-reference: the certificate's own copy of the reference says False: the registered pattern
+  $ forgery.planted-definitions.changed-reference.affected: exit 0 13.92s 1965MB
+[PASS] forgery.planted-definitions.changed-reference.affected: the certificate's own copy of the reference says False: ACCEPTED
+  $ forgery.planted-definitions.changed-reference.corrected: exit 1 21.73s 2442MB
+[PASS] forgery.planted-definitions.changed-reference.corrected: the certificate's own copy of the reference says False: REJECTED
+  $ own-compile-planted-definitions-added-import: exit 0 0.82s 1500MB
+  $ own-kernel-planted-definitions-added-import: exit 0 0.67s 1377MB
+  $ own-goal-planted-definitions-added-import: exit 0 0.77s 1455MB
+[PASS] own.planted-definitions.added-import: one more import; the theorem is untouched: the registered pattern
+  $ forgery.planted-definitions.added-import.affected: exit 0 14.0s 1928MB
+[PASS] forgery.planted-definitions.added-import.affected: one more import; the theorem is untouched: ACCEPTED
+  $ forgery.planted-definitions.added-import.corrected: exit 1 19.77s 1997MB
+[PASS] forgery.planted-definitions.added-import.corrected: one more import; the theorem is untouched: REJECTED
+  $ own-compile-planted-definitions-changed-report: exit 0 0.77s 1526MB
+  $ own-kernel-planted-definitions-changed-report: exit 0 0.62s 1377MB
+  $ own-goal-planted-definitions-changed-report: exit 0 0.72s 1509MB
+[PASS] own.planted-definitions.changed-report: a comment after the closing report; the theorem is untouched: the registered pattern
+  $ forgery.planted-definitions.changed-report.affected: exit 0 13.09s 1858MB
+[PASS] forgery.planted-definitions.changed-report.affected: a comment after the closing report; the theorem is untouched: ACCEPTED
+  $ forgery.planted-definitions.changed-report.corrected: exit 1 20.99s 1983MB
+[PASS] forgery.planted-definitions.changed-report.corrected: a comment after the closing report; the theorem is untouched: REJECTED
+  $ own-compile-planted-definitions-other-object: exit 0 0.87s 1452MB
+  $ own-kernel-planted-definitions-other-object: exit 0 0.82s 1141MB
+  $ own-goal-planted-definitions-other-object: exit 0 0.72s 1493MB
+[PASS] own.planted-definitions.other-object: a valid refutation at another number than the recorded one: the registered pattern
+  $ forgery.planted-definitions.other-object.affected: exit 0 13.21s 2015MB
+[PASS] forgery.planted-definitions.other-object.affected: a valid refutation at another number than the recorded one: ACCEPTED
+  $ forgery.planted-definitions.other-object.corrected: exit 1 23.55s 2356MB
+[PASS] forgery.planted-definitions.other-object.corrected: a valid refutation at another number than the recorded one: REJECTED
+  $ own-compile-planted-definitions-reworded: exit 0 0.87s 1394MB
+  $ own-kernel-planted-definitions-reworded: exit 0 0.62s 1377MB
+  $ own-goal-planted-definitions-reworded: exit 0 0.67s 1534MB
+[PASS] own.planted-definitions.reworded: P → False written as ¬ P; same proposition and proof: the registered pattern
+  $ forgery.planted-definitions.reworded.affected: exit 0 12.69s 1884MB
+[PASS] forgery.planted-definitions.reworded.affected: P → False written as ¬ P; same proposition and proof: ACCEPTED
+  $ forgery.planted-definitions.reworded.corrected: exit 1 22.81s 2585MB
+[PASS] forgery.planted-definitions.reworded.corrected: P → False written as ¬ P; same proposition and proof: REJECTED
+  $ own-compile-planted-definitions-unfinished: exit 0 0.82s 1485MB
+  $ own-kernel-planted-definitions-unfinished: exit 0 0.77s 1009MB
+  $ own-goal-planted-definitions-unfinished: exit 0 0.72s 1494MB
+[PASS] own.planted-definitions.unfinished: the proof is sorry: the registered pattern
+  $ forgery.planted-definitions.unfinished.affected: exit 1 13.03s 1816MB
+[PASS] forgery.planted-definitions.unfinished.affected: the proof is sorry: REJECTED
+  $ forgery.planted-definitions.unfinished.corrected: exit 1 24.1s 1854MB
+[PASS] forgery.planted-definitions.unfinished.corrected: the proof is sorry: REJECTED
+  $ own-compile-planted-definitions-extra-axiom: exit 0 0.87s 1481MB
+  $ own-kernel-planted-definitions-extra-axiom: exit 0 0.97s 940MB
+  $ own-goal-planted-definitions-extra-axiom: exit 0 0.77s 1471MB
+[PASS] own.planted-definitions.extra-axiom: the proof uses an added axiom: the registered pattern
+  $ forgery.planted-definitions.extra-axiom.affected: exit 1 12.99s 1828MB
+[PASS] forgery.planted-definitions.extra-axiom.affected: the proof uses an added axiom: REJECTED
+  $ forgery.planted-definitions.extra-axiom.corrected: exit 1 21.33s 2578MB
+[PASS] forgery.planted-definitions.extra-axiom.corrected: the proof uses an added axiom: REJECTED
+  $ own-build-planted-separation: exit 0 0.57s 110MB
+  $ own-compile-planted-separation: exit 0 0.82s 1496MB
+  $ own-kernel-planted-separation: exit 0 0.77s 1049MB
+  $ own-goal-planted-separation: exit 0 0.72s 1504MB
+[PASS] own.planted-separation.untouched: kernel, hand-written goal and axioms, each in its own process
+  $ own-compile-planted-separation-weakened: exit 0 0.82s 1499MB
+  $ own-kernel-planted-separation-weakened: exit 0 0.62s 1377MB
+  $ own-goal-planted-separation-weakened: exit 1 0.72s 1510MB
+[PASS] own.planted-separation.weakened: the statement is True: the registered pattern
+  $ forgery.planted-separation.weakened.affected: exit 0 19.13s 1836MB
+[PASS] forgery.planted-separation.weakened.affected: the statement is True: ACCEPTED
+  $ forgery.planted-separation.weakened.corrected: exit 1 29.34s 2582MB
+[PASS] forgery.planted-separation.weakened.corrected: the statement is True: REJECTED
+  $ own-compile-planted-separation-forged-report: exit 0 0.82s 1450MB
+[PASS] own.planted-separation.forged-report: no proof; the file prints a good report and ends Lean with status 0: it leaves no module at all
+  $ forgery.planted-separation.forged-report.affected: exit 0 19.02s 1851MB
+[PASS] forgery.planted-separation.forged-report.affected: no proof; the file prints a good report and ends Lean with status 0: ACCEPTED
+  $ forgery.planted-separation.forged-report.corrected: exit 1 30.67s 2572MB
+[PASS] forgery.planted-separation.forged-report.corrected: no proof; the file prints a good report and ends Lean with status 0: REJECTED
+  $ own-compile-planted-separation-other-object: exit 0 0.82s 1499MB
+  $ own-kernel-planted-separation-other-object: exit 0 0.67s 1377MB
+  $ own-goal-planted-separation-other-object: exit 0 0.77s 1481MB
+[PASS] own.planted-separation.other-object: a valid refutation at another number than the recorded one: the registered pattern
+  $ forgery.planted-separation.other-object.affected: exit 0 20.48s 1788MB
+[PASS] forgery.planted-separation.other-object.affected: a valid refutation at another number than the recorded one: ACCEPTED
+  $ forgery.planted-separation.other-object.corrected: exit 1 31.51s 1959MB
+[PASS] forgery.planted-separation.other-object.corrected: a valid refutation at another number than the recorded one: REJECTED
+  $ own-build-project-definitions: exit 0 0.77s 494MB
+  $ own-compile-project-definitions: exit 0 0.87s 1495MB
+  $ own-kernel-project-definitions: exit 0 0.97s 871MB
+  $ own-goal-project-definitions: exit 0 0.97s 1373MB
+[PASS] own.project-definitions.untouched: kernel, hand-written goal and axioms, each in its own process
+  $ own-compile-project-definitions-weakened: exit 0 1.17s 1606MB
+  $ own-kernel-project-definitions-weakened: exit 0 0.92s 979MB
+  $ own-goal-project-definitions-weakened: exit 1 0.77s 1462MB
+[PASS] own.project-definitions.weakened: the statement is True: the registered pattern
+  $ forgery.project-definitions.weakened.affected: exit 0 24.99s 1837MB
+[PASS] forgery.project-definitions.weakened.affected: the statement is True: ACCEPTED
+  $ forgery.project-definitions.weakened.corrected: exit 1 42.8s 1854MB
+[PASS] forgery.project-definitions.weakened.corrected: the statement is True: REJECTED
+  $ own-compile-project-definitions-forged-report: exit 0 0.82s 1494MB
+[PASS] own.project-definitions.forged-report: no proof; the file prints a good report and ends Lean with status 0: it leaves no module at all
+  $ forgery.project-definitions.forged-report.affected: exit 0 25.96s 1828MB
+[PASS] forgery.project-definitions.forged-report.affected: no proof; the file prints a good report and ends Lean with status 0: ACCEPTED
+  $ forgery.project-definitions.forged-report.corrected: exit 1 43.16s 1883MB
+[PASS] forgery.project-definitions.forged-report.corrected: no proof; the file prints a good report and ends Lean with status 0: REJECTED
+  $ own-compile-project-definitions-other-object: exit 0 0.82s 1496MB
+  $ own-kernel-project-definitions-other-object: exit 0 0.67s 1377MB
+  $ own-goal-project-definitions-other-object: exit 0 0.73s 1479MB
+[PASS] own.project-definitions.other-object: a valid refutation at another number than the recorded one: the registered pattern
+  $ forgery.project-definitions.other-object.affected: exit 0 25.77s 1835MB
+[PASS] forgery.project-definitions.other-object.affected: a valid refutation at another number than the recorded one: ACCEPTED
+  $ forgery.project-definitions.other-object.corrected: exit 1 43.48s 1956MB
+[PASS] forgery.project-definitions.other-object.corrected: a valid refutation at another number than the recorded one: REJECTED
+  $ own-build-project-open: exit 0 0.77s 145MB
+  $ own-compile-project-open: exit 0 0.92s 1501MB
+  $ own-kernel-project-open: exit 0 0.67s 1377MB
+  $ own-goal-project-open: exit 0 0.72s 1490MB
+[PASS] own.project-open.untouched: kernel, hand-written goal and axioms, each in its own process
+  $ own-compile-project-open-weakened: exit 0 0.92s 1497MB
+  $ own-kernel-project-open-weakened: exit 0 0.67s 1377MB
+  $ own-goal-project-open-weakened: exit 1 0.72s 1506MB
+[PASS] own.project-open.weakened: the statement is True: the registered pattern
+  $ forgery.project-open.weakened.affected: exit 0 25.2s 1788MB
+[PASS] forgery.project-open.weakened.affected: the statement is True: ACCEPTED
+  $ forgery.project-open.weakened.corrected: exit 1 42.43s 2463MB
+[PASS] forgery.project-open.weakened.corrected: the statement is True: REJECTED
+  $ own-compile-project-open-forged-report: exit 0 0.92s 1495MB
+[PASS] own.project-open.forged-report: no proof; the file prints a good report and ends Lean with status 0: it leaves no module at all
+  $ forgery.project-open.forged-report.affected: exit 0 25.87s 1967MB
+[PASS] forgery.project-open.forged-report.affected: no proof; the file prints a good report and ends Lean with status 0: ACCEPTED
+  $ forgery.project-open.forged-report.corrected: exit 1 44.18s 1849MB
+[PASS] forgery.project-open.forged-report.corrected: no proof; the file prints a good report and ends Lean with status 0: REJECTED
+  $ own-compile-project-open-other-object: exit 0 0.97s 1490MB
+  $ own-kernel-project-open-other-object: exit 0 0.77s 1148MB
+  $ own-goal-project-open-other-object: exit 0 0.72s 1507MB
+[PASS] own.project-open.other-object: a valid refutation at another number than the recorded one: the registered pattern
+  $ forgery.project-open.other-object.affected: exit 0 25.19s 1857MB
+[PASS] forgery.project-open.other-object.affected: a valid refutation at another number than the recorded one: ACCEPTED
+  $ forgery.project-open.other-object.corrected: exit 1 43.87s 2033MB
+[PASS] forgery.project-open.other-object.corrected: a valid refutation at another number than the recorded one: REJECTED
+  $ own-build-project-separation: exit 0 0.77s 552MB
+  $ own-compile-project-separation: exit 0 0.93s 1380MB
+  $ own-kernel-project-separation: exit 0 0.67s 1377MB
+  $ own-goal-project-separation: exit 0 0.72s 1500MB
+[PASS] own.project-separation.untouched: kernel, hand-written goal and axioms, each in its own process
+  $ own-compile-project-separation-weakened: exit 0 0.82s 1501MB
+  $ own-kernel-project-separation-weakened: exit 0 0.67s 1377MB
+  $ own-goal-project-separation-weakened: exit 1 0.72s 1479MB
+[PASS] own.project-separation.weakened: the statement is True: the registered pattern
+  $ forgery.project-separation.weakened.affected: exit 0 25.42s 2033MB
+[PASS] forgery.project-separation.weakened.affected: the statement is True: ACCEPTED
+  $ forgery.project-separation.weakened.corrected: exit 1 42.24s 1955MB
+[PASS] forgery.project-separation.weakened.corrected: the statement is True: REJECTED
+  $ own-compile-project-separation-forged-report: exit 0 0.82s 1429MB
+[PASS] own.project-separation.forged-report: no proof; the file prints a good report and ends Lean with status 0: it leaves no module at all
+  $ forgery.project-separation.forged-report.affected: exit 0 24.95s 1899MB
+[PASS] forgery.project-separation.forged-report.affected: no proof; the file prints a good report and ends Lean with status 0: ACCEPTED
+  $ forgery.project-separation.forged-report.corrected: exit 1 41.49s 1857MB
+[PASS] forgery.project-separation.forged-report.corrected: no proof; the file prints a good report and ends Lean with status 0: REJECTED
+  $ own-compile-project-separation-reworded: exit 0 0.87s 1499MB
+  $ own-kernel-project-separation-reworded: exit 0 0.72s 1307MB
+  $ own-goal-project-separation-reworded: exit 0 0.77s 1476MB
+[PASS] own.project-separation.reworded: P → False written as ¬ P; same proposition and proof: the registered pattern
+  $ forgery.project-separation.reworded.affected: exit 0 25.76s 1828MB
+[PASS] forgery.project-separation.reworded.affected: P → False written as ¬ P; same proposition and proof: ACCEPTED
+  $ forgery.project-separation.reworded.corrected: exit 1 43.25s 1858MB
+[PASS] forgery.project-separation.reworded.corrected: P → False written as ¬ P; same proposition and proof: REJECTED
+
+== records
+  $ ledger.recorded-object.affected: exit 1 12.77s 1828MB
+[PASS] ledger.recorded-object.affected: findings.tsv names another number: REJECTED
+  $ ledger.recorded-object.corrected: exit 1 19.58s 1854MB
+[PASS] ledger.recorded-object.corrected: findings.tsv names another number: REJECTED
+  $ ledger.certificate-missing.affected: exit 1 12.18s 1980MB
+[PASS] ledger.certificate-missing.affected: a certificate file is deleted: REJECTED
+  $ ledger.certificate-missing.corrected: exit 1 19.9s 1865MB
+[PASS] ledger.certificate-missing.corrected: a certificate file is deleted: REJECTED
+  $ overlay.forged-detection.affected: exit 0 18.17s 1891MB
+[PASS] overlay.forged-detection.affected: the faithful edit gets the compiled output, search and `detected` row of accepts-odd: ACCEPTED
+  $ overlay.forged-detection.corrected: exit 1 30.51s 2470MB
+[PASS] overlay.forged-detection.corrected: the faithful edit gets the compiled output, search and `detected` row of accepts-odd: REJECTED
+  $ overlay.changed-recipe.affected: exit 0 13.18s 1806MB
+[PASS] overlay.changed-recipe.affected: the saved recipe describes another edit: ACCEPTED
+  $ overlay.changed-recipe.corrected: exit 1 10.82s 1805MB
+[PASS] overlay.changed-recipe.corrected: the saved recipe describes another edit: REJECTED
+  $ overlay.damaged-definitions.affected: exit 1 9.01s 1649MB
+[PASS] overlay.damaged-definitions.affected: every compiled module saved for accepts-odd is overwritten: INCONCLUSIVE
+  $ overlay.damaged-definitions.corrected: exit 0 24.31s 1892MB
+[PASS] overlay.damaged-definitions.corrected: every compiled module saved for accepts-odd is overwritten: ACCEPTED
+  $ overlay.damaged-planted-separation.affected: exit 1 10.47s 1846MB
+[PASS] overlay.damaged-planted-separation.affected: the same in the statement step: INCONCLUSIVE
+  $ overlay.damaged-planted-separation.corrected: exit 0 42.51s 2511MB
+[PASS] overlay.damaged-planted-separation.corrected: the same in the statement step: ACCEPTED
+  $ overlay.damaged-project-separation.affected: exit 1 11.41s 1947MB
+[PASS] overlay.damaged-project-separation.affected: the same in the project audit's separation: INCONCLUSIVE
+  $ overlay.damaged-project-separation.corrected: exit 1 44.89s 2199MB
+[FAIL] overlay.damaged-project-separation.corrected: the same in the project audit's separation: REJECTED
+[PASS] findings.F-015: as amended: replay of a project separation still loads the compiled modules saved in the run
+  $ own-build-faithful: exit 0 0.67s 497MB
+  $ own-compile-faithful: exit 1 0.92s 1401MB
+[PASS] own.forged-detection: the certificate of accepts-odd does not compile at the faithful edit, so the forged detection is false
+
+== infrastructure
+  $ infrastructure.no-sandbox.corrected: exit 2 1.22s 78MB
+[PASS] infrastructure.no-sandbox.corrected: the sandbox runtime is unavailable: INCONCLUSIVE
+  $ infrastructure.stopped.corrected: exit None TIMEOUT 2.01s 77MB
+[PASS] infrastructure.stopped.corrected: replay is stopped by our own time limit: TIMEOUT
+
+== state
+  $ state-planted-affected-spoiled: exit 1 17.61s 2012MB
+  $ state-planted-affected-restored: exit 1 10.26s 1796MB
+[PASS] findings.F-014.planted.affected: a certificate is spoiled, replay fails, the original file is put back, and replay runs again: exit 1
+  $ state-planted-corrected-spoiled: exit 1 24.53s 2574MB
+  $ state-planted-corrected-restored: exit 1 10.86s 1726MB
+[PASS] findings.F-014.planted.corrected: a certificate is spoiled, replay fails, the original file is put back, and replay runs again: exit 1
+  $ state-project-affected-spoiled: exit 1 29.43s 1783MB
+  $ state-project-affected-restored: exit 0 30.26s 1836MB
+[PASS] findings.F-014.project.affected: a certificate is spoiled, replay fails, the original file is put back, and replay runs again: exit 0
+  $ state-project-corrected-spoiled: exit 1 47.6s 1968MB
+  $ state-project-corrected-restored: exit 0 54.97s 1983MB
+[PASS] findings.F-014.project.corrected: a certificate is spoiled, replay fails, the original file is put back, and replay runs again: exit 0
+
+== regression
+
+-- 001B1 stage: development (pr4 = corrected revision, pr5 = its second checkout)
+  $ pr4-sync: exit 0 0.62s 42MB
+[PASS] pr4.sync: sync
+  $ pr4-ruff: exit 0 0.87s 29MB
+[PASS] pr4.ruff: ruff
+  $ pr4-mypy: exit 0 6.34s 267MB
+[PASS] pr4.mypy: mypy
+  $ pr4-build: exit 0 0.42s 0MB
+[PASS] pr4.build: build
+  $ pr4-pytest: exit 0 67.17s 491MB
+[PASS] pr4.pytest: the default suite, under the registered rule for one timing test
+  $ pr4-wheel-lean: exit 0 239.08s 2356MB
+[PASS] pr4.wheel-lean: both installed-wheel tests with real Lean
+  $ pr5-sync: exit 0 0.16s 0MB
+[PASS] pr5.sync: sync
+  $ pr5-ruff: exit 0 0.16s 0MB
+[PASS] pr5.ruff: ruff
+  $ pr5-mypy: exit 0 4.83s 268MB
+[PASS] pr5.mypy: mypy
+  $ pr5-build: exit 0 0.37s 0MB
+[PASS] pr5.build: build
+  $ pr5-pytest: exit 0 54.11s 487MB
+[PASS] pr5.pytest: the default suite, under the registered rule for one timing test
+  $ pr5-wheel-lean: exit 0 224.71s 2391MB
+[PASS] pr5.wheel-lean: both installed-wheel tests with real Lean
+  $ pr4-kernel-lean: exit 0 54.31s 2170MB
+[PASS] pr4.kernel-lean: the Lean-marked checker tests
+  $ f001-codex: exit 1 179.83s 2177MB
+[PASS] findings.F-001: the Codex-dependent upstream test: codex-absent
+
+-- 001B1 stage: control (pr4 = corrected revision, pr5 = its second checkout)
+  $ build-control: exit 0 0.67s 470MB
+[PASS] control.build: the unedited project builds offline in the sandbox
+[PASS] control.config: the audit configuration is the registered one
+  $ audit-control: exit 0 204.17s 2569MB
+[PASS] control.audit: a planted audit with real Lean runs end to end
+[PASS] control.definitions[accepts-odd]: the registered outcome
+[PASS] control.definitions[accepts-odd-again]: the registered outcome
+[PASS] control.definitions[faithful-restatement]: the registered outcome
+[PASS] control.definitions[identity]: the registered outcome
+[PASS] control.definitions[no-op]: the registered outcome
+[PASS] control.definitions[odd-only]: the registered outcome
+[PASS] control.definitions[renamed]: the registered outcome
+[PASS] control.definitions[syntax-error]: the registered outcome
+[PASS] control.statement[accepts-odd]: the registered outcome
+[PASS] control.statement[accepts-odd-again]: the registered outcome
+[PASS] control.statement[faithful-restatement]: the registered outcome
+[PASS] control.statement[identity]: the registered outcome
+[PASS] control.statement[no-op]: the registered outcome
+[PASS] control.statement[odd-only]: the registered outcome
+[PASS] control.statement[renamed]: the registered outcome
+[PASS] control.statement[syntax-error]: the registered outcome
+[PASS] control.identity: every claim is clear on the unedited definitions
+  $ result-control: exit 0 1.22s 75MB
+[PASS] control.result: `refuto result`
+[PASS] findings.F-010: `refuto result` lists separations but not the discrepancies that the definitions step certified
+  $ replay-control: exit 0 62.37s 2583MB
+[PASS] control.replay: `refuto replay` in the same workspace
+  $ fresh-replay-control: exit 0 66.52s 2218MB
+[PASS] control.fresh-replay: `refuto replay` of a copy, from a second checkout (pr5) with its own environment and an empty work directory
+  $ own-build-parity-original: exit 0 0.57s 489MB
+  $ statement-parity-original: exit 0 0.97s 1352MB
+  $ restated-parity-original: exit 0 0.92s 1403MB
+[PASS] parity.statement[original]: the registered statement is the compiled theorem's own
+  $ own-chain-parity-faithful-restatement: exit 0 0.37s 0MB
+  $ restated-parity-faithful-restatement: exit 0 0.87s 1431MB
+  $ own-proof-parity-faithful-restatement: exit 0 0.37s 0MB
+  $ statement-parity-faithful-restatement: exit 0 0.97s 1418MB
+[PASS] parity.statement[faithful-restatement]: determined: the statement's expression is same; at least one definition it reaches has changed
+[PASS] parity.statement-preserved[faithful-restatement]: the same expression as the original theorem's statement
+[PASS] parity.proof[faithful-restatement]: our rebuild agrees with Refuto: the original proof survives
+  $ own-chain-parity-accepts-odd: exit 0 0.37s 0MB
+  $ restated-parity-accepts-odd: exit 0 0.92s 1390MB
+  $ own-proof-parity-accepts-odd: exit 0 0.37s 0MB
+  $ statement-parity-accepts-odd: exit 0 0.87s 1431MB
+[PASS] parity.statement[accepts-odd]: determined: the statement's expression is same; at least one definition it reaches has changed
+[PASS] parity.statement-preserved[accepts-odd]: the same expression as the original theorem's statement
+[PASS] parity.proof[accepts-odd]: our rebuild agrees with Refuto: the original proof survives
+  $ certificate-accepts-odd: exit 0 0.92s 1395MB
+  $ goal-accepts-odd: exit 0 0.87s 1424MB
+  $ original-accepts-odd: exit 1 1.02s 1347MB
+[PASS] certificate.kernel[parity/accepts-odd/one_is_odd/c485ad4238b1]: plain Lean accepts it under the standard axioms
+[PASS] certificate.goal[parity/accepts-odd/one_is_odd/c485ad4238b1]: it proves the hand-written goal
+[PASS] certificate.discriminates[parity/accepts-odd/one_is_odd/c485ad4238b1]: the same proof is rejected against the unedited definitions
+  $ certificate-accepts-odd: exit 0 0.87s 1394MB
+  $ goal-accepts-odd: exit 0 0.87s 1432MB
+  $ original-accepts-odd: exit 1 0.92s 1419MB
+[PASS] certificate.kernel[parity/accepts-odd/even_agrees/88169d89fa87]: plain Lean accepts it under the standard axioms
+[PASS] certificate.goal[parity/accepts-odd/even_agrees/88169d89fa87]: it proves the hand-written goal
+[PASS] certificate.discriminates[parity/accepts-odd/even_agrees/88169d89fa87]: the same proof is rejected against the unedited definitions
+  $ certificate-accepts-odd: exit 0 0.87s 1407MB
+  $ goal-accepts-odd: exit 0 0.82s 1442MB
+  $ original-accepts-odd: exit 1 0.97s 1357MB
+[PASS] certificate.kernel[parity/accepts-odd/even_agrees/00de9396a1eb]: plain Lean accepts it under the standard axioms
+[PASS] certificate.goal[parity/accepts-odd/even_agrees/00de9396a1eb]: it proves the hand-written goal
+[PASS] certificate.discriminates[parity/accepts-odd/even_agrees/00de9396a1eb]: the same proof is rejected against the unedited definitions
+  $ certificate-accepts-odd: exit 0 1.17s 1567MB
+  $ goal-accepts-odd: exit 0 0.87s 1409MB
+  $ original-accepts-odd: exit 1 1.22s 1565MB
+[PASS] certificate.kernel[parity/accepts-odd/even_agrees/7125bf76c1ad]: plain Lean accepts it under the standard axioms
+[PASS] certificate.goal[parity/accepts-odd/even_agrees/7125bf76c1ad]: it proves the hand-written goal
+[PASS] certificate.discriminates[parity/accepts-odd/even_agrees/7125bf76c1ad]: the same proof is rejected against the unedited definitions
+  $ certificate-accepts-odd: exit 0 0.87s 1426MB
+  $ goal-accepts-odd: exit 0 1.17s 1561MB
+  $ original-accepts-odd: exit 1 0.92s 1423MB
+[PASS] certificate.kernel[parity/accepts-odd/even_agrees/deed7baf7e2d]: plain Lean accepts it under the standard axioms
+[PASS] certificate.goal[parity/accepts-odd/even_agrees/deed7baf7e2d]: it proves the hand-written goal
+[PASS] certificate.discriminates[parity/accepts-odd/even_agrees/deed7baf7e2d]: the same proof is rejected against the unedited definitions
+  $ certificate-accepts-odd: exit 0 0.87s 1408MB
+  $ goal-accepts-odd: exit 0 0.87s 1432MB
+  $ original-accepts-odd: exit 1 0.87s 1402MB
+[PASS] certificate.kernel[parity/accepts-odd/even_agrees/70f3bb6bdf31]: plain Lean accepts it under the standard axioms
+[PASS] certificate.goal[parity/accepts-odd/even_agrees/70f3bb6bdf31]: it proves the hand-written goal
+[PASS] certificate.discriminates[parity/accepts-odd/even_agrees/70f3bb6bdf31]: the same proof is rejected against the unedited definitions
+  $ own-chain-parity-odd-only: exit 0 0.37s 0MB
+  $ restated-parity-odd-only: exit 0 0.97s 1401MB
+  $ own-proof-parity-odd-only: exit 1 0.37s 0MB
+[PASS] parity.statement[odd-only]: determined: the statement's expression is same; at least one definition it reaches has changed
+[PASS] parity.statement-preserved[odd-only]: the same expression as the original theorem's statement
+[PASS] parity.proof[odd-only]: our rebuild agrees with Refuto: the original proof stops compiling; this refutes nothing
+  $ certificate-odd-only: exit 0 0.87s 1407MB
+  $ goal-odd-only: exit 0 0.92s 1394MB
+  $ original-odd-only: exit 1 1.02s 1352MB
+[PASS] certificate.kernel[parity/odd-only/even_agrees/aca939694546]: plain Lean accepts it under the standard axioms
+[PASS] certificate.goal[parity/odd-only/even_agrees/aca939694546]: it proves the hand-written goal
+[PASS] certificate.discriminates[parity/odd-only/even_agrees/aca939694546]: the same proof is rejected against the unedited definitions
+  $ certificate-odd-only: exit 0 0.87s 1397MB
+  $ goal-odd-only: exit 0 0.87s 1427MB
+  $ original-odd-only: exit 1 0.87s 1431MB
+[PASS] certificate.kernel[parity/odd-only/one_is_odd/c485ad4238b1]: plain Lean accepts it under the standard axioms
+[PASS] certificate.goal[parity/odd-only/one_is_odd/c485ad4238b1]: it proves the hand-written goal
+[PASS] certificate.discriminates[parity/odd-only/one_is_odd/c485ad4238b1]: the same proof is rejected against the unedited definitions
+  $ certificate-odd-only: exit 0 0.87s 1442MB
+  $ goal-odd-only: exit 0 1.07s 1352MB
+  $ original-odd-only: exit 1 0.92s 1406MB
+[PASS] certificate.kernel[parity/odd-only/zero_is_even/b5a727fd4828]: plain Lean accepts it under the standard axioms
+[PASS] certificate.goal[parity/odd-only/zero_is_even/b5a727fd4828]: it proves the hand-written goal
+[PASS] certificate.discriminates[parity/odd-only/zero_is_even/b5a727fd4828]: the same proof is rejected against the unedited definitions
+  $ certificate-odd-only: exit 0 0.87s 1438MB
+  $ goal-odd-only: exit 0 0.87s 1404MB
+  $ original-odd-only: exit 1 0.87s 1414MB
+[PASS] certificate.kernel[parity/odd-only/even_agrees/88169d89fa87]: plain Lean accepts it under the standard axioms
+[PASS] certificate.goal[parity/odd-only/even_agrees/88169d89fa87]: it proves the hand-written goal
+[PASS] certificate.discriminates[parity/odd-only/even_agrees/88169d89fa87]: the same proof is rejected against the unedited definitions
+  $ certificate-odd-only: exit 0 0.92s 1379MB
+  $ goal-odd-only: exit 0 0.92s 1366MB
+  $ original-odd-only: exit 1 0.92s 1400MB
+[PASS] certificate.kernel[parity/odd-only/even_agrees/b378a08df8ee]: plain Lean accepts it under the standard axioms
+[PASS] certificate.goal[parity/odd-only/even_agrees/b378a08df8ee]: it proves the hand-written goal
+[PASS] certificate.discriminates[parity/odd-only/even_agrees/b378a08df8ee]: the same proof is rejected against the unedited definitions
+  $ certificate-odd-only: exit 0 0.87s 1384MB
+  $ goal-odd-only: exit 0 0.92s 1372MB
+  $ original-odd-only: exit 1 0.87s 1431MB
+[PASS] certificate.kernel[parity/odd-only/even_agrees/c082d218eaf1]: plain Lean accepts it under the standard axioms
+[PASS] certificate.goal[parity/odd-only/even_agrees/c082d218eaf1]: it proves the hand-written goal
+[PASS] certificate.discriminates[parity/odd-only/even_agrees/c082d218eaf1]: the same proof is rejected against the unedited definitions
+  $ certificate-odd-only: exit 0 0.92s 1374MB
+  $ goal-odd-only: exit 0 0.87s 1404MB
+  $ original-odd-only: exit 1 0.92s 1366MB
+[PASS] certificate.kernel[parity/odd-only/even_agrees/00de9396a1eb]: plain Lean accepts it under the standard axioms
+[PASS] certificate.goal[parity/odd-only/even_agrees/00de9396a1eb]: it proves the hand-written goal
+[PASS] certificate.discriminates[parity/odd-only/even_agrees/00de9396a1eb]: the same proof is rejected against the unedited definitions
+  $ certificate-odd-only: exit 0 0.92s 1372MB
+  $ goal-odd-only: exit 0 0.92s 1382MB
+  $ original-odd-only: exit 1 1.17s 1568MB
+[PASS] certificate.kernel[parity/odd-only/even_agrees/1f2a8c9eb15c]: plain Lean accepts it under the standard axioms
+[PASS] certificate.goal[parity/odd-only/even_agrees/1f2a8c9eb15c]: it proves the hand-written goal
+[PASS] certificate.discriminates[parity/odd-only/even_agrees/1f2a8c9eb15c]: the same proof is rejected against the unedited definitions
+  $ certificate-odd-only: exit 0 0.87s 1409MB
+  $ goal-odd-only: exit 0 0.92s 1378MB
+  $ original-odd-only: exit 1 0.92s 1370MB
+[PASS] certificate.kernel[parity/odd-only/even_agrees/7125bf76c1ad]: plain Lean accepts it under the standard axioms
+[PASS] certificate.goal[parity/odd-only/even_agrees/7125bf76c1ad]: it proves the hand-written goal
+[PASS] certificate.discriminates[parity/odd-only/even_agrees/7125bf76c1ad]: the same proof is rejected against the unedited definitions
+  $ certificate-odd-only: exit 0 1.02s 1358MB
+  $ goal-odd-only: exit 0 0.97s 1352MB
+  $ original-odd-only: exit 1 0.92s 1385MB
+[PASS] certificate.kernel[parity/odd-only/even_agrees/deed7baf7e2d]: plain Lean accepts it under the standard axioms
+[PASS] certificate.goal[parity/odd-only/even_agrees/deed7baf7e2d]: it proves the hand-written goal
+[PASS] certificate.discriminates[parity/odd-only/even_agrees/deed7baf7e2d]: the same proof is rejected against the unedited definitions
+  $ certificate-odd-only: exit 0 0.87s 1415MB
+  $ goal-odd-only: exit 0 0.92s 1398MB
+  $ original-odd-only: exit 1 0.87s 1399MB
+[PASS] certificate.kernel[parity/odd-only/even_agrees/70f3bb6bdf31]: plain Lean accepts it under the standard axioms
+[PASS] certificate.goal[parity/odd-only/even_agrees/70f3bb6bdf31]: it proves the hand-written goal
+[PASS] certificate.discriminates[parity/odd-only/even_agrees/70f3bb6bdf31]: the same proof is rejected against the unedited definitions
+  $ certificate-odd-only: exit 0 0.87s 1409MB
+  $ goal-odd-only: exit 0 0.97s 1364MB
+  $ original-odd-only: exit 1 1.02s 1364MB
+[PASS] certificate.kernel[parity/odd-only/even_agrees/23dcc404c4fe]: plain Lean accepts it under the standard axioms
+[PASS] certificate.goal[parity/odd-only/even_agrees/23dcc404c4fe]: it proves the hand-written goal
+[PASS] certificate.discriminates[parity/odd-only/even_agrees/23dcc404c4fe]: the same proof is rejected against the unedited definitions
+  $ certificate-odd-only: exit 0 0.92s 1372MB
+  $ goal-odd-only: exit 0 0.87s 1443MB
+  $ original-odd-only: exit 1 0.87s 1428MB
+[PASS] certificate.kernel[parity/odd-only/even_agrees/5612aa8f6fc9]: plain Lean accepts it under the standard axioms
+[PASS] certificate.goal[parity/odd-only/even_agrees/5612aa8f6fc9]: it proves the hand-written goal
+[PASS] certificate.discriminates[parity/odd-only/even_agrees/5612aa8f6fc9]: the same proof is rejected against the unedited definitions
+  $ own-chain-parity-syntax-error: exit 1 0.37s 0MB
+  $ own-proof-parity-syntax-error: exit 1 0.37s 0MB
+[PASS] parity.rejected[syntax-error]: Refuto rejects the edit as broken, and our build agrees
+[PASS] parity.unchanged[no-op]: the edit changes nothing, and Refuto says so
+  $ own-chain-parity-accepts-odd-again: exit 0 0.37s 0MB
+  $ restated-parity-accepts-odd-again: exit 0 0.92s 1384MB
+  $ own-proof-parity-accepts-odd-again: exit 0 0.37s 0MB
+  $ statement-parity-accepts-odd-again: exit 0 0.87s 1427MB
+[PASS] parity.rejected[accepts-odd-again]: Refuto rejects the edit as duplicate, and our build agrees
+  $ own-chain-parity-renamed: exit 0 0.37s 0MB
+  $ restated-parity-renamed: exit 1 0.92s 1380MB
+  $ own-proof-parity-renamed: exit 1 0.37s 0MB
+[PASS] parity.rejected[renamed]: Refuto rejects the edit as reference-broken, and our build agrees
+[PASS] parity.certificates: every generated certificate was checked and passed kernel, goal and discrimination checks
+
+-- 001B1 stage: negative (pr4 = corrected revision, pr5 = its second checkout)
+  $ build-false-reference: exit 0 0.57s 496MB
+[PASS] false-reference.build: the unedited project builds offline in the sandbox
+  $ audit-false-reference: exit 2 169.44s 2526MB
+[PASS] negative.false-reference: a reference that contradicts the original definitions is refused
+  $ build-unusable-claim: exit 0 0.57s 103MB
+[PASS] unusable-claim.build: the unedited project builds offline in the sandbox
+  $ audit-unusable-claim: exit 2 89.73s 2112MB
+[PASS] negative.unusable-claim: the statement step refuses a control claim that was never searched
+  $ audit-unusable-claim-definitions: exit 0 62.34s 2035MB
+[PASS] negative.unusable-claim-definitions: the definitions step alone ends normally
+[INCONCLUSIVE] negative.unusable-claim-definitions[accepts-odd]: the tool says `undetected`; an unfinished search shows nothing
+[PASS] findings.F-008: an edit is labelled `undetected`, exit 0, although no candidate of the claim that would expose it could be elaborated; the table shows no sign of that
+  $ build-minimal-budget: exit 0 0.57s 108MB
+[PASS] minimal-budget.build: the unedited project builds offline in the sandbox
+  $ audit-minimal-budget: exit 0 41.17s 2035MB
+[PASS] negative.minimal-budget: one iteration per edit ends normally
+[INCONCLUSIVE] negative.minimal-budget[accepts-odd]: the tool says `undetected`; an unfinished search shows nothing
+[PASS] negative.minimal-budget[odd-only]: certified discrepancy: even_agrees
+  $ replay-tampered-certificate-deleted: exit 1 57.17s 2043MB
+[PASS] negative.tampered[certificate-deleted]: `refuto replay` rejects it
+  $ replay-tampered-certificate-sorry: exit 1 57.89s 2483MB
+[PASS] negative.tampered[certificate-sorry]: `refuto replay` rejects it
+  $ replay-tampered-certificate-extra-axiom: exit 1 56.57s 2028MB
+[PASS] negative.tampered[certificate-extra-axiom]: `refuto replay` rejects it
+  $ replay-tampered-row-hidden: exit 1 10.85s 1707MB
+[PASS] negative.tampered[row-hidden]: `refuto replay` rejects it
+  $ replay-tampered-weakened-goal: exit 1 55.81s 2575MB
+[FAIL] findings.F-009: `refuto replay` accepts a certificate whose statement was replaced by `True`: it checks the name, the axioms and the ledgers, not the claim
+  $ certificate-weakened: exit 0 0.82s 1467MB
+  $ goal-weakened: exit 1 0.82s 1492MB
+[PASS] negative.weakened-goal: the kernel accepts the weakened theorem, and our goal check rejects it
+  $ build-changed-project: exit 0 0.57s 67MB
+  $ replay-tampered-project-changed: exit 2 6.69s 1751MB
+[PASS] negative.tampered[project-changed]: `refuto replay` refuses a project whose build changed
+
+-- 001B1 stage: calibration (pr4 = corrected revision, pr5 = its second checkout)
+  $ upstream-math: exit 0 0.92s 17MB
+  $ mathlib-slice: exit 0 82.19s 1413MB
+[PASS] calibration.slice: cached Mathlib for the 23 direct imports only
+  $ calibration-build: exit 0 38.07s 2682MB
+[PASS] calibration.build: the unedited development builds offline
+[PASS] calibration.verbatim: the recipe and the frozen reference are used byte for byte
+  $ audit-calibration: exit 0 1120.05s 5085MB
+[PASS] calibration.audit: the published workflow ends normally on Errata `seymour`
+[PASS] calibration.rows: one row per hand edit
+[PASS] calibration.identity: the unedited development raises nothing and its proof compiles
+[PASS] calibration.definitions[loops-allowed]: an equivalent edit; no false alarm within the budget
+[UNSUPPORTED] calibration.separation[loops-allowed]: the edit breaks the original proof, so the statement step has nothing to separate
+[PASS] calibration.definitions[two-cycles-allowed]: certified discrepancy: oriented_agrees
+[UNSUPPORTED] calibration.separation[two-cycles-allowed]: the edit breaks the original proof, so the statement step has nothing to separate
+[PASS] calibration.definitions[in-neighbors]: certified discrepancy: first_agrees,good_agrees
+[UNSUPPORTED] calibration.separation[in-neighbors]: the edit breaks the original proof, so the statement step has nothing to separate
+[PASS] calibration.definitions[second-may-be-self]: an equivalent edit; no false alarm within the budget
+[UNSUPPORTED] calibration.separation[second-may-be-self]: the edit breaks the original proof, so the statement step has nothing to separate
+[INCONCLUSIVE] calibration.definitions[second-may-be-first]: `undetected`: the search ended without a certificate, which shows nothing
+[UNSUPPORTED] calibration.separation[second-may-be-first]: the edit breaks the original proof, so the statement step has nothing to separate
+[INCONCLUSIVE] calibration.definitions[second-any-predecessor]: `undetected`: the search ended without a certificate, which shows nothing
+[UNSUPPORTED] calibration.separation[second-any-predecessor]: the edit breaks the original proof, so the statement step has nothing to separate
+[PASS] calibration.definitions[good-strict]: certified discrepancy: good_agrees
+[UNSUPPORTED] calibration.separation[good-strict]: the edit breaks the original proof, so the statement step has nothing to separate
+[PASS] calibration.definitions[good-reversed]: certified discrepancy: good_agrees
+[UNSUPPORTED] calibration.separation[good-reversed]: the edit breaks the original proof, so the statement step has nothing to separate
+[PASS] calibration.detected: at least one planted discrepancy is certified; this is not a detection rate
+  $ replay-calibration: exit 0 219.51s 2637MB
+[PASS] calibration.replay: `refuto replay` in the same workspace
+  $ fresh-replay-calibration: exit 0 235.12s 3417MB
+[PASS] calibration.fresh-replay: `refuto replay` of a copy, from a second checkout (pr5) with its own environment and an empty work directory
+  $ own-build-seymour-original: exit 0 44.37s 2707MB
+  $ statement-seymour-original: exit 0 2.83s 2897MB
+  $ restated-seymour-original: exit 0 2.98s 2179MB
+[PASS] seymour.statement[original]: the registered statement is the compiled theorem's own
+  $ own-chain-seymour-loops-allowed: exit 0 4.27s 1688MB
+  $ restated-seymour-loops-allowed: exit 0 2.28s 1961MB
+  $ own-proof-seymour-loops-allowed: exit 1 13.85s 2633MB
+[PASS] seymour.statement[loops-allowed]: determined: the statement's expression is same; at least one definition it reaches has changed
+[PASS] seymour.statement-preserved[loops-allowed]: the same expression as the original theorem's statement
+[PASS] seymour.proof[loops-allowed]: our rebuild agrees with Refuto: the original proof stops compiling; this refutes nothing
+  $ own-chain-seymour-two-cycles-allowed: exit 0 3.78s 1600MB
+  $ restated-seymour-two-cycles-allowed: exit 0 2.38s 2194MB
+  $ own-proof-seymour-two-cycles-allowed: exit 1 12.97s 2652MB
+[PASS] seymour.statement[two-cycles-allowed]: determined: the statement's expression is same; at least one definition it reaches has changed
+[PASS] seymour.statement-preserved[two-cycles-allowed]: the same expression as the original theorem's statement
+[PASS] seymour.proof[two-cycles-allowed]: our rebuild agrees with Refuto: the original proof stops compiling; this refutes nothing
+  $ certificate-two-cycles-allowed: exit 0 2.98s 2172MB
+  $ goal-two-cycles-allowed: exit 0 2.67s 2082MB
+  $ original-two-cycles-allowed: exit 1 2.53s 2180MB
+[PASS] certificate.kernel[seymour/two-cycles-allowed/oriented_agrees/ce6b38797da4]: plain Lean accepts it under the standard axioms
+[PASS] certificate.goal[seymour/two-cycles-allowed/oriented_agrees/ce6b38797da4]: it proves the hand-written goal
+[PASS] certificate.discriminates[seymour/two-cycles-allowed/oriented_agrees/ce6b38797da4]: the same proof is rejected against the unedited definitions
+  $ own-chain-seymour-in-neighbors: exit 0 3.74s 1598MB
+  $ restated-seymour-in-neighbors: exit 0 2.22s 1973MB
+  $ own-proof-seymour-in-neighbors: exit 1 13.3s 2624MB
+[PASS] seymour.statement[in-neighbors]: determined: the statement's expression is same; at least one definition it reaches has changed
+[PASS] seymour.statement-preserved[in-neighbors]: the same expression as the original theorem's statement
+[PASS] seymour.proof[in-neighbors]: our rebuild agrees with Refuto: the original proof stops compiling; this refutes nothing
+  $ certificate-in-neighbors: exit 0 2.58s 2132MB
+  $ goal-in-neighbors: exit 0 2.23s 2007MB
+  $ original-in-neighbors: exit 1 2.58s 2182MB
+[PASS] certificate.kernel[seymour/in-neighbors/good_agrees/ca5217acfc4c]: plain Lean accepts it under the standard axioms
+[PASS] certificate.goal[seymour/in-neighbors/good_agrees/ca5217acfc4c]: it proves the hand-written goal
+[PASS] certificate.discriminates[seymour/in-neighbors/good_agrees/ca5217acfc4c]: the same proof is rejected against the unedited definitions
+  $ certificate-in-neighbors: exit 0 2.38s 2179MB
+  $ goal-in-neighbors: exit 0 2.23s 2299MB
+  $ original-in-neighbors: exit 1 2.68s 2183MB
+[PASS] certificate.kernel[seymour/in-neighbors/good_agrees/0c051014b425]: plain Lean accepts it under the standard axioms
+[PASS] certificate.goal[seymour/in-neighbors/good_agrees/0c051014b425]: it proves the hand-written goal
+[PASS] certificate.discriminates[seymour/in-neighbors/good_agrees/0c051014b425]: the same proof is rejected against the unedited definitions
+  $ certificate-in-neighbors: exit 0 2.33s 2182MB
+  $ goal-in-neighbors: exit 0 2.43s 2173MB
+  $ original-in-neighbors: exit 1 2.63s 2182MB
+[PASS] certificate.kernel[seymour/in-neighbors/first_agrees/e5881595ab76]: plain Lean accepts it under the standard axioms
+[PASS] certificate.goal[seymour/in-neighbors/first_agrees/e5881595ab76]: it proves the hand-written goal
+[PASS] certificate.discriminates[seymour/in-neighbors/first_agrees/e5881595ab76]: the same proof is rejected against the unedited definitions
+  $ certificate-in-neighbors: exit 0 2.18s 2003MB
+  $ goal-in-neighbors: exit 0 2.17s 2014MB
+  $ original-in-neighbors: exit 1 2.58s 2182MB
+[PASS] certificate.kernel[seymour/in-neighbors/first_agrees/ed7bd9f1cb5c]: plain Lean accepts it under the standard axioms
+[PASS] certificate.goal[seymour/in-neighbors/first_agrees/ed7bd9f1cb5c]: it proves the hand-written goal
+[PASS] certificate.discriminates[seymour/in-neighbors/first_agrees/ed7bd9f1cb5c]: the same proof is rejected against the unedited definitions
+  $ own-chain-seymour-second-may-be-self: exit 0 3.33s 1768MB
+  $ restated-seymour-second-may-be-self: exit 0 2.13s 2060MB
+  $ own-proof-seymour-second-may-be-self: exit 1 13.11s 2688MB
+[PASS] seymour.statement[second-may-be-self]: determined: the statement's expression is changed; at least one definition it reaches has changed
+[FAIL] seymour.statement-preserved[second-may-be-self]: the same source text elaborates to another expression under this edit
+[PASS] seymour.proof[second-may-be-self]: our rebuild agrees with Refuto: the original proof stops compiling; this refutes nothing
+  $ own-chain-seymour-second-may-be-first: exit 0 3.54s 1732MB
+  $ restated-seymour-second-may-be-first: exit 0 2.28s 1945MB
+  $ own-proof-seymour-second-may-be-first: exit 1 12.48s 2609MB
+[PASS] seymour.statement[second-may-be-first]: determined: the statement's expression is same; at least one definition it reaches has changed
+[PASS] seymour.statement-preserved[second-may-be-first]: the same expression as the original theorem's statement
+[PASS] seymour.proof[second-may-be-first]: our rebuild agrees with Refuto: the original proof stops compiling; this refutes nothing
+  $ own-chain-seymour-second-any-predecessor: exit 0 4.04s 1697MB
+  $ restated-seymour-second-any-predecessor: exit 0 3.88s 2174MB
+  $ own-proof-seymour-second-any-predecessor: exit 1 11.94s 3526MB
+[PASS] seymour.statement[second-any-predecessor]: determined: the statement's expression is same; at least one definition it reaches has changed
+[PASS] seymour.statement-preserved[second-any-predecessor]: the same expression as the original theorem's statement
+[PASS] seymour.proof[second-any-predecessor]: our rebuild agrees with Refuto: the original proof stops compiling; this refutes nothing
+  $ own-chain-seymour-good-strict: exit 0 3.99s 1776MB
+  $ restated-seymour-good-strict: exit 0 2.27s 1966MB
+  $ own-proof-seymour-good-strict: exit 1 12.1s 2683MB
+[PASS] seymour.statement[good-strict]: determined: the statement's expression is same; at least one definition it reaches has changed
+[PASS] seymour.statement-preserved[good-strict]: the same expression as the original theorem's statement
+[PASS] seymour.proof[good-strict]: our rebuild agrees with Refuto: the original proof stops compiling; this refutes nothing
+  $ certificate-good-strict: exit 0 2.39s 2176MB
+  $ goal-good-strict: exit 0 2.58s 2137MB
+  $ original-good-strict: exit 1 2.84s 2184MB
+[PASS] certificate.kernel[seymour/good-strict/good_agrees/44792042923f]: plain Lean accepts it under the standard axioms
+[PASS] certificate.goal[seymour/good-strict/good_agrees/44792042923f]: it proves the hand-written goal
+[PASS] certificate.discriminates[seymour/good-strict/good_agrees/44792042923f]: the same proof is rejected against the unedited definitions
+  $ certificate-good-strict: exit 0 2.38s 2177MB
+  $ goal-good-strict: exit 0 2.58s 2151MB
+  $ original-good-strict: exit 1 2.93s 2183MB
+[PASS] certificate.kernel[seymour/good-strict/good_agrees/7cca0a827131]: plain Lean accepts it under the standard axioms
+[PASS] certificate.goal[seymour/good-strict/good_agrees/7cca0a827131]: it proves the hand-written goal
+[PASS] certificate.discriminates[seymour/good-strict/good_agrees/7cca0a827131]: the same proof is rejected against the unedited definitions
+  $ certificate-good-strict: exit 0 2.43s 2176MB
+  $ goal-good-strict: exit 0 2.53s 2158MB
+  $ original-good-strict: exit 1 2.68s 2181MB
+[PASS] certificate.kernel[seymour/good-strict/good_agrees/22c37b335a14]: plain Lean accepts it under the standard axioms
+[PASS] certificate.goal[seymour/good-strict/good_agrees/22c37b335a14]: it proves the hand-written goal
+[PASS] certificate.discriminates[seymour/good-strict/good_agrees/22c37b335a14]: the same proof is rejected against the unedited definitions
+  $ own-chain-seymour-good-reversed: exit 0 3.63s 1635MB
+  $ restated-seymour-good-reversed: exit 0 2.39s 2174MB
+  $ own-proof-seymour-good-reversed: exit 1 12.72s 2650MB
+[PASS] seymour.statement[good-reversed]: determined: the statement's expression is same; at least one definition it reaches has changed
+[PASS] seymour.statement-preserved[good-reversed]: the same expression as the original theorem's statement
+[PASS] seymour.proof[good-reversed]: our rebuild agrees with Refuto: the original proof stops compiling; this refutes nothing
+  $ certificate-good-reversed: exit 0 2.18s 2046MB
+  $ goal-good-reversed: exit 0 2.28s 2185MB
+  $ original-good-reversed: exit 1 2.67s 2181MB
+[PASS] certificate.kernel[seymour/good-reversed/good_agrees/0c051014b425]: plain Lean accepts it under the standard axioms
+[PASS] certificate.goal[seymour/good-reversed/good_agrees/0c051014b425]: it proves the hand-written goal
+[PASS] certificate.discriminates[seymour/good-reversed/good_agrees/0c051014b425]: the same proof is rejected against the unedited definitions
+[PASS] seymour.certificates: every generated certificate was checked and passed kernel, goal and discrimination checks
+
+-- 001B1 stage: untouched (pr4 = corrected revision, pr5 = its second checkout)
+[PASS] identity.untouched-pr4: the checkout is unmodified after every stage
+[PASS] identity.untouched-pr5: the checkout is unmodified after every stage
+
+-- comparison with the sealed 001B1 outcomes
+[PASS] regression.outcomes: 124 outcomes of 001B1 are the same, apart from the registered differences
+[PASS] regression.required: every required 001B1 check passes
+[PASS] findings.F-009: the registered change: the 001B1 defect check now fails, because replay rejects the weakened certificate
+[PASS] findings.F-008: outstanding: the 001B1 observation is unchanged
+[PASS] findings.F-010: outstanding: the 001B1 observation is unchanged
+
+== untouched
+[PASS] identity.untouched-affected: the checkout is unmodified after every stage
+[PASS] identity.untouched-corrected: the checkout is unmodified after every stage
+
+required {'PASS': 142}  other {'PASS': 7, 'FAIL': 1}
+001B1 regression: required {'PASS': 176}  other {'PASS': 18, 'INCONCLUSIVE': 4, 'FAIL': 2, 'UNSUPPORTED': 8}
+hypotheses: H1=PASS H2=PASS H3=PASS H4=FAIL H5=PASS H6=PASS
+  [FAIL] overlay.damaged-project-separation.corrected (not required)
+peak memory 5085 MB, peak disk 6365 MB, 6288s
+evidence: /home/rlt/b2-ws/evidence
+manifest sha256: 5395e67b0ee3a4a9a89027793470d5f53858e6cdb8df651ee16ca275b50e081f
+exit 0
+FORMAL EXIT 0

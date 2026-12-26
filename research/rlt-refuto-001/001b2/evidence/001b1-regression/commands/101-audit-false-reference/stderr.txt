@@ -1,0 +1,2 @@
+identity row did not come out undetected: the reference disagrees with the original definitions, or the overlay is broken; do not read the other rows
+/home/rlt/b2-ws/b1/false-reference/run: planted identity check failed

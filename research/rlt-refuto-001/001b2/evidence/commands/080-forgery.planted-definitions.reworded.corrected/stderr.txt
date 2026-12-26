@@ -1,0 +1,2 @@
+/home/rlt/b2-ws/cases/079-planted-definitions-planted-definitions-reworded-corrected/run: parity: definitions: edit accepts-odd: certificate c6c722d48ae76abf7739d0d014039b5e54124990f3db803d26b971df0582a1b5 replayed as error: the certificate is not the candidate of its recorded assignment
+Replayed: the search certificates. Not replayed: the certificates of step 1 and of proved readings.

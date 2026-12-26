@@ -1,0 +1,82 @@
+{
+  "sample": "parity",
+  "oracle": "oracles/0001/Reference.lean",
+  "declaration": "Parity.consecutive",
+  "mode": "import",
+  "against": "recompiled-modules",
+  "identity_clean": false,
+  "counts": {
+    "edits": 0,
+    "compiled": 0,
+    "survivors": 0,
+    "with_separation": 0,
+    "informative": 0,
+    "strict": 0,
+    "model": 0
+  },
+  "records": [
+    {
+      "id": "identity",
+      "source": "identity",
+      "sed": "",
+      "status": "search-incomplete",
+      "detail": "at least one required reading did not reach a verdict",
+      "gamma": {
+        "modules": [
+          "Parity.Defs",
+          "Parity.Solution"
+        ],
+        "theorems": 1,
+        "axioms": [
+          "propext"
+        ],
+        "listing": "edits/identity/gamma.tsv",
+        "exact": "edits/identity/gamma.json",
+        "strict": true,
+        "model": true
+      },
+      "searched": [
+        "Reference/zero_is_even"
+      ],
+      "separations": [],
+      "summary": {
+        "target_set": "Reference",
+        "iterations": 160,
+        "checked": 131,
+        "rounds": 10,
+        "errors": 0,
+        "unfinished": 16,
+        "seconds": 10.1,
+        "targets": 2,
+        "with_signature": 2,
+        "found": 0,
+        "stalled": 0,
+        "exhausted": 1,
+        "unelaborated": 130,
+        "rejected": 0
+      },
+      "search_targets": [
+        "Reference/even_agrees",
+        "Reference/zero_is_even"
+      ],
+      "search_config": "4406f8d47308f5ec2fe7f1e95a291a6fef1a2f69ff4cdc6447030ad96b7a5c3a",
+      "declaration": null,
+      "guard": null,
+      "reused": null,
+      "file": "Parity/Defs.lean",
+      "compile_seconds": 0.4362307179999334
+    }
+  ],
+  "binding": [
+    "parity",
+    "Parity.Solution",
+    "Parity.consecutive"
+  ],
+  "recipe_path": "/home/rlt/b2-ws/b1/unusable-claim/parity.toml",
+  "controls": {
+    "Reference/even_agrees": "cut-off",
+    "Reference/zero_is_even": "clear"
+  },
+  "theory": "module",
+  "control_gate": "target"
+}

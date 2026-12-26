@@ -1,0 +1,25 @@
+{
+ "name": "replay-tampered-weakened-goal",
+ "argv": [
+  "uv",
+  "run",
+  "--locked",
+  "--project",
+  "/home/rlt/b2-ws/b1/refuto/pr4",
+  "refuto",
+  "replay",
+  "/home/rlt/b2-ws/b1/tampered-weakened-goal",
+  "--jobs",
+  "2"
+ ],
+ "cwd": "/home/rlt/b2-ws/b1",
+ "exit": 1,
+ "timed_out": false,
+ "seconds": 55.81,
+ "peak_rss_mb": 2575,
+ "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "stderr_sha256": "2161fcda1981e9abc9b32564d2c29addf81e0aba40929a4a33bc62628f7b8a1c",
+ "shell": "uv run --locked --project /home/rlt/b2-ws/b1/refuto/pr4 refuto replay /home/rlt/b2-ws/b1/tampered-weakened-goal --jobs 2",
+ "timeout": 1200,
+ "extra_env": {}
+}

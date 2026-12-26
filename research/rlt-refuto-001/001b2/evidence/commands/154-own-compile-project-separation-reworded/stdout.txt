@@ -1,0 +1,4 @@
+/w/RltCertificate.lean:37:8: warning: declaration uses `sorry`
+/w/RltCertificate.lean:39:8: warning: declaration uses `sorry`
+'Refuto.Fuzz.Cand.cc47bcd93469d8e90df0c3748' depends on axioms: [propext, Quot.sound]
+refuto.kernel	Refuto.Fuzz.Cand.cc47bcd93469d8e90df0c3748	true

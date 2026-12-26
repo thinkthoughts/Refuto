@@ -1,0 +1,5 @@
+✖ [2/2] Building Parity.Defs (276ms)
+trace: .> LEAN_PATH=/w/.lake/build/lib/lean /toolchain/bin/lean /w/Parity/Defs.lean -o /w/.lake/build/lib/lean/Parity/Defs.olean -i /w/.lake/build/lib/lean/Parity/Defs.ilean -c /w/.lake/build/ir/Parity/Defs.c --setup /w/.lake/build/ir/Parity/Defs.setup.json --json
+error: Parity/Defs.lean:7:41: unexpected token '='; expected term
+Some required targets logged failures:
+- Parity.Defs

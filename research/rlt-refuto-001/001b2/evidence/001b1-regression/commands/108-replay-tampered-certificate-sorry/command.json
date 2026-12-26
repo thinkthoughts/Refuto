@@ -1,0 +1,25 @@
+{
+ "name": "replay-tampered-certificate-sorry",
+ "argv": [
+  "uv",
+  "run",
+  "--locked",
+  "--project",
+  "/home/rlt/b2-ws/b1/refuto/pr4",
+  "refuto",
+  "replay",
+  "/home/rlt/b2-ws/b1/tampered-certificate-sorry",
+  "--jobs",
+  "2"
+ ],
+ "cwd": "/home/rlt/b2-ws/b1",
+ "exit": 1,
+ "timed_out": false,
+ "seconds": 57.89,
+ "peak_rss_mb": 2483,
+ "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "stderr_sha256": "f29b77d624fb2e2e152e912f98c011e3ecc47bfd076d027e0f5e78574e61a5b0",
+ "shell": "uv run --locked --project /home/rlt/b2-ws/b1/refuto/pr4 refuto replay /home/rlt/b2-ws/b1/tampered-certificate-sorry --jobs 2",
+ "timeout": 1200,
+ "extra_env": {}
+}

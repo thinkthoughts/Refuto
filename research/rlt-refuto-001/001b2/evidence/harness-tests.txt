@@ -1,0 +1,12 @@
+test_a_forgery_without_its_place_is_refused (test_b2.Forgeries.test_a_forgery_without_its_place_is_refused) ... ok
+test_each_forgery_changes_one_thing (test_b2.Forgeries.test_each_forgery_changes_one_thing) ... ok
+test_the_frame_forgeries_leave_the_theorem_alone (test_b2.Forgeries.test_the_frame_forgeries_leave_the_theorem_alone) ... ok
+test_only_registered_differences_are_allowed (test_b2.Outcomes.test_only_registered_differences_are_allowed) ... ok
+test_only_the_registered_reason_is_a_rejection (test_b2.Outcomes.test_only_the_registered_reason_is_a_rejection) ... ok
+test_the_scripts_replays_are_read_apart_from_its_exit (test_b2.Outcomes.test_the_scripts_replays_are_read_apart_from_its_exit) ... ok
+test_each_missing_tool_is_named_and_nothing_runs (test_b2.Start.test_each_missing_tool_is_named_and_nothing_runs) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.020s
+
+OK

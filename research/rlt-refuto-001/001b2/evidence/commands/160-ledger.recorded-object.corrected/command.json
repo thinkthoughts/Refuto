@@ -1,0 +1,25 @@
+{
+ "name": "ledger.recorded-object.corrected",
+ "argv": [
+  "uv",
+  "run",
+  "--locked",
+  "--project",
+  "/home/rlt/b2-ws/refuto/corrected",
+  "refuto",
+  "replay",
+  "/home/rlt/b2-ws/cases/159-planted-definitions-recorded-object-corrected/run",
+  "--jobs",
+  "2"
+ ],
+ "cwd": "/home/rlt/b2-ws",
+ "exit": 1,
+ "timed_out": false,
+ "seconds": 19.58,
+ "peak_rss_mb": 1854,
+ "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "stderr_sha256": "a769413715785987a9b71e98cc37969da91e8b4dd09c35d3354ce748b23bb7be",
+ "shell": "uv run --locked --project /home/rlt/b2-ws/refuto/corrected refuto replay /home/rlt/b2-ws/cases/159-planted-definitions-recorded-object-corrected/run --jobs 2",
+ "timeout": 1200,
+ "extra_env": {}
+}

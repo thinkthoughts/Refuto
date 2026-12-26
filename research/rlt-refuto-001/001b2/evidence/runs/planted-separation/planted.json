@@ -1,0 +1,48 @@
+{
+  "dataset": "/home/rlt/b2-ws/runs/planted-separation/parity.toml",
+  "tier": "full",
+  "steps": [
+    "statement"
+  ],
+  "guided": false,
+  "edits": "hand",
+  "inputs": [
+    {
+      "kind": "separation",
+      "sample": "parity",
+      "path": "statement/separate/parity/separation.json"
+    }
+  ],
+  "not_run": [
+    {
+      "sample": "parity",
+      "step": "definitions",
+      "reason": "not-requested"
+    }
+  ],
+  "bindings": [
+    {
+      "sample": "parity",
+      "recipe": "/home/rlt/b2-ws/runs/planted-separation/parity.toml",
+      "binding": {
+        "upstream": "parity",
+        "solution_module": "Parity.Solution",
+        "theorem": "Parity.consecutive"
+      },
+      "programs": {
+        "identity": [
+          "identity",
+          ""
+        ],
+        "accepts-odd": [
+          "hand",
+          "s/n % 2 = 0/n % 2 < 2/"
+        ],
+        "faithful": [
+          "hand",
+          "s/n % 2 = 0/n % 2 < 1/"
+        ]
+      }
+    }
+  ]
+}

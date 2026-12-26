@@ -1,0 +1,73 @@
+✔ [2/4] Built Parity.Defs (8.8s)
+✔ [3/4] Built Parity.Solution (216ms)
+Build completed successfully (4 jobs).
+/home/rlt/b2-ws/reproducer/affected/run/definitions/parity
+{
+  "bindings": 1,
+  "states": {
+    "hypotheses": {
+      "not-applicable": 0,
+      "findings": 0,
+      "not-run": 1,
+      "incomplete": 0,
+      "nothing-found": 0
+    },
+    "definitions": {
+      "not-applicable": 0,
+      "findings": 0,
+      "not-run": 1,
+      "incomplete": 0,
+      "nothing-found": 0
+    },
+    "statement": {
+      "not-applicable": 1,
+      "findings": 0,
+      "not-run": 0,
+      "incomplete": 0,
+      "nothing-found": 0
+    }
+  },
+  "directions": {
+    "hypotheses": {
+      "axioms": 0,
+      "obligations": 0
+    },
+    "definitions": {
+      "refute": 0
+    },
+    "statement": {
+      "refute": 0,
+      "prove": 0,
+      "separate": 0
+    }
+  },
+  "search_coverage": {
+    "search": 0,
+    "single-checks": 0,
+    "incomplete": 0,
+    "no-search": 1
+  },
+  "findings": {
+    "contradiction": 0,
+    "degenerate": 0,
+    "mismatch": 0
+  },
+  "observations": 0,
+  "proved_readings": 0,
+  "not_proved_readings": 0,
+  "later_steps_without_weight": 0,
+  "unmatched_theorems": 0,
+  "unreadable_runs": 0,
+  "edits": 2
+}
+/home/rlt/b2-ws/reproducer/affected/run/report.json
+id	source	judged	status	claims	seconds_to_first	iterations	proof
+identity	identity	-	undetected	-	-	320	yes
+accepts-odd	hand	instance_false	detected	even_agrees	0.9	16	yes
+== replay of the untouched run
+exit 0
+== altered certificate: run/definitions/parity/edits/accepts-odd/fuzz/findings/0042d7d5fb4f185340cbce8d389c4bf0114c8adf422c2ed6e1ee5402f41858d8.lean
+theorem Refuto.Fuzz.Cand.c0042d7d5fb4f185340cbce8d : True := trivial
+
+== replay of the altered run
+exit 0

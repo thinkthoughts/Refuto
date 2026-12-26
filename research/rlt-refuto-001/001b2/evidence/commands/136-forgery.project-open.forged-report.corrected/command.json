@@ -1,0 +1,25 @@
+{
+ "name": "forgery.project-open.forged-report.corrected",
+ "argv": [
+  "uv",
+  "run",
+  "--locked",
+  "--project",
+  "/home/rlt/b2-ws/refuto/corrected",
+  "refuto",
+  "replay",
+  "/home/rlt/b2-ws/cases/135-project-project-open-forged-report-corrected/run",
+  "--jobs",
+  "2"
+ ],
+ "cwd": "/home/rlt/b2-ws",
+ "exit": 1,
+ "timed_out": false,
+ "seconds": 44.18,
+ "peak_rss_mb": 1849,
+ "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "stderr_sha256": "cb6b42217c59e13f415625581c8e22b549a6b05fea3be4fab5845285df5edd2e",
+ "shell": "uv run --locked --project /home/rlt/b2-ws/refuto/corrected refuto replay /home/rlt/b2-ws/cases/135-project-project-open-forged-report-corrected/run --jobs 2",
+ "timeout": 1200,
+ "extra_env": {}
+}

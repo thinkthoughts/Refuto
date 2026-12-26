@@ -1,0 +1,6 @@
+/home/rlt/b2-ws/cases/115-project-project-definitions-weakened-corrected/run: subjects/0002: definitions: certificate 6a08943cf2effdee9d6adbee9b80a2c4c41f297edd993bf5f9ba529eb7e3e1b2 replayed as error: certificate verification failed: candidate does not establish expected goal: (kernel) declaration type mismatch, 'Refuto.Fuzz.Cand.c6a08943cf2effdee9d6adbee' has type True but it is expected to have type (∀ (n : ℕ), Thirds.IsThird n ↔ ¬(n % 3 = 1 ∨ n % 3 = 2)) → False
+Claimed proofs: 6 expected, 5 checked, 1 failed, 0 unsupported.
+  refute: 3 expected, 2 checked, 1 failed, 0 unsupported
+  prove: 1 expected, 1 checked, 0 failed, 0 unsupported
+  separate: 2 expected, 2 checked, 0 failed, 0 unsupported
+Replay checks recorded proofs only: it does not finish interrupted work, and a run without findings is not shown to have no counterexample.

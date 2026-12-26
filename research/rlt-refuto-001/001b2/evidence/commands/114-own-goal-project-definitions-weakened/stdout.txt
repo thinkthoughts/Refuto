@@ -1,0 +1,7 @@
+/w/Goal.lean:3:80: error: Type mismatch
+  Refuto.Fuzz.Cand.c6a08943cf2effdee9d6adbee
+has type
+  True
+but is expected to have type
+  ¬∀ (n : ℕ), Thirds.IsThird n ↔ ¬(n % 3 = 1 ∨ n % 3 = 2)
+'Refuto.Fuzz.Cand.c6a08943cf2effdee9d6adbee' does not depend on any axioms

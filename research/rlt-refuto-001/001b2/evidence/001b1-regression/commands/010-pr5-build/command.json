@@ -1,0 +1,17 @@
+{
+ "name": "pr5-build",
+ "argv": [
+  "uv",
+  "build"
+ ],
+ "cwd": "/home/rlt/b2-ws/b1/refuto/pr5",
+ "exit": 0,
+ "timed_out": false,
+ "seconds": 0.37,
+ "peak_rss_mb": 0,
+ "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "stderr_sha256": "604c635c38b3cc1bcf768e52b4dc054aa61c49cc068007509b0cd2cde1f3fb4a",
+ "shell": "uv build",
+ "timeout": 600,
+ "extra_env": {}
+}

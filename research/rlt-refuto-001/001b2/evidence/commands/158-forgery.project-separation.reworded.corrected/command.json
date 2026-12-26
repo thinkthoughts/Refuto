@@ -1,0 +1,25 @@
+{
+ "name": "forgery.project-separation.reworded.corrected",
+ "argv": [
+  "uv",
+  "run",
+  "--locked",
+  "--project",
+  "/home/rlt/b2-ws/refuto/corrected",
+  "refuto",
+  "replay",
+  "/home/rlt/b2-ws/cases/157-project-project-separation-reworded-corrected/run",
+  "--jobs",
+  "2"
+ ],
+ "cwd": "/home/rlt/b2-ws",
+ "exit": 1,
+ "timed_out": false,
+ "seconds": 43.25,
+ "peak_rss_mb": 1858,
+ "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "stderr_sha256": "3c1d3376f95623de2e1749e88d018a4a6bf2bc2d22395a32a6d2a9dc3a815909",
+ "shell": "uv run --locked --project /home/rlt/b2-ws/refuto/corrected refuto replay /home/rlt/b2-ws/cases/157-project-project-separation-reworded-corrected/run --jobs 2",
+ "timeout": 1200,
+ "extra_env": {}
+}

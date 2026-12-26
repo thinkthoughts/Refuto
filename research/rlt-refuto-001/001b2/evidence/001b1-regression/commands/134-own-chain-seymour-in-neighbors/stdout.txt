@@ -1,0 +1,2 @@
+✔ [690/690] Built OAI.Combinatorics.SecondNeighborhood.Model (926ms)
+Build completed successfully (690 jobs).

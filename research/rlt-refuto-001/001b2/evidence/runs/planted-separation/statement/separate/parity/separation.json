@@ -1,0 +1,241 @@
+{
+  "sample": "parity",
+  "oracle": "oracles/0001/Reference.lean",
+  "declaration": "Parity.consecutive",
+  "mode": "import",
+  "against": "recompiled-modules",
+  "identity_clean": true,
+  "counts": {
+    "edits": 2,
+    "compiled": 2,
+    "survivors": 2,
+    "with_separation": 1,
+    "informative": 1,
+    "strict": 2,
+    "model": 2
+  },
+  "records": [
+    {
+      "id": "identity",
+      "source": "identity",
+      "sed": "",
+      "status": "survivor",
+      "detail": "",
+      "gamma": {
+        "modules": [
+          "Parity.Defs",
+          "Parity.Solution"
+        ],
+        "theorems": 1,
+        "axioms": [
+          "propext"
+        ],
+        "listing": "edits/identity/gamma.tsv",
+        "exact": "edits/identity/gamma.json",
+        "strict": true,
+        "model": true
+      },
+      "searched": [
+        "Reference/even_agrees",
+        "Reference/one_is_odd"
+      ],
+      "separations": [],
+      "summary": {
+        "target_set": "Reference",
+        "iterations": 208,
+        "checked": 177,
+        "rounds": 13,
+        "errors": 0,
+        "unfinished": 15,
+        "seconds": 12.0,
+        "targets": 2,
+        "with_signature": 2,
+        "found": 0,
+        "stalled": 0,
+        "exhausted": 1,
+        "unelaborated": 0,
+        "rejected": 0
+      },
+      "search_targets": [
+        "Reference/even_agrees",
+        "Reference/one_is_odd"
+      ],
+      "search_config": "018a7d1d9d129e21a18f5c2f4103a2cc6b2d50e0677efaaeb94b7b6abff7f879",
+      "declaration": null,
+      "guard": null,
+      "reused": null,
+      "file": "Parity/Defs.lean",
+      "compile_seconds": 0.4692241830007333
+    },
+    {
+      "id": "accepts-odd",
+      "source": "hand",
+      "sed": "s/n % 2 = 0/n % 2 < 2/",
+      "status": "survivor",
+      "detail": "",
+      "gamma": {
+        "modules": [
+          "Parity.Defs",
+          "Parity.Solution"
+        ],
+        "theorems": 1,
+        "axioms": [
+          "Quot.sound",
+          "propext"
+        ],
+        "listing": "edits/accepts-odd/gamma.tsv",
+        "exact": "edits/accepts-odd/gamma.json",
+        "strict": true,
+        "model": true
+      },
+      "searched": [
+        "Reference/even_agrees",
+        "Reference/one_is_odd"
+      ],
+      "separations": [
+        {
+          "claim": "Reference/one_is_odd",
+          "key": "865aa7b81e692d2af31182ff601a518a0e455baa795730b6b052949f7feb6993",
+          "assignment": "[]",
+          "certificate": "edits/accepts-odd/fuzz/findings/865aa7b81e692d2af31182ff601a518a0e455baa795730b6b052949f7feb6993.lean",
+          "guard_in_object": null
+        },
+        {
+          "claim": "Reference/even_agrees",
+          "key": "c6c722d48ae76abf7739d0d014039b5e54124990f3db803d26b971df0582a1b5",
+          "assignment": "[[\"n\", \"1:ℕ\"]]",
+          "certificate": "edits/accepts-odd/fuzz/findings/c6c722d48ae76abf7739d0d014039b5e54124990f3db803d26b971df0582a1b5.lean",
+          "guard_in_object": null
+        },
+        {
+          "claim": "Reference/even_agrees",
+          "key": "bc9bc695e3d602a3e992c769e603681408cef437a9797658856162d992011b61",
+          "assignment": "[[\"n\", \"3:ℕ\"]]",
+          "certificate": "edits/accepts-odd/fuzz/findings/bc9bc695e3d602a3e992c769e603681408cef437a9797658856162d992011b61.lean",
+          "guard_in_object": null
+        },
+        {
+          "claim": "Reference/even_agrees",
+          "key": "e0fbdadba1d85ca5d4f82e3cfbc8da36b806f20fb347f9c4714c93b71f94acf2",
+          "assignment": "[[\"n\", \"5:ℕ\"]]",
+          "certificate": "edits/accepts-odd/fuzz/findings/e0fbdadba1d85ca5d4f82e3cfbc8da36b806f20fb347f9c4714c93b71f94acf2.lean",
+          "guard_in_object": null
+        },
+        {
+          "claim": "Reference/even_agrees",
+          "key": "9bdacc1333b4eb9cf260e1622166f0991b9b1f543a7d6b08c8b5fe0a957a3f3c",
+          "assignment": "[[\"n\", \"9:ℕ\"]]",
+          "certificate": "edits/accepts-odd/fuzz/findings/9bdacc1333b4eb9cf260e1622166f0991b9b1f543a7d6b08c8b5fe0a957a3f3c.lean",
+          "guard_in_object": null
+        },
+        {
+          "claim": "Reference/even_agrees",
+          "key": "3258fc8bef0670669631e966c6455c906641ba02afa7596362cb4f8061348d3a",
+          "assignment": "[[\"n\", \"7:ℕ\"]]",
+          "certificate": "edits/accepts-odd/fuzz/findings/3258fc8bef0670669631e966c6455c906641ba02afa7596362cb4f8061348d3a.lean",
+          "guard_in_object": null
+        },
+        {
+          "claim": "Reference/even_agrees",
+          "key": "94572810c83665792374310a90d1d70efc5d7f502b151c14b6200646d0507a45",
+          "assignment": "[[\"n\", \"11:ℕ\"]]",
+          "certificate": "edits/accepts-odd/fuzz/findings/94572810c83665792374310a90d1d70efc5d7f502b151c14b6200646d0507a45.lean",
+          "guard_in_object": null
+        }
+      ],
+      "summary": {
+        "target_set": "Reference",
+        "iterations": 16,
+        "checked": 13,
+        "rounds": 1,
+        "errors": 0,
+        "unfinished": 0,
+        "seconds": 1.0,
+        "targets": 2,
+        "with_signature": 2,
+        "found": 2,
+        "stalled": 0,
+        "exhausted": 1,
+        "unelaborated": 0,
+        "rejected": 0
+      },
+      "search_targets": [
+        "Reference/even_agrees",
+        "Reference/one_is_odd"
+      ],
+      "search_config": "018a7d1d9d129e21a18f5c2f4103a2cc6b2d50e0677efaaeb94b7b6abff7f879",
+      "declaration": null,
+      "guard": null,
+      "reused": null,
+      "file": "Parity/Defs.lean",
+      "compile_seconds": 0.4760385290001068,
+      "judged": "instance_false"
+    },
+    {
+      "id": "faithful",
+      "source": "hand",
+      "sed": "s/n % 2 = 0/n % 2 < 1/",
+      "status": "survivor",
+      "detail": "",
+      "gamma": {
+        "modules": [
+          "Parity.Defs",
+          "Parity.Solution"
+        ],
+        "theorems": 1,
+        "axioms": [
+          "Quot.sound",
+          "propext"
+        ],
+        "listing": "edits/faithful/gamma.tsv",
+        "exact": "edits/faithful/gamma.json",
+        "strict": true,
+        "model": true
+      },
+      "searched": [
+        "Reference/even_agrees",
+        "Reference/one_is_odd"
+      ],
+      "separations": [],
+      "summary": {
+        "target_set": "Reference",
+        "iterations": 192,
+        "checked": 162,
+        "rounds": 12,
+        "errors": 0,
+        "unfinished": 15,
+        "seconds": 12.0,
+        "targets": 2,
+        "with_signature": 2,
+        "found": 0,
+        "stalled": 0,
+        "exhausted": 1,
+        "unelaborated": 0,
+        "rejected": 0
+      },
+      "search_targets": [
+        "Reference/even_agrees",
+        "Reference/one_is_odd"
+      ],
+      "search_config": "018a7d1d9d129e21a18f5c2f4103a2cc6b2d50e0677efaaeb94b7b6abff7f879",
+      "declaration": null,
+      "guard": null,
+      "reused": null,
+      "file": "Parity/Defs.lean",
+      "compile_seconds": 0.4936663309999858,
+      "judged": "-"
+    }
+  ],
+  "binding": [
+    "parity",
+    "Parity.Solution",
+    "Parity.consecutive"
+  ],
+  "recipe_path": "/home/rlt/b2-ws/runs/planted-separation/parity.toml",
+  "controls": {
+    "Reference/even_agrees": "clear",
+    "Reference/one_is_odd": "clear"
+  },
+  "theory": "module",
+  "control_gate": "target"
+}

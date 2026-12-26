@@ -1,0 +1,25 @@
+{
+ "name": "overlay.forged-detection.corrected",
+ "argv": [
+  "uv",
+  "run",
+  "--locked",
+  "--project",
+  "/home/rlt/b2-ws/refuto/corrected",
+  "refuto",
+  "replay",
+  "/home/rlt/b2-ws/cases/163-planted-definitions-forged-detection-corrected/run",
+  "--jobs",
+  "2"
+ ],
+ "cwd": "/home/rlt/b2-ws",
+ "exit": 1,
+ "timed_out": false,
+ "seconds": 30.51,
+ "peak_rss_mb": 2470,
+ "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "stderr_sha256": "1390b302b2e2271da1e28a4547c394e4dc79ac3d9a794ea8cdfea20895be55e5",
+ "shell": "uv run --locked --project /home/rlt/b2-ws/refuto/corrected refuto replay /home/rlt/b2-ws/cases/163-planted-definitions-forged-detection-corrected/run --jobs 2",
+ "timeout": 1200,
+ "extra_env": {}
+}

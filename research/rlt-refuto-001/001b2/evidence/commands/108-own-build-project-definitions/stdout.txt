@@ -1,0 +1,8 @@
+✔ [2/6] Built Thirds.Defs (251ms)
+✔ [3/6] Built Thirds.Solution (234ms)
+⚠ [4/6] Built Thirds.Challenge (201ms)
+warning: Thirds/Challenge.lean:5:8: declaration uses `sorry`
+warning: Thirds/Challenge.lean:7:8: declaration uses `sorry`
+⚠ [5/6] Built Thirds.Open (197ms)
+warning: Thirds/Open.lean:6:8: declaration uses `sorry`
+Build completed successfully (6 jobs).

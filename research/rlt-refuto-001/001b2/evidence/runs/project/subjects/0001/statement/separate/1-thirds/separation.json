@@ -1,0 +1,153 @@
+{
+  "sample": "thirds",
+  "oracle": "/home/rlt/b2-ws/runs/project/run/oracles/0001/Reference.lean",
+  "declaration": "Thirds.main",
+  "mode": "import",
+  "against": "solution",
+  "identity_clean": true,
+  "counts": {
+    "edits": 1,
+    "compiled": 1,
+    "survivors": 1,
+    "with_separation": 1,
+    "informative": 1,
+    "strict": 1,
+    "model": 1
+  },
+  "records": [
+    {
+      "id": "identity",
+      "source": "identity",
+      "sed": "",
+      "status": "survivor",
+      "detail": "",
+      "gamma": {
+        "modules": [
+          "Thirds.Defs",
+          "Thirds.Solution"
+        ],
+        "theorems": 2,
+        "axioms": [
+          "Quot.sound",
+          "propext"
+        ],
+        "listing": "edits/identity/gamma.tsv",
+        "exact": "edits/identity/gamma.json",
+        "strict": true,
+        "model": true
+      },
+      "searched": [
+        "Reference/main_reading",
+        "Reference/main_reading.reading"
+      ],
+      "separations": [],
+      "summary": {
+        "target_set": "Reference",
+        "iterations": 2,
+        "checked": 2,
+        "rounds": 1,
+        "errors": 0,
+        "unfinished": 0,
+        "seconds": 1.1,
+        "targets": 2,
+        "with_signature": 2,
+        "found": 0,
+        "stalled": 0,
+        "exhausted": 2,
+        "unelaborated": 0,
+        "rejected": 0
+      },
+      "search_targets": [
+        "Reference/main_reading",
+        "Reference/main_reading.reading"
+      ],
+      "search_config": "3a7a7f1d187c0eb2ca4137b5e7ece8842f338a353b2e9b9ed67d06bc3d2290b3",
+      "declaration": null,
+      "guard": null,
+      "reused": null,
+      "file": "Thirds/Defs.lean",
+      "compile_seconds": 0.5776329780001106
+    },
+    {
+      "id": "small-rejects-1",
+      "source": "hand",
+      "sed": "s/: Prop := n ≤ 5/: Prop := if n = 1 then False else n ≤ 5/",
+      "status": "survivor",
+      "detail": "",
+      "gamma": {
+        "modules": [
+          "Thirds.Defs",
+          "Thirds.Solution"
+        ],
+        "theorems": 2,
+        "axioms": [
+          "Quot.sound",
+          "propext"
+        ],
+        "listing": "edits/small-rejects-1/gamma.tsv",
+        "exact": "edits/small-rejects-1/gamma.json",
+        "strict": true,
+        "model": true
+      },
+      "searched": [
+        "Reference/main_reading",
+        "Reference/main_reading.reading"
+      ],
+      "separations": [
+        {
+          "claim": "Reference/main_reading",
+          "key": "c47bcd93469d8e90df0c3748963fcf962929120fbbdb936400edeeb9608372af",
+          "assignment": "[]",
+          "certificate": "edits/small-rejects-1/fuzz/findings/c47bcd93469d8e90df0c3748963fcf962929120fbbdb936400edeeb9608372af.lean",
+          "guard_in_object": null
+        },
+        {
+          "claim": "Reference/main_reading.reading",
+          "key": "ae9271728919a0e04ee25ff0f1aa4873644eb07ca29141f23d10ef9d13d4583d",
+          "assignment": "[]",
+          "certificate": "edits/small-rejects-1/fuzz/findings/ae9271728919a0e04ee25ff0f1aa4873644eb07ca29141f23d10ef9d13d4583d.lean",
+          "guard_in_object": null
+        }
+      ],
+      "summary": {
+        "target_set": "Reference",
+        "iterations": 2,
+        "checked": 2,
+        "rounds": 1,
+        "errors": 0,
+        "unfinished": 0,
+        "seconds": 0.9,
+        "targets": 2,
+        "with_signature": 2,
+        "found": 2,
+        "stalled": 0,
+        "exhausted": 2,
+        "unelaborated": 0,
+        "rejected": 0
+      },
+      "search_targets": [
+        "Reference/main_reading",
+        "Reference/main_reading.reading"
+      ],
+      "search_config": "3a7a7f1d187c0eb2ca4137b5e7ece8842f338a353b2e9b9ed67d06bc3d2290b3",
+      "declaration": null,
+      "guard": null,
+      "reused": null,
+      "file": "Thirds/Defs.lean",
+      "compile_seconds": 0.486520157999621,
+      "judged": "-"
+    }
+  ],
+  "binding": [
+    "thirds",
+    "Thirds.Solution",
+    "Thirds.main"
+  ],
+  "recipe_path": "/home/rlt/b2-ws/runs/project/run/recipes/0001/thirds.toml",
+  "controls": {
+    "Reference/main_reading": "clear",
+    "Reference/main_reading.reading": "clear"
+  },
+  "theory": "module",
+  "control_gate": "target"
+}

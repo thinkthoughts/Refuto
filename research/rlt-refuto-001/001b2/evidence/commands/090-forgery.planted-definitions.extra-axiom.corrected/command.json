@@ -1,0 +1,25 @@
+{
+ "name": "forgery.planted-definitions.extra-axiom.corrected",
+ "argv": [
+  "uv",
+  "run",
+  "--locked",
+  "--project",
+  "/home/rlt/b2-ws/refuto/corrected",
+  "refuto",
+  "replay",
+  "/home/rlt/b2-ws/cases/089-planted-definitions-planted-definitions-extra-axiom-corrected/run",
+  "--jobs",
+  "2"
+ ],
+ "cwd": "/home/rlt/b2-ws",
+ "exit": 1,
+ "timed_out": false,
+ "seconds": 21.33,
+ "peak_rss_mb": 2578,
+ "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "stderr_sha256": "5ba875d47ebaf6e463874bc98d73c7f27d17c91b27b1bfa57091c7f0d1e4c596",
+ "shell": "uv run --locked --project /home/rlt/b2-ws/refuto/corrected refuto replay /home/rlt/b2-ws/cases/089-planted-definitions-planted-definitions-extra-axiom-corrected/run --jobs 2",
+ "timeout": 1200,
+ "extra_env": {}
+}

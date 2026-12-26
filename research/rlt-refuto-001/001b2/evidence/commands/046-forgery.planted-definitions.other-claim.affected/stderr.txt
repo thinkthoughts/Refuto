@@ -1,0 +1,1 @@
+Replayed: the search certificates. Not replayed: the certificates of step 1 and of proved readings.

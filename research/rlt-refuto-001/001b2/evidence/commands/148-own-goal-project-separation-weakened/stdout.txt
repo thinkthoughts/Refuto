@@ -1,0 +1,8 @@
+/w/Goal.lean:3:155: error: Type mismatch
+  Refuto.Fuzz.Cand.cc47bcd93469d8e90df0c3748
+has type
+  True
+but is expected to have type
+  ¬((∀ (n : ℕ), Thirds.IsThird (3 * n)) ∧ Thirds.Small 0 ↔
+      (∀ (n : ℕ), Thirds.IsThird (3 * n)) ∧ Thirds.Small 0 ∧ Thirds.Small 1)
+'Refuto.Fuzz.Cand.cc47bcd93469d8e90df0c3748' does not depend on any axioms

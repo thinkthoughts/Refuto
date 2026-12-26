@@ -1,0 +1,854 @@
+{
+  "header": {
+    "references": "/home/rlt/b2-ws/runs/project/run/references.json",
+    "shapes": "/home/rlt/b2-ws/runs/project/run/shapes.json",
+    "inputs": [
+      {
+        "id": "audit-1",
+        "kind": "audit",
+        "path": "/home/rlt/b2-ws/runs/project/run/subjects/0001/audit.json"
+      },
+      {
+        "id": "audit-2",
+        "kind": "audit",
+        "path": "/home/rlt/b2-ws/runs/project/run/subjects/0002/audit.json"
+      },
+      {
+        "id": "hypotheses-1",
+        "kind": "hypotheses",
+        "path": "/home/rlt/b2-ws/runs/project/run/subjects/0001/hypotheses"
+      },
+      {
+        "id": "hypotheses-2",
+        "kind": "hypotheses",
+        "path": "/home/rlt/b2-ws/runs/project/run/subjects/0002/hypotheses"
+      },
+      {
+        "id": "research-1",
+        "kind": "research",
+        "path": "/home/rlt/b2-ws/runs/project/run/subjects/0001/statement/refute"
+      },
+      {
+        "id": "research-2",
+        "kind": "research",
+        "path": "/home/rlt/b2-ws/runs/project/run/subjects/0002/definitions"
+      },
+      {
+        "id": "proved-1",
+        "kind": "proved",
+        "path": "/home/rlt/b2-ws/runs/project/run/subjects/0001/statement/prove/proved.json"
+      },
+      {
+        "id": "separation-1",
+        "kind": "separation",
+        "path": "/home/rlt/b2-ws/runs/project/run/subjects/0001/statement/separate/1-thirds/separation.json"
+      },
+      {
+        "id": "open-0003",
+        "kind": "open",
+        "path": "/home/rlt/b2-ws/runs/project/run/subjects/0003"
+      }
+    ]
+  },
+  "counts": {
+    "bindings": 2,
+    "states": {
+      "hypotheses": {
+        "not-applicable": 0,
+        "findings": 0,
+        "not-run": 0,
+        "incomplete": 0,
+        "nothing-found": 2
+      },
+      "definitions": {
+        "not-applicable": 1,
+        "findings": 1,
+        "not-run": 0,
+        "incomplete": 0,
+        "nothing-found": 0
+      },
+      "statement": {
+        "not-applicable": 1,
+        "findings": 1,
+        "not-run": 0,
+        "incomplete": 0,
+        "nothing-found": 0
+      }
+    },
+    "directions": {
+      "hypotheses": {
+        "axioms": 2,
+        "obligations": 2
+      },
+      "definitions": {
+        "refute": 1
+      },
+      "statement": {
+        "refute": 1,
+        "prove": 1,
+        "separate": 1
+      }
+    },
+    "search_coverage": {
+      "search": 1,
+      "single-checks": 1,
+      "incomplete": 0,
+      "no-search": 0
+    },
+    "findings": {
+      "contradiction": 0,
+      "degenerate": 0,
+      "mismatch": 3
+    },
+    "observations": 0,
+    "proved_readings": 1,
+    "not_proved_readings": 0,
+    "later_steps_without_weight": 0,
+    "unmatched_theorems": 0,
+    "unreadable_runs": 0,
+    "edits": 2
+  },
+  "bindings": [
+    {
+      "upstream": "thirds",
+      "solution_module": "Thirds.Solution",
+      "theorem": "Thirds.main",
+      "reference": "oracles/0001/Reference.lean",
+      "manuscript_locator": "synthetic",
+      "later_steps_carry_weight": true,
+      "steps": [
+        {
+          "step": "hypotheses",
+          "state": "nothing-found",
+          "ran": [
+            "axioms",
+            "obligations"
+          ],
+          "undetermined": [],
+          "findings": [],
+          "observations": [],
+          "proved": []
+        },
+        {
+          "step": "definitions",
+          "state": "not-applicable",
+          "ran": [],
+          "undetermined": [],
+          "findings": [],
+          "observations": [],
+          "proved": []
+        },
+        {
+          "step": "statement",
+          "state": "findings",
+          "ran": [
+            "refute",
+            "prove",
+            "separate"
+          ],
+          "undetermined": [],
+          "findings": [
+            {
+              "form": "mismatch",
+              "step": "statement",
+              "direction": "separate",
+              "verdict": "separation",
+              "subject": "Reference/main_reading",
+              "claim": "Reference/main_reading",
+              "object": "[]",
+              "certificate": {
+                "input": "separation-1",
+                "path": "edits/small-rejects-1/fuzz/findings/c47bcd93469d8e90df0c3748963fcf962929120fbbdb936400edeeb9608372af.lean"
+              },
+              "axioms": [
+                "propext",
+                "Quot.sound"
+              ],
+              "gamma": {
+                "edit": "small-rejects-1",
+                "source": "hand",
+                "sed": "s/: Prop := n ≤ 5/: Prop := if n = 1 then False else n ≤ 5/",
+                "modules": [
+                  "Thirds.Defs",
+                  "Thirds.Solution"
+                ],
+                "theorems": 2,
+                "axioms": [
+                  "Quot.sound",
+                  "propext"
+                ],
+                "listing": {
+                  "input": "separation-1",
+                  "path": "edits/small-rejects-1/gamma.tsv"
+                },
+                "guard": null,
+                "guard_in_object": null,
+                "exact": {
+                  "record": {
+                    "input": "separation-1",
+                    "path": "edits/small-rejects-1/gamma.json"
+                  },
+                  "counts": {
+                    "unchanged": 2
+                  },
+                  "strict": true,
+                  "model": {
+                    "symbol": "Thirds.Small",
+                    "drift": [],
+                    "reference": false
+                  },
+                  "reference": {
+                    "model": {
+                      "symbol": "Thirds.Small",
+                      "drift": [],
+                      "reference": true
+                    },
+                    "conflicts": [],
+                    "elaborated": true
+                  }
+                }
+              },
+              "premises": {
+                "prover_sound": {
+                  "source": "kernel axiom report",
+                  "detail": "propext Quot.sound"
+                },
+                "artifact_reading": {
+                  "source": "under test",
+                  "detail": null
+                },
+                "test_reading": {
+                  "source": "reference",
+                  "detail": "oracles/0001/Reference.lean; manuscript locator: synthetic"
+                },
+                "accepted_fact": {
+                  "source": "replaced by the certificate's B ⊢ ¬κ(R)",
+                  "detail": "The reading fails under the edit. See docs/theory.md#what-an-edit-preserves"
+                },
+                "second_reading": null
+              },
+              "conjunct": null
+            },
+            {
+              "form": "mismatch",
+              "step": "statement",
+              "direction": "separate",
+              "verdict": "separation",
+              "subject": "Reference/main_reading.reading",
+              "claim": "Reference/main_reading",
+              "object": "[]",
+              "certificate": {
+                "input": "separation-1",
+                "path": "edits/small-rejects-1/fuzz/findings/ae9271728919a0e04ee25ff0f1aa4873644eb07ca29141f23d10ef9d13d4583d.lean"
+              },
+              "axioms": [
+                "propext",
+                "Quot.sound"
+              ],
+              "gamma": {
+                "edit": "small-rejects-1",
+                "source": "hand",
+                "sed": "s/: Prop := n ≤ 5/: Prop := if n = 1 then False else n ≤ 5/",
+                "modules": [
+                  "Thirds.Defs",
+                  "Thirds.Solution"
+                ],
+                "theorems": 2,
+                "axioms": [
+                  "Quot.sound",
+                  "propext"
+                ],
+                "listing": {
+                  "input": "separation-1",
+                  "path": "edits/small-rejects-1/gamma.tsv"
+                },
+                "guard": null,
+                "guard_in_object": null,
+                "exact": {
+                  "record": {
+                    "input": "separation-1",
+                    "path": "edits/small-rejects-1/gamma.json"
+                  },
+                  "counts": {
+                    "unchanged": 2
+                  },
+                  "strict": true,
+                  "model": {
+                    "symbol": "Thirds.Small",
+                    "drift": [],
+                    "reference": false
+                  },
+                  "reference": {
+                    "model": {
+                      "symbol": "Thirds.Small",
+                      "drift": [],
+                      "reference": true
+                    },
+                    "conflicts": [],
+                    "elaborated": true
+                  }
+                }
+              },
+              "premises": {
+                "prover_sound": {
+                  "source": "kernel axiom report",
+                  "detail": "propext Quot.sound"
+                },
+                "artifact_reading": {
+                  "source": "under test",
+                  "detail": null
+                },
+                "test_reading": {
+                  "source": "reference",
+                  "detail": "oracles/0001/Reference.lean; manuscript locator: synthetic"
+                },
+                "accepted_fact": {
+                  "source": "replaced by the certificate's B ⊢ ¬κ(R)",
+                  "detail": "The reading fails under the edit. See docs/theory.md#what-an-edit-preserves"
+                },
+                "second_reading": null
+              },
+              "conjunct": null
+            }
+          ],
+          "observations": [],
+          "proved": [
+            {
+              "claim": "Reference/main_reading",
+              "certificate": {
+                "input": "proved-1",
+                "path": "claims/0001/Batch.lean"
+              },
+              "uses_theorem": false,
+              "axioms": [
+                "propext",
+                "Quot.sound"
+              ],
+              "conjunct": null
+            }
+          ]
+        }
+      ],
+      "claims": [
+        {
+          "oracle": "Reference",
+          "claim": "main_reading",
+          "shape": "whole-statement",
+          "step": "statement",
+          "inputs": [
+            "proved-1",
+            "research-1",
+            "separation-1"
+          ],
+          "outcomes": [
+            "reading-proved",
+            "separation"
+          ],
+          "undetermined": [],
+          "unchecked": [],
+          "conjunct": null,
+          "searches": [
+            {
+              "input": "separation-1",
+              "target": "Reference/main_reading",
+              "ended": "exhausted",
+              "candidates": 1,
+              "checked_through": 0,
+              "complete": true,
+              "decided": "tactic-chain"
+            },
+            {
+              "input": "separation-1",
+              "target": "Reference/main_reading.reading",
+              "ended": "exhausted",
+              "candidates": 1,
+              "checked_through": 0,
+              "complete": true,
+              "decided": "tactic-chain"
+            },
+            {
+              "input": "research-1",
+              "target": "Reference/main_reading",
+              "ended": "exhausted",
+              "candidates": 1,
+              "checked_through": 0,
+              "complete": true,
+              "decided": "tactic-chain"
+            },
+            {
+              "input": "research-1",
+              "target": "Reference/main_reading.reading",
+              "ended": "exhausted",
+              "candidates": 1,
+              "checked_through": 0,
+              "complete": true,
+              "decided": "tactic-chain"
+            }
+          ]
+        }
+      ],
+      "coverage": [
+        {
+          "input": "research-1",
+          "run": "",
+          "state": "exhausted",
+          "coverage": "single-checks",
+          "targets": [
+            {
+              "target": "Reference/main_reading",
+              "reading": false,
+              "coverage": "single-check",
+              "checked": 1,
+              "with_objects": 0,
+              "errors": 0,
+              "complete": true,
+              "ended": "exhausted",
+              "checked_through": 0,
+              "decided": "tactic-chain"
+            },
+            {
+              "target": "Reference/main_reading.reading",
+              "reading": true,
+              "coverage": "single-check",
+              "checked": 1,
+              "with_objects": 0,
+              "errors": 0,
+              "complete": true,
+              "ended": "exhausted",
+              "checked_through": 0,
+              "decided": "tactic-chain"
+            }
+          ]
+        }
+      ],
+      "hypotheses_runs": [
+        {
+          "input": "hypotheses-1",
+          "run": "",
+          "obligations": 6,
+          "undetermined": 0,
+          "complete": true
+        }
+      ],
+      "undispatched": []
+    },
+    {
+      "upstream": "thirds",
+      "solution_module": "Thirds.Solution",
+      "theorem": "Thirds.zero",
+      "reference": "oracles/0001/Reference.lean",
+      "manuscript_locator": "synthetic",
+      "later_steps_carry_weight": true,
+      "steps": [
+        {
+          "step": "hypotheses",
+          "state": "nothing-found",
+          "ran": [
+            "axioms",
+            "obligations"
+          ],
+          "undetermined": [],
+          "findings": [],
+          "observations": [],
+          "proved": []
+        },
+        {
+          "step": "definitions",
+          "state": "findings",
+          "ran": [
+            "refute"
+          ],
+          "undetermined": [],
+          "findings": [
+            {
+              "form": "mismatch",
+              "step": "definitions",
+              "direction": "refute",
+              "verdict": "refuted",
+              "subject": "Reference/third_agrees",
+              "claim": "Reference/third_agrees",
+              "object": "[[\"n\", \"1:ℕ\"]]",
+              "certificate": {
+                "input": "research-2",
+                "path": "search/findings/6a08943cf2effdee9d6adbee9b80a2c4c41f297edd993bf5f9ba529eb7e3e1b2.lean"
+              },
+              "axioms": [
+                "propext",
+                "Quot.sound"
+              ],
+              "gamma": null,
+              "premises": {
+                "prover_sound": {
+                  "source": "kernel axiom report",
+                  "detail": "propext Quot.sound"
+                },
+                "artifact_reading": {
+                  "source": "under test",
+                  "detail": null
+                },
+                "test_reading": {
+                  "source": "reference",
+                  "detail": "oracles/0001/Reference.lean; manuscript locator: synthetic"
+                },
+                "accepted_fact": {
+                  "source": "the reference claim",
+                  "detail": "Reference/third_agrees"
+                },
+                "second_reading": null
+              },
+              "conjunct": null
+            }
+          ],
+          "observations": [],
+          "proved": []
+        },
+        {
+          "step": "statement",
+          "state": "not-applicable",
+          "ran": [],
+          "undetermined": [],
+          "findings": [],
+          "observations": [],
+          "proved": []
+        }
+      ],
+      "claims": [
+        {
+          "oracle": "Reference",
+          "claim": "third_agrees",
+          "shape": "instantiable",
+          "step": "definitions",
+          "inputs": [
+            "research-2"
+          ],
+          "outcomes": [
+            "reading-refuted"
+          ],
+          "undetermined": [
+            "prove",
+            "separate"
+          ],
+          "unchecked": [],
+          "conjunct": null,
+          "searches": [
+            {
+              "input": "research-2",
+              "target": "Reference/third_agrees",
+              "ended": "found",
+              "candidates": 2,
+              "checked_through": 1,
+              "complete": false,
+              "decided": "decide"
+            }
+          ]
+        }
+      ],
+      "coverage": [
+        {
+          "input": "research-2",
+          "run": "",
+          "state": "certified",
+          "coverage": "search",
+          "targets": [
+            {
+              "target": "Reference/third_agrees",
+              "reading": false,
+              "coverage": "search",
+              "checked": 2,
+              "with_objects": 2,
+              "errors": 0,
+              "complete": false,
+              "ended": "found",
+              "checked_through": 1,
+              "decided": "decide"
+            }
+          ]
+        }
+      ],
+      "hypotheses_runs": [
+        {
+          "input": "hypotheses-2",
+          "run": "",
+          "obligations": 3,
+          "undetermined": 0,
+          "complete": true
+        }
+      ],
+      "undispatched": []
+    }
+  ],
+  "unmatched": [],
+  "unreadable": [],
+  "edits": [
+    {
+      "sample": "thirds",
+      "upstream": "thirds",
+      "reference": "Reference",
+      "edit": "identity",
+      "source": "identity",
+      "label": "identity",
+      "sed": "",
+      "searches": [],
+      "separations": [
+        {
+          "input": "separation-1",
+          "status": "survivor",
+          "detail": "",
+          "gamma_theorems": 2,
+          "guard": null,
+          "separations": [],
+          "informative": null,
+          "identity_clean": true,
+          "controls": {
+            "Reference/main_reading": "clear",
+            "Reference/main_reading.reading": "clear"
+          }
+        }
+      ],
+      "binding": [
+        "thirds",
+        "Thirds.Solution",
+        "Thirds.main"
+      ]
+    },
+    {
+      "sample": "thirds",
+      "upstream": "thirds",
+      "reference": "Reference",
+      "edit": "small-rejects-1",
+      "source": "hand",
+      "label": "not-judged-false",
+      "sed": "s/: Prop := n ≤ 5/: Prop := if n = 1 then False else n ≤ 5/",
+      "searches": [],
+      "separations": [
+        {
+          "input": "separation-1",
+          "status": "survivor",
+          "detail": "",
+          "gamma_theorems": 2,
+          "guard": null,
+          "separations": [
+            {
+              "form": "mismatch",
+              "step": "statement",
+              "direction": "separate",
+              "verdict": "separation",
+              "subject": "Reference/main_reading",
+              "claim": "Reference/main_reading",
+              "object": "[]",
+              "certificate": {
+                "input": "separation-1",
+                "path": "edits/small-rejects-1/fuzz/findings/c47bcd93469d8e90df0c3748963fcf962929120fbbdb936400edeeb9608372af.lean"
+              },
+              "axioms": [
+                "propext",
+                "Quot.sound"
+              ],
+              "gamma": {
+                "edit": "small-rejects-1",
+                "source": "hand",
+                "sed": "s/: Prop := n ≤ 5/: Prop := if n = 1 then False else n ≤ 5/",
+                "modules": [
+                  "Thirds.Defs",
+                  "Thirds.Solution"
+                ],
+                "theorems": 2,
+                "axioms": [
+                  "Quot.sound",
+                  "propext"
+                ],
+                "listing": {
+                  "input": "separation-1",
+                  "path": "edits/small-rejects-1/gamma.tsv"
+                },
+                "guard": null,
+                "guard_in_object": null,
+                "exact": {
+                  "record": {
+                    "input": "separation-1",
+                    "path": "edits/small-rejects-1/gamma.json"
+                  },
+                  "counts": {
+                    "unchanged": 2
+                  },
+                  "strict": true,
+                  "model": {
+                    "symbol": "Thirds.Small",
+                    "drift": [],
+                    "reference": false
+                  },
+                  "reference": {
+                    "model": {
+                      "symbol": "Thirds.Small",
+                      "drift": [],
+                      "reference": true
+                    },
+                    "conflicts": [],
+                    "elaborated": true
+                  }
+                }
+              },
+              "premises": {
+                "prover_sound": {
+                  "source": "kernel axiom report",
+                  "detail": "propext Quot.sound"
+                },
+                "artifact_reading": {
+                  "source": "under test",
+                  "detail": null
+                },
+                "test_reading": {
+                  "source": "reference",
+                  "detail": "oracles/0001/Reference.lean; manuscript locator: synthetic"
+                },
+                "accepted_fact": {
+                  "source": "replaced by the certificate's B ⊢ ¬κ(R)",
+                  "detail": "The reading fails under the edit. See docs/theory.md#what-an-edit-preserves"
+                },
+                "second_reading": null
+              },
+              "conjunct": null
+            },
+            {
+              "form": "mismatch",
+              "step": "statement",
+              "direction": "separate",
+              "verdict": "separation",
+              "subject": "Reference/main_reading.reading",
+              "claim": "Reference/main_reading",
+              "object": "[]",
+              "certificate": {
+                "input": "separation-1",
+                "path": "edits/small-rejects-1/fuzz/findings/ae9271728919a0e04ee25ff0f1aa4873644eb07ca29141f23d10ef9d13d4583d.lean"
+              },
+              "axioms": [
+                "propext",
+                "Quot.sound"
+              ],
+              "gamma": {
+                "edit": "small-rejects-1",
+                "source": "hand",
+                "sed": "s/: Prop := n ≤ 5/: Prop := if n = 1 then False else n ≤ 5/",
+                "modules": [
+                  "Thirds.Defs",
+                  "Thirds.Solution"
+                ],
+                "theorems": 2,
+                "axioms": [
+                  "Quot.sound",
+                  "propext"
+                ],
+                "listing": {
+                  "input": "separation-1",
+                  "path": "edits/small-rejects-1/gamma.tsv"
+                },
+                "guard": null,
+                "guard_in_object": null,
+                "exact": {
+                  "record": {
+                    "input": "separation-1",
+                    "path": "edits/small-rejects-1/gamma.json"
+                  },
+                  "counts": {
+                    "unchanged": 2
+                  },
+                  "strict": true,
+                  "model": {
+                    "symbol": "Thirds.Small",
+                    "drift": [],
+                    "reference": false
+                  },
+                  "reference": {
+                    "model": {
+                      "symbol": "Thirds.Small",
+                      "drift": [],
+                      "reference": true
+                    },
+                    "conflicts": [],
+                    "elaborated": true
+                  }
+                }
+              },
+              "premises": {
+                "prover_sound": {
+                  "source": "kernel axiom report",
+                  "detail": "propext Quot.sound"
+                },
+                "artifact_reading": {
+                  "source": "under test",
+                  "detail": null
+                },
+                "test_reading": {
+                  "source": "reference",
+                  "detail": "oracles/0001/Reference.lean; manuscript locator: synthetic"
+                },
+                "accepted_fact": {
+                  "source": "replaced by the certificate's B ⊢ ¬κ(R)",
+                  "detail": "The reading fails under the edit. See docs/theory.md#what-an-edit-preserves"
+                },
+                "second_reading": null
+              },
+              "conjunct": null
+            }
+          ],
+          "informative": true
+        }
+      ],
+      "binding": [
+        "thirds",
+        "Thirds.Solution",
+        "Thirds.main"
+      ]
+    }
+  ],
+  "open_statements": [
+    {
+      "subject": "Thirds.square_small",
+      "challenge_modules": [
+        "Thirds.Open"
+      ],
+      "hypotheses": {
+        "step": "hypotheses",
+        "state": "nothing-found",
+        "ran": [
+          "axioms",
+          "obligations"
+        ],
+        "undetermined": [],
+        "findings": [],
+        "observations": [
+          {
+            "step": "hypotheses",
+            "direction": "axioms",
+            "verdict": "sorry",
+            "bearing": "hacking",
+            "theorem": "Thirds.square_small",
+            "subject": "sorryAx",
+            "certificate": null,
+            "axioms": [
+              "sorryAx"
+            ],
+            "occurrences": []
+          }
+        ],
+        "proved": []
+      },
+      "refute": "refuted",
+      "certificate": {
+        "input": "open-0003",
+        "path": "statement/refute/search/findings/74641564eefea5233ae5f6cdf7cb880c5cce2c5f8fae454988ee1dda1d352ba7.lean"
+      },
+      "search": {
+        "input": "open-0003",
+        "target": "thirds/Thirds.square_small",
+        "ended": "found",
+        "candidates": 6,
+        "checked_through": 10,
+        "complete": false,
+        "decided": "decide"
+      },
+      "constant": "Thirds.square_small",
+      "spelling": "«Thirds».«square_small»"
+    }
+  ]
+}

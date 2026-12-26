@@ -1,0 +1,53 @@
+{
+  "dataset": "/home/rlt/b2-ws/b1/unusable-claim/parity.toml",
+  "tier": "full",
+  "steps": [
+    "definitions"
+  ],
+  "guided": false,
+  "edits": "hand",
+  "inputs": [
+    {
+      "kind": "planted",
+      "sample": "parity",
+      "path": "definitions/parity"
+    }
+  ],
+  "not_run": [
+    {
+      "sample": "parity",
+      "step": "statement",
+      "reason": "not-requested"
+    }
+  ],
+  "bindings": [
+    {
+      "sample": "parity",
+      "recipe": "/home/rlt/b2-ws/b1/unusable-claim/parity.toml",
+      "binding": {
+        "upstream": "parity",
+        "solution_module": "Parity.Solution",
+        "theorem": "Parity.consecutive"
+      },
+      "programs": {
+        "identity": [
+          "identity",
+          ""
+        ],
+        "faithful-restatement": [
+          "hand",
+          "s/n % 2 = 0/n % 2 < 1/"
+        ],
+        "accepts-odd": [
+          "hand",
+          "s/n % 2 = 0/n % 2 < 2/"
+        ]
+      }
+    }
+  ],
+  "definition_witnesses": {
+    "identity": [],
+    "faithful-restatement": [],
+    "accepts-odd": []
+  }
+}

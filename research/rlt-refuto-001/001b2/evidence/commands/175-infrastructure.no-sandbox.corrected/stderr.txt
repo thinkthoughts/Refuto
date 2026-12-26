@@ -1,0 +1,4 @@
+Usage: refuto replay [OPTIONS] {RUN_DIR} [TARGET_SET]
+Try 'refuto replay -h' for help.
+
+Error: missing prerequisite sandbox-runtime: REFUTO_STAGE0_RUNTIME='rlt-unavailable' is not one of docker, bwrap

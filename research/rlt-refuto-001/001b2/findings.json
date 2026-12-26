@@ -1,0 +1,20 @@
+{
+ "schema": "rlt-refuto-001b2/findings/1",
+ "revision": "5abbb9936ce8aa7b93cf6d761fcb93e158a6c887",
+ "hypotheses": {"H1": "PASS", "H2": "PASS", "H3": "PASS", "H4": "FAIL for the separation of a project audit; met for planted audits", "H5": "PASS", "H6": "PASS"},
+ "findings": [
+  {"id": "F-009", "status": "corrected", "summary": "Replay rejects all 23 registered forgeries, each for its registered reason, in all five kinds of mechanical certificate. The affected revision accepts 21 of the same files."},
+  {"id": "F-015", "status": "new", "severity": "medium", "summary": "For the separation of a project audit, replay still loads the compiled modules saved in the run.",
+   "where": "src/refuto/audit/replay.py, _replay_proved (the overlay passed to survivor_goals and _recheck)",
+   "observed": "Overwriting those modules makes replay of an otherwise honest run fail: 'the goals do not rebuild'. The affected revision ends with a traceback in the same case.",
+   "contrast": "Planted audits rebuild the edit from the saved recipe. So does the check of each recorded separation claim.",
+   "documentation": "docs/pipeline.md says that no refutation at an edit is accepted from the build output the run left.",
+   "note": "Further detail is kept out of this repository for coordinated discussion with the maintainer."},
+  {"id": "F-014", "status": "new; present before PR #7", "severity": "low", "summary": "After a failed replay of a planted run, replay keeps failing even when the original certificate is put back.",
+   "where": "src/refuto/audit/planted_project.py reads recheck.tsv, which the previous replay rewrote, before it checks anything.",
+   "effect": "It fails safely, but a single timeout could spoil an honest run. Project audits recover. Replaying a copy avoids it."},
+  {"id": "F-008", "status": "outstanding", "summary": "`undetected` can cover a claim that had no usable candidate."},
+  {"id": "F-010", "status": "outstanding", "summary": "`refuto result` omits discrepancies certified by the definitions step of a planted audit."},
+  {"id": "F-001", "status": "unchanged", "summary": "One upstream test needs a specific Codex version. Classified as codex-absent on the developer machine."}
+ ]
+}

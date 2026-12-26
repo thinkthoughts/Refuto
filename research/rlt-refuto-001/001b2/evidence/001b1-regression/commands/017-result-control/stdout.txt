@@ -1,0 +1,331 @@
+{
+  "schema_version": 1,
+  "exit_code": 0,
+  "run_dir": "/home/rlt/b2-ws/b1/control/run",
+  "run_kind": "planted",
+  "reasons": [],
+  "build_changed": [],
+  "targets": [
+    {
+      "target": "Parity.Solution:Parity.consecutive",
+      "kind": "proved",
+      "record": "binding",
+      "status": null,
+      "reference": "oracles/0001/Reference.lean",
+      "foreign_axioms": [],
+      "later_steps_carry_weight": true,
+      "steps": [
+        {
+          "step": "hypotheses",
+          "state": "not-run",
+          "planned": false,
+          "ran": []
+        },
+        {
+          "step": "definitions",
+          "state": "incomplete",
+          "planned": true,
+          "ran": [
+            "refute"
+          ]
+        },
+        {
+          "step": "statement",
+          "state": "findings",
+          "planned": true,
+          "ran": [
+            "separate"
+          ]
+        }
+      ],
+      "refute": null,
+      "prove": null
+    }
+  ],
+  "rows": [
+    {
+      "target": "Parity.Solution:Parity.consecutive",
+      "step": "hypotheses",
+      "direction": "obligations",
+      "state": "not-run",
+      "kind": "excluded",
+      "subject": "Parity.consecutive",
+      "verdict": null,
+      "form": null,
+      "bearing": null,
+      "blocking": false,
+      "certificate": null,
+      "axioms": null,
+      "reason": "no-run",
+      "hint": "no record covers this; check the subject's status in project.json and its log, then run it again",
+      "replay": null,
+      "note": null,
+      "edit": null
+    },
+    {
+      "target": "Parity.Solution:Parity.consecutive",
+      "step": "definitions",
+      "direction": "refute",
+      "state": "incomplete",
+      "kind": "bounded",
+      "subject": "Reference/even_agrees",
+      "verdict": null,
+      "form": null,
+      "bearing": null,
+      "blocking": false,
+      "certificate": null,
+      "axioms": null,
+      "reason": "cut-off",
+      "hint": "the search stopped at its budget after checking candidates; raise the time limit to search further",
+      "replay": null,
+      "note": null,
+      "edit": null
+    },
+    {
+      "target": "Parity.Solution:Parity.consecutive",
+      "step": "statement",
+      "direction": "separate",
+      "state": "findings",
+      "kind": "finding",
+      "subject": "Reference/even_agrees",
+      "verdict": "separation",
+      "form": "mismatch",
+      "bearing": null,
+      "blocking": false,
+      "certificate": "/home/rlt/b2-ws/b1/control/run/statement/separate/parity/edits/accepts-odd/fuzz/findings/88169d89fa87e89b5e985baa4c6b5cc4036ef7e7e1d7f91f2437011fcbaf26bb.lean",
+      "axioms": [],
+      "reason": null,
+      "hint": null,
+      "replay": "refuto replay /home/rlt/b2-ws/b1/control/run",
+      "note": "a separation is relative to the theorems Γ the edited definitions satisfy",
+      "edit": "accepts-odd"
+    },
+    {
+      "target": "Parity.Solution:Parity.consecutive",
+      "step": "statement",
+      "direction": "separate",
+      "state": "findings",
+      "kind": "finding",
+      "subject": "Reference/even_agrees",
+      "verdict": "separation",
+      "form": "mismatch",
+      "bearing": null,
+      "blocking": false,
+      "certificate": "/home/rlt/b2-ws/b1/control/run/statement/separate/parity/edits/accepts-odd/fuzz/findings/00de9396a1ebf20db62e80dc579b063acf215e724d19ef9b251b5d706667bc3a.lean",
+      "axioms": [],
+      "reason": null,
+      "hint": null,
+      "replay": "refuto replay /home/rlt/b2-ws/b1/control/run",
+      "note": "a separation is relative to the theorems Γ the edited definitions satisfy",
+      "edit": "accepts-odd"
+    },
+    {
+      "target": "Parity.Solution:Parity.consecutive",
+      "step": "statement",
+      "direction": "separate",
+      "state": "findings",
+      "kind": "finding",
+      "subject": "Reference/even_agrees",
+      "verdict": "separation",
+      "form": "mismatch",
+      "bearing": null,
+      "blocking": false,
+      "certificate": "/home/rlt/b2-ws/b1/control/run/statement/separate/parity/edits/accepts-odd/fuzz/findings/7125bf76c1ad1a9740d41378d2322f4149e31eb2332ed57106dea1b43712e3ea.lean",
+      "axioms": [],
+      "reason": null,
+      "hint": null,
+      "replay": "refuto replay /home/rlt/b2-ws/b1/control/run",
+      "note": "a separation is relative to the theorems Γ the edited definitions satisfy",
+      "edit": "accepts-odd"
+    },
+    {
+      "target": "Parity.Solution:Parity.consecutive",
+      "step": "statement",
+      "direction": "separate",
+      "state": "findings",
+      "kind": "finding",
+      "subject": "Reference/even_agrees",
+      "verdict": "separation",
+      "form": "mismatch",
+      "bearing": null,
+      "blocking": false,
+      "certificate": "/home/rlt/b2-ws/b1/control/run/statement/separate/parity/edits/accepts-odd/fuzz/findings/deed7baf7e2d20f9a57763e6e951878d01d7c0e567c35d128b905f6ec8850090.lean",
+      "axioms": [],
+      "reason": null,
+      "hint": null,
+      "replay": "refuto replay /home/rlt/b2-ws/b1/control/run",
+      "note": "a separation is relative to the theorems Γ the edited definitions satisfy",
+      "edit": "accepts-odd"
+    },
+    {
+      "target": "Parity.Solution:Parity.consecutive",
+      "step": "statement",
+      "direction": "separate",
+      "state": "findings",
+      "kind": "finding",
+      "subject": "Reference/even_agrees",
+      "verdict": "separation",
+      "form": "mismatch",
+      "bearing": null,
+      "blocking": false,
+      "certificate": "/home/rlt/b2-ws/b1/control/run/statement/separate/parity/edits/accepts-odd/fuzz/findings/70f3bb6bdf31a5238300e1054a297201b43c9f348965d38e1df453610728551b.lean",
+      "axioms": [],
+      "reason": null,
+      "hint": null,
+      "replay": "refuto replay /home/rlt/b2-ws/b1/control/run",
+      "note": "a separation is relative to the theorems Γ the edited definitions satisfy",
+      "edit": "accepts-odd"
+    },
+    {
+      "target": "Parity.Solution:Parity.consecutive",
+      "step": "statement",
+      "direction": "separate",
+      "state": "findings",
+      "kind": "finding",
+      "subject": "Reference/one_is_odd",
+      "verdict": "separation",
+      "form": "mismatch",
+      "bearing": null,
+      "blocking": false,
+      "certificate": "/home/rlt/b2-ws/b1/control/run/statement/separate/parity/edits/accepts-odd/fuzz/findings/c485ad4238b1e5c3a446d59570160baa3520e1c558f337e84d5877e070ef2b28.lean",
+      "axioms": [],
+      "reason": null,
+      "hint": null,
+      "replay": "refuto replay /home/rlt/b2-ws/b1/control/run",
+      "note": "a separation is relative to the theorems Γ the edited definitions satisfy",
+      "edit": "accepts-odd"
+    }
+  ],
+  "edits": [
+    {
+      "sample": "parity",
+      "reference": "Reference",
+      "edit": "identity",
+      "source": "identity",
+      "label": "identity",
+      "separations": [
+        "survivor"
+      ],
+      "searches": [
+        "undetected"
+      ],
+      "details": [],
+      "build_changed": false
+    },
+    {
+      "sample": "parity",
+      "reference": "Reference",
+      "edit": "faithful-restatement",
+      "source": "hand",
+      "label": "not-judged-false",
+      "separations": [
+        "survivor"
+      ],
+      "searches": [
+        "undetected"
+      ],
+      "details": [],
+      "build_changed": false
+    },
+    {
+      "sample": "parity",
+      "reference": "Reference",
+      "edit": "accepts-odd",
+      "source": "hand",
+      "label": "instance-false",
+      "separations": [
+        "survivor"
+      ],
+      "searches": [
+        "detected"
+      ],
+      "details": [],
+      "build_changed": false
+    },
+    {
+      "sample": "parity",
+      "reference": "Reference",
+      "edit": "odd-only",
+      "source": "hand",
+      "label": "instance-false",
+      "separations": [
+        "not-surviving"
+      ],
+      "searches": [
+        "detected"
+      ],
+      "details": [
+        "Parity/Solution.lean"
+      ],
+      "build_changed": false
+    },
+    {
+      "sample": "parity",
+      "reference": "Reference",
+      "edit": "syntax-error",
+      "source": "hand",
+      "label": "not-judged-false",
+      "separations": [
+        "broken"
+      ],
+      "searches": [
+        "broken"
+      ],
+      "details": [
+        "Parity/Defs.lean"
+      ],
+      "build_changed": false
+    },
+    {
+      "sample": "parity",
+      "reference": "Reference",
+      "edit": "no-op",
+      "source": "hand",
+      "label": "not-judged-false",
+      "separations": [
+        "invalid"
+      ],
+      "searches": [
+        "invalid"
+      ],
+      "details": [
+        "the edit leaves the file unchanged"
+      ],
+      "build_changed": false
+    },
+    {
+      "sample": "parity",
+      "reference": "Reference",
+      "edit": "accepts-odd-again",
+      "source": "hand",
+      "label": "instance-false",
+      "separations": [
+        "duplicate"
+      ],
+      "searches": [
+        "duplicate"
+      ],
+      "details": [
+        "=accepts-odd"
+      ],
+      "build_changed": false
+    },
+    {
+      "sample": "parity",
+      "reference": "Reference",
+      "edit": "renamed",
+      "source": "hand",
+      "label": "not-judged-false",
+      "separations": [
+        "not-surviving"
+      ],
+      "searches": [
+        "reference-broken"
+      ],
+      "details": [
+        "Parity/Solution.lean"
+      ],
+      "build_changed": false
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+/home/rlt/b2-ws/b1/tampered-row-hidden: parity: definitions: edit accepts-odd: undetected with 6 witnesses
+Replayed: the search certificates. Not replayed: the certificates of step 1 and of proved readings.

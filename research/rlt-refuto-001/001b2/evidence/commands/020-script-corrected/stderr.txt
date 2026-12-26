@@ -1,0 +1,5 @@
+info: parity: no previous manifest, creating one from scratch
+info: toolchain not updated; already up-to-date
+Replayed: the search certificates. Not replayed: the certificates of step 1 and of proved readings.
+run: parity: definitions: edit accepts-odd: certificate 0042d7d5fb4f185340cbce8d389c4bf0114c8adf422c2ed6e1ee5402f41858d8 replayed as error: certificate verification failed: candidate does not establish expected goal: (kernel) declaration type mismatch, 'Refuto.Fuzz.Cand.c0042d7d5fb4f185340cbce8d' has type True but it is expected to have type (∀ (n : ℕ), Parity.IsEven n ↔ ¬n % 2 = 1) → False
+Replayed: the search certificates. Not replayed: the certificates of step 1 and of proved readings.

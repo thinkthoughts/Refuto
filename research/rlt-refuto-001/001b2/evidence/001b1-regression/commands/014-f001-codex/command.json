@@ -1,0 +1,30 @@
+{
+ "name": "f001-codex",
+ "argv": [
+  "uv",
+  "run",
+  "--locked",
+  "python",
+  "-m",
+  "pytest",
+  "-q",
+  "-rs",
+  "-p",
+  "no:cacheprovider",
+  "--junitxml=/home/rlt/b2-ws/evidence/001b1-regression/junit/f001-codex.xml",
+  "--basetemp=/home/rlt/b2-ws/b1/f001",
+  "tests/audit/test_old_toolchains.py::test_open_statements_are_audited_and_only_a_correct_proof_counts[None]"
+ ],
+ "cwd": "/home/rlt/b2-ws/b1/refuto/pr4",
+ "exit": 1,
+ "timed_out": false,
+ "seconds": 179.83,
+ "peak_rss_mb": 2177,
+ "stdout_sha256": "09e16d7ea6f2ec2068770be0ce849b2f45c885f6e5d38f38f23ed58c6776c847",
+ "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "shell": "uv run --locked python -m pytest -q -rs -p no:cacheprovider --junitxml=/home/rlt/b2-ws/evidence/001b1-regression/junit/f001-codex.xml --basetemp=/home/rlt/b2-ws/b1/f001 'tests/audit/test_old_toolchains.py::test_open_statements_are_audited_and_only_a_correct_proof_counts[None]'",
+ "timeout": 1800,
+ "extra_env": {
+  "REFUTO_FUZZ_LEAN": "1"
+ }
+}

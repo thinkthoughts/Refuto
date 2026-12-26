@@ -1,0 +1,25 @@
+{
+ "name": "state-project-corrected-spoiled",
+ "argv": [
+  "uv",
+  "run",
+  "--locked",
+  "--project",
+  "/home/rlt/b2-ws/refuto/corrected",
+  "refuto",
+  "replay",
+  "/home/rlt/b2-ws/cases/182-project-state-corrected/run",
+  "--jobs",
+  "2"
+ ],
+ "cwd": "/home/rlt/b2-ws",
+ "exit": 1,
+ "timed_out": false,
+ "seconds": 47.6,
+ "peak_rss_mb": 1968,
+ "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "stderr_sha256": "9a6fbeb61bd08c28839ce13280477227be9cf42301ba0c8321dc7bea7e7121ee",
+ "shell": "uv run --locked --project /home/rlt/b2-ws/refuto/corrected refuto replay /home/rlt/b2-ws/cases/182-project-state-corrected/run --jobs 2",
+ "timeout": 1200,
+ "extra_env": {}
+}

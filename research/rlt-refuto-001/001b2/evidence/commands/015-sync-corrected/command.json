@@ -1,0 +1,18 @@
+{
+ "name": "sync-corrected",
+ "argv": [
+  "uv",
+  "sync",
+  "--locked"
+ ],
+ "cwd": "/home/rlt/b2-ws/refuto/corrected",
+ "exit": 0,
+ "timed_out": false,
+ "seconds": 0.32,
+ "peak_rss_mb": 0,
+ "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "stderr_sha256": "b602531b88231aaf5bffa4de82ee0dc763e3b9b676529de9f6c25eda853c7087",
+ "shell": "uv sync --locked",
+ "timeout": 900,
+ "extra_env": {}
+}

@@ -1,0 +1,21 @@
+{
+ "name": "script-corrected",
+ "argv": [
+  "bash",
+  "/home/rlt/b2-src/research/rlt-refuto-001/f009-reproducer/f009-reproduce.sh",
+  "/home/rlt/b2-ws/refuto/corrected",
+  "/home/rlt/b2-ws/reproducer/corrected"
+ ],
+ "cwd": "/home/rlt/b2-ws",
+ "exit": 0,
+ "timed_out": false,
+ "seconds": 105.6,
+ "peak_rss_mb": 2338,
+ "stdout_sha256": "37675bb190af03f4ac48c3198e432ba9744e6dfa78e0ff673afc2501348ac60a",
+ "stderr_sha256": "2cc318d6804d8152d3ab79676c834ce21753610f3b5a28d2c6e7bb7da0844954",
+ "shell": "bash /home/rlt/b2-src/research/rlt-refuto-001/f009-reproducer/f009-reproduce.sh /home/rlt/b2-ws/refuto/corrected /home/rlt/b2-ws/reproducer/corrected",
+ "timeout": 1200,
+ "extra_env": {
+  "PATH": "/home/rlt/.elan/toolchains/leanprover--lean4---v4.34.1/bin:/home/rlt/.local/share/uv/python/cpython-3.14.6-linux-x86_64-gnu/bin:/usr/local/bin:/usr/bin:/bin"
+ }
+}

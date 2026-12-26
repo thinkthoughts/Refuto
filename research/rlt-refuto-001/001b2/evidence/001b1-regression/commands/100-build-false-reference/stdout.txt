@@ -1,0 +1,3 @@
+✔ [2/4] Built Parity.Defs (255ms)
+✔ [3/4] Built Parity.Solution (234ms)
+Build completed successfully (4 jobs).

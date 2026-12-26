@@ -1,0 +1,25 @@
+{
+ "name": "forgery.project-definitions.weakened.corrected",
+ "argv": [
+  "uv",
+  "run",
+  "--locked",
+  "--project",
+  "/home/rlt/b2-ws/refuto/corrected",
+  "refuto",
+  "replay",
+  "/home/rlt/b2-ws/cases/115-project-project-definitions-weakened-corrected/run",
+  "--jobs",
+  "2"
+ ],
+ "cwd": "/home/rlt/b2-ws",
+ "exit": 1,
+ "timed_out": false,
+ "seconds": 42.8,
+ "peak_rss_mb": 1854,
+ "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "stderr_sha256": "1a74d91669b27bf6ac1dccd22bfb874fc08e7e4b9ca3021c247edbe68291a20a",
+ "shell": "uv run --locked --project /home/rlt/b2-ws/refuto/corrected refuto replay /home/rlt/b2-ws/cases/115-project-project-definitions-weakened-corrected/run --jobs 2",
+ "timeout": 1200,
+ "extra_env": {}
+}

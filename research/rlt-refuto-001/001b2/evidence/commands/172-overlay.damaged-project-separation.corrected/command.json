@@ -1,0 +1,25 @@
+{
+ "name": "overlay.damaged-project-separation.corrected",
+ "argv": [
+  "uv",
+  "run",
+  "--locked",
+  "--project",
+  "/home/rlt/b2-ws/refuto/corrected",
+  "refuto",
+  "replay",
+  "/home/rlt/b2-ws/cases/171-project-damaged-project-separation-corrected/run",
+  "--jobs",
+  "2"
+ ],
+ "cwd": "/home/rlt/b2-ws",
+ "exit": 1,
+ "timed_out": false,
+ "seconds": 44.89,
+ "peak_rss_mb": 2199,
+ "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "stderr_sha256": "f00aad653b16b9b436af60258fdff4a2ee539121c948262bf7870d6ba0a89e29",
+ "shell": "uv run --locked --project /home/rlt/b2-ws/refuto/corrected refuto replay /home/rlt/b2-ws/cases/171-project-damaged-project-separation-corrected/run --jobs 2",
+ "timeout": 1200,
+ "extra_env": {}
+}

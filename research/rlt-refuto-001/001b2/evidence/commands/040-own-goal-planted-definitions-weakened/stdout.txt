@@ -1,0 +1,7 @@
+/w/Goal.lean:3:67: error: Type mismatch
+  Refuto.Fuzz.Cand.cc6c722d48ae76abf7739d0d0
+has type
+  True
+but is expected to have type
+  ¬∀ (n : ℕ), Parity.IsEven n ↔ ¬n % 2 = 1
+'Refuto.Fuzz.Cand.cc6c722d48ae76abf7739d0d0' does not depend on any axioms

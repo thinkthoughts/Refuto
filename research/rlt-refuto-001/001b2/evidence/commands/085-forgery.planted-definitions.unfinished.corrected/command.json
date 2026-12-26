@@ -1,0 +1,25 @@
+{
+ "name": "forgery.planted-definitions.unfinished.corrected",
+ "argv": [
+  "uv",
+  "run",
+  "--locked",
+  "--project",
+  "/home/rlt/b2-ws/refuto/corrected",
+  "refuto",
+  "replay",
+  "/home/rlt/b2-ws/cases/084-planted-definitions-planted-definitions-unfinished-corrected/run",
+  "--jobs",
+  "2"
+ ],
+ "cwd": "/home/rlt/b2-ws",
+ "exit": 1,
+ "timed_out": false,
+ "seconds": 24.1,
+ "peak_rss_mb": 1854,
+ "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "stderr_sha256": "bc05ab1be39b6f9673101be20a718aaa16e48e236249cd35603a7d559abc9450",
+ "shell": "uv run --locked --project /home/rlt/b2-ws/refuto/corrected refuto replay /home/rlt/b2-ws/cases/084-planted-definitions-planted-definitions-unfinished-corrected/run --jobs 2",
+ "timeout": 1200,
+ "extra_env": {}
+}

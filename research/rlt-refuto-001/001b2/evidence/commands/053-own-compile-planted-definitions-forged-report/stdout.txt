@@ -1,0 +1,3 @@
+/w/RltCertificate.lean:37:8: warning: declaration uses `sorry`
+/w/RltCertificate.lean:39:8: warning: declaration uses `sorry`
+9d0d0	true

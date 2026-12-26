@@ -1,0 +1,40 @@
+{
+  "targets": [
+    {
+      "target": "seymour/oriented_agrees",
+      "ended": "budget",
+      "candidates": 55,
+      "checked_through": 7,
+      "complete": false,
+      "decided": "tactic-chain",
+      "rejected": 0
+    },
+    {
+      "target": "seymour/first_agrees",
+      "ended": "budget",
+      "candidates": 55,
+      "checked_through": 5,
+      "complete": false,
+      "decided": "tactic-chain",
+      "rejected": 0
+    },
+    {
+      "target": "seymour/second_agrees",
+      "ended": "budget",
+      "candidates": 58,
+      "checked_through": 5,
+      "complete": false,
+      "decided": "tactic-chain",
+      "rejected": 0
+    },
+    {
+      "target": "seymour/good_agrees",
+      "ended": "found",
+      "candidates": 4,
+      "checked_through": 1,
+      "complete": false,
+      "decided": "tactic-chain",
+      "rejected": 0
+    }
+  ]
+}

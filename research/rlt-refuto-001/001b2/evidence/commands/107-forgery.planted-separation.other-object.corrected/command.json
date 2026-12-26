@@ -1,0 +1,25 @@
+{
+ "name": "forgery.planted-separation.other-object.corrected",
+ "argv": [
+  "uv",
+  "run",
+  "--locked",
+  "--project",
+  "/home/rlt/b2-ws/refuto/corrected",
+  "refuto",
+  "replay",
+  "/home/rlt/b2-ws/cases/106-planted-separation-planted-separation-other-object-corrected/run",
+  "--jobs",
+  "2"
+ ],
+ "cwd": "/home/rlt/b2-ws",
+ "exit": 1,
+ "timed_out": false,
+ "seconds": 31.51,
+ "peak_rss_mb": 1959,
+ "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "stderr_sha256": "9fa605be80e86909ababdf2e743f68a1e345fc6465e4acb19f30b58710e6748b",
+ "shell": "uv run --locked --project /home/rlt/b2-ws/refuto/corrected refuto replay /home/rlt/b2-ws/cases/106-planted-separation-planted-separation-other-object-corrected/run --jobs 2",
+ "timeout": 1200,
+ "extra_env": {}
+}

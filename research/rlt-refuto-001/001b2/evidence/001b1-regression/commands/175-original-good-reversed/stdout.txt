@@ -1,0 +1,11 @@
+/w/Rlt174.lean:67:8: warning: declaration uses `sorry`
+/w/Rlt174.lean:70:8: warning: declaration uses `sorry`
+/w/Rlt174.lean:73:8: warning: declaration uses `sorry`
+/w/Rlt174.lean:76:8: warning: declaration uses `sorry`
+/w/Rlt174.lean:97:6: error: refuto: not refuted
+h :
+  ∀ (n : ℕ) (r : Fin n → Fin n → Prop) [inst : DecidableRel r],
+    RefOriented r → ∀ (v : Fin n), GoodVertex r v ↔ RefGood r v
+⊢ (GoodVertex (fun x0 x1 => (x0, x1) ∈ [(0, 1)]) 0 ↔ RefGood (fun x0 x1 => (x0, x1) ∈ [(0, 1)]) 0) → False
+'Refuto.Fuzz.Cand.c0c051014b4257d786e1513bc' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+refuto.kernel	Refuto.Fuzz.Cand.c0c051014b4257d786e1513bc	true

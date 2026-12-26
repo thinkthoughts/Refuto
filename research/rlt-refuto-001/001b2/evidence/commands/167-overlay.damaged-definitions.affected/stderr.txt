@@ -1,0 +1,65 @@
+Traceback (most recent call last):
+  File "/home/rlt/b2-ws/refuto/affected/.venv/bin/refuto", line 10, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "/home/rlt/b2-ws/refuto/affected/src/refuto/cli/__init__.py", line 91, in main
+    return invoke(_app, argv)
+  File "/home/rlt/b2-ws/refuto/affected/src/refuto/cli/__init__.py", line 71, in invoke
+    status: int = command.invoke(ctx)
+                  ~~~~~~~~~~~~~~^^^^^
+  File "/home/rlt/b2-ws/refuto/affected/.venv/lib/python3.14/site-packages/typer/core.py", line 1227, in invoke
+    return _process_result(sub_ctx.command.invoke(sub_ctx))
+                           ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "/home/rlt/b2-ws/refuto/affected/.venv/lib/python3.14/site-packages/typer/_click/core.py", line 748, in invoke
+    return ctx.invoke(self.callback, **ctx.params)
+           ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/rlt/b2-ws/refuto/affected/.venv/lib/python3.14/site-packages/typer/_click/core.py", line 490, in invoke
+    return callback(*args, **kwargs)
+  File "/home/rlt/b2-ws/refuto/affected/.venv/lib/python3.14/site-packages/typer/main.py", line 1445, in wrapper
+    return callback(**use_params)
+  File "/home/rlt/b2-ws/refuto/affected/src/refuto/cli/audit.py", line 548, in replay
+    outcome = replay_project(run_dir, jobs if jobs is not None else 8)
+  File "/home/rlt/b2-ws/refuto/affected/src/refuto/audit/planted_project.py", line 414, in replay
+    return audit_replay.replay(out, jobs, witnesses=_replay_witnesses, search=_planted_record(out.resolve()).search)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/rlt/b2-ws/refuto/affected/src/refuto/audit/replay.py", line 821, in replay
+    failures = witnesses(out, project, lean, jobs, state)
+  File "/home/rlt/b2-ws/refuto/affected/src/refuto/audit/planted_project.py", line 525, in _replay_witnesses
+    failures += audit_replay.replay_failures(sample, step, audit_replay.recheck_search(
+                                                           ~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        out, fuzz, lean, jobs, constants, config=config, overlay=base / "overlay",
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        expected=witnesses), edit=row.id)
+        ^^^^^^^^^^^^^^^^^^^
+  File "/home/rlt/b2-ws/refuto/affected/src/refuto/audit/replay.py", line 166, in recheck_search
+    return _recheck(out, path, lean, jobs, constants, config=config, overlay=overlay, expected=expected)
+  File "/home/rlt/b2-ws/refuto/affected/src/refuto/audit/replay.py", line 129, in _recheck
+    loop.recheck(path, lean, overlay, jobs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/rlt/b2-ws/refuto/affected/src/refuto/search/loop.py", line 679, in recheck
+    rows = list(pool.map(replay, sorted((run_dir / "findings").glob("*.lean"))))
+  File "/home/rlt/.local/share/uv/python/cpython-3.14.6-linux-x86_64-gnu/lib/python3.14/concurrent/futures/_base.py", line 645, in result_iterator
+    yield _result_or_cancel(fs.pop())
+          ~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "/home/rlt/.local/share/uv/python/cpython-3.14.6-linux-x86_64-gnu/lib/python3.14/concurrent/futures/_base.py", line 312, in _result_or_cancel
+    return fut.result(timeout)
+           ~~~~~~~~~~^^^^^^^^^
+  File "/home/rlt/.local/share/uv/python/cpython-3.14.6-linux-x86_64-gnu/lib/python3.14/concurrent/futures/_base.py", line 454, in result
+    return self.__get_result()
+           ~~~~~~~~~~~~~~~~~^^
+  File "/home/rlt/.local/share/uv/python/cpython-3.14.6-linux-x86_64-gnu/lib/python3.14/concurrent/futures/_base.py", line 396, in __get_result
+    raise self._exception
+  File "/home/rlt/.local/share/uv/python/cpython-3.14.6-linux-x86_64-gnu/lib/python3.14/concurrent/futures/thread.py", line 86, in run
+    result = ctx.run(self.task)
+  File "/home/rlt/.local/share/uv/python/cpython-3.14.6-linux-x86_64-gnu/lib/python3.14/concurrent/futures/thread.py", line 73, in run
+    return fn(*args, **kwargs)
+  File "/home/rlt/b2-ws/refuto/affected/src/refuto/search/loop.py", line 675, in replay
+    status, detail = _replay(run_dir, lean, overlay, cert.stem, cert.read_text())
+                     ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/rlt/b2-ws/refuto/affected/src/refuto/search/loop.py", line 460, in _replay
+    if not reached(res, f"{KERNEL_REPORT}{name}\t", job / "lean.log") or res.returncode != 0:
+           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/rlt/b2-ws/refuto/affected/src/refuto/kernel/lean.py", line 270, in reached
+    raise LeanInvocationError(
+        f"Lean exited with status {res.returncode} before the end of its file; see {log}")
+refuto.kernel.lean.LeanInvocationError: Lean exited with status 1 before the end of its file; see /home/rlt/b2-ws/cases/166-planted-definitions-damaged-definitions-affected/run/definitions/parity/edits/accepts-odd/fuzz/recheck/3258fc8bef0670669631e966c6455c906641ba02afa7596362cb4f8061348d3a/lean.log

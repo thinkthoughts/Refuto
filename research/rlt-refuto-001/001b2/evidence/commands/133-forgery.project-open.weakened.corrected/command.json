@@ -1,0 +1,25 @@
+{
+ "name": "forgery.project-open.weakened.corrected",
+ "argv": [
+  "uv",
+  "run",
+  "--locked",
+  "--project",
+  "/home/rlt/b2-ws/refuto/corrected",
+  "refuto",
+  "replay",
+  "/home/rlt/b2-ws/cases/132-project-project-open-weakened-corrected/run",
+  "--jobs",
+  "2"
+ ],
+ "cwd": "/home/rlt/b2-ws",
+ "exit": 1,
+ "timed_out": false,
+ "seconds": 42.43,
+ "peak_rss_mb": 2463,
+ "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "stderr_sha256": "bb178daa0422a5b3f58797ae35020f1c70483d8b05ac1fa3c259fffbf2cb6273",
+ "shell": "uv run --locked --project /home/rlt/b2-ws/refuto/corrected refuto replay /home/rlt/b2-ws/cases/132-project-project-open-weakened-corrected/run --jobs 2",
+ "timeout": 1200,
+ "extra_env": {}
+}

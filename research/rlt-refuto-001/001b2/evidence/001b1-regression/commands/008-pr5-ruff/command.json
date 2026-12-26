@@ -1,0 +1,22 @@
+{
+ "name": "pr5-ruff",
+ "argv": [
+  "uv",
+  "run",
+  "--locked",
+  "ruff",
+  "check",
+  "src",
+  "tests"
+ ],
+ "cwd": "/home/rlt/b2-ws/b1/refuto/pr5",
+ "exit": 0,
+ "timed_out": false,
+ "seconds": 0.16,
+ "peak_rss_mb": 0,
+ "stdout_sha256": "82b3e6a6c090a57601d22943bd23fca9218d1031dbe5a7b754092f9a156b4f18",
+ "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "shell": "uv run --locked ruff check src tests",
+ "timeout": 600,
+ "extra_env": {}
+}

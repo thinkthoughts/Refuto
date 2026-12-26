@@ -1,0 +1,164 @@
+..............................................................sssssss... [  5%]
+...................................................................s.... [ 10%]
+...........ss................ss.............................s........... [ 15%]
+...................................................ss.s......ss....ssss. [ 21%]
+........sssssssss......s........ssss.................................... [ 26%]
+.....ssss..ssssss.............s.........ssssssss........................ [ 31%]
+...............................sssssssssssssss.sssssssssssssssssssssssss [ 37%]
+sssssssssssssssss.................s..................................... [ 42%]
+...........................................ss.......ssssss.............. [ 47%]
+................................sssss................................... [ 53%]
+..ss................s...s..........sssssssssssss........................ [ 58%]
+..s..................................................................... [ 63%]
+......................................................................s. [ 69%]
+...............................................................sss.s.... [ 74%]
+..........................................s..sss.................sssssss [ 79%]
+sss..........sssssss..................s...........................ssss.. [ 85%]
+........s............................................................... [ 90%]
+........................................................................ [ 95%]
+.........................................................                [100%]
+=========================== short test summary info ============================
+SKIPPED [1] tests/audit/test_module_system.py:33: set REFUTO_FUZZ_LEAN=1 to run the Lean tests
+SKIPPED [6] tests/audit/test_old_toolchains.py:54: set REFUTO_FUZZ_LEAN=1 to run the Lean tests
+SKIPPED [1] tests/audit/test_project_audit.py:295: set REFUTO_FUZZ_LEAN=1 to run the Lean tests
+SKIPPED [1] tests/audit/test_project_audit.py:560: set REFUTO_FUZZ_LEAN=1 to run the Lean tests
+SKIPPED [1] tests/audit/test_project_audit.py:595: set REFUTO_FUZZ_LEAN=1 to run the Lean tests
+SKIPPED [1] tests/audit/test_project_audit.py:832: set REFUTO_FUZZ_LEAN=1 to run the Lean tests
+SKIPPED [1] tests/audit/test_project_audit.py:872: set REFUTO_FUZZ_LEAN=1 to run the Lean tests
+SKIPPED [1] tests/audit/test_subject.py:440: set REFUTO_FUZZ_LEAN=1 to run the Lean tests
+SKIPPED [1] tests/checks/test_boundary_guards.py:115: set REFUTO_FUZZ_LEAN=1 to run the Lean tests
+SKIPPED [1] tests/checks/test_boundary_guards.py:177: set REFUTO_MATHLIB=<Lake package with Mathlib>
+SKIPPED [1] tests/checks/test_definitions.py:51: set REFUTO_FUZZ_LEAN=1 to run the Lean tests
+SKIPPED [1] tests/checks/test_dispatch.py:126: set REFUTO_FUZZ_LEAN=1 to run the Lean tests
+SKIPPED [1] tests/checks/test_dispatch.py:142: set REFUTO_FUZZ_LEAN=1 to run the Lean tests
+SKIPPED [1] tests/checks/test_drop_guards.py:203: set REFUTO_FUZZ_LEAN=1 to run the Lean tests
+SKIPPED [1] tests/checks/test_drop_guards.py:256: set REFUTO_FUZZ_LEAN=1 to run the Lean tests
+SKIPPED [1] tests/checks/test_drop_guards.py:271: set REFUTO_MATHLIB=<Lake package with Mathlib>
+SKIPPED [1] tests/checks/test_drop_guards.py:356: set REFUTO_MATHLIB=<Lake package with Mathlib>
+SKIPPED [1] tests/checks/test_gamma.py:353: set REFUTO_FUZZ_LEAN=1 to run the Lean tests
+SKIPPED [1] tests/checks/test_gamma.py:450: set REFUTO_FUZZ_LEAN=1 to run the Lean tests
+SKIPPED [1] tests/checks/test_gamma.py:504: set REFUTO_FUZZ_LEAN=1 to run the Lean tests
+SKIPPED [1] tests/checks/test_gamma.py:565: set REFUTO_FUZZ_LEAN=1 to run the Lean tests
+SKIPPED [1] tests/checks/test_gamma.py:601: set REFUTO_FUZZ_LEAN=1 to run the Lean tests
+SKIPPED [1] tests/checks/test_gamma.py:621: set REFUTO_FUZZ_LEAN=1 to run the Lean tests
+SKIPPED [1] tests/checks/test_gamma.py:652: set REFUTO_FUZZ_LEAN=1 to run the Lean tests
+SKIPPED [1] tests/checks/test_gamma.py:723: set REFUTO_FUZZ_LEAN=1 to run the Lean tests
+SKIPPED [1] tests/checks/test_gamma.py:755: set REFUTO_FUZZ_LEAN=1 to run the Lean tests
+SKIPPED [1] tests/checks/test_guard_domains.py:135: set REFUTO_FUZZ_LEAN=1 to run the Lean tests
+SKIPPED [1] tests/checks/test_guard_plan.py:255: set REFUTO_FUZZ_LEAN=1 to run the Lean tests
+SKIPPED [1] tests/checks/test_guard_plan.py:314: set REFUTO_FUZZ_LEAN=1 to run the Lean tests
+SKIPPED [1] tests/checks/test_guard_plan.py:354: set REFUTO_FUZZ_LEAN=1 to run the Lean tests
+SKIPPED [1] tests/checks/test_guard_plan.py:400: set REFUTO_FUZZ_LEAN=1 to run the Lean tests
+SKIPPED [1] tests/checks/test_hypotheses.py:429: set REFUTO_LEAN=<lean executable> to run the local Lean tests
+SKIPPED [1] tests/checks/test_hypotheses.py:480: set REFUTO_LEAN=<lean executable> to run the local Lean tests
+SKIPPED [1] tests/checks/test_hypotheses.py:597: set REFUTO_MATHLIB=<Lake package with Mathlib>
+SKIPPED [1] tests/checks/test_hypotheses.py:621: set REFUTO_MATHLIB=<Lake package with Mathlib>
+SKIPPED [1] tests/checks/test_hypotheses.py:654: set REFUTO_FUZZ_LEAN=1 to run the Lean tests
+SKIPPED [1] tests/checks/test_hypotheses.py:675: set REFUTO_FUZZ_LEAN=1 to run the Lean tests
+SKIPPED [2] tests/checks/test_hypotheses.py:686: set REFUTO_FUZZ_LEAN=1 to run the Lean tests
+SKIPPED [1] tests/checks/test_hypotheses.py:714: set REFUTO_FUZZ_LEAN=1 to run the Lean tests
+SKIPPED [1] tests/checks/test_hypotheses.py:734: set REFUTO_LEAN=<lean executable> to run the local Lean tests
+SKIPPED [1] tests/checks/test_published_separation.py:31: set REFUTO_FUZZ_LEAN=1 to run the Lean tests
+SKIPPED [1] tests/checks/test_retained_theory.py:85: set REFUTO_FUZZ_LEAN=1 to run the Lean tests
+SKIPPED [2] tests/checks/test_retained_theory.py:97: set REFUTO_FUZZ_LEAN=1 to run the Lean tests
+SKIPPED [2] tests/checks/test_retained_theory.py:206: set REFUTO_FUZZ_LEAN=1 to run the Lean tests
+SKIPPED [1] tests/checks/test_retained_theory.py:290: set REFUTO_FUZZ_LEAN=1 to run the Lean tests
+SKIPPED [2] tests/checks/test_retained_theory.py:381: set REFUTO_FUZZ_LEAN=1 to run the Lean tests
+SKIPPED [1] tests/checks/test_subjects.py:245: set REFUTO_FUZZ_LEAN=1 to run the Lean tests
+SKIPPED [1] tests/cli/test_artifact_input.py:100: set REFUTO_FUZZ_LEAN=1 to run the Lean tests
+SKIPPED [1] tests/cli/test_artifact_input.py:117: set REFUTO_FUZZ_LEAN=1 to run the Lean tests
+SKIPPED [1] tests/cli/test_artifact_input.py:135: set REFUTO_FUZZ_LEAN=1 to run the Lean tests
+SKIPPED [1] tests/cli/test_artifact_input.py:157: set REFUTO_FUZZ_LEAN=1 to run the Lean tests
+SKIPPED [1] tests/cli/test_artifact_input.py:167: set REFUTO_FUZZ_LEAN=1 to run the Lean tests
+SKIPPED [1] tests/cli/test_artifact_input.py:202: set REFUTO_FUZZ_LEAN=1 to run the Lean tests
+SKIPPED [1] tests/cli/test_compile_stale.py:96: set REFUTO_FUZZ_LEAN=1 to run the Lean tests
+SKIPPED [1] tests/cli/test_compile_stale.py:158: set REFUTO_FUZZ_LEAN=1 to run the Lean tests
+SKIPPED [1] tests/cli/test_compile_stale.py:181: set REFUTO_FUZZ_LEAN=1 to run the Lean tests
+SKIPPED [1] tests/cli/test_compile_stale.py:206: set REFUTO_FUZZ_LEAN=1 to run the Lean tests
+SKIPPED [1] tests/cli/test_compile_stale.py:272: set REFUTO_FUZZ_LEAN=1 to run the Lean tests
+SKIPPED [1] tests/cli/test_compile_stale.py:291: set REFUTO_FUZZ_LEAN=1 to run the Lean tests
+SKIPPED [1] tests/cli/test_compile_stale.py:308: set REFUTO_FUZZ_LEAN=1 to run the Lean tests
+SKIPPED [1] tests/cli/test_compile_stale.py:332: set REFUTO_FUZZ_LEAN=1 to run the Lean tests
+SKIPPED [1] tests/cli/test_minimal_fixture.py:90: set REFUTO_FUZZ_LEAN=1 to run the Lean tests
+SKIPPED [1] tests/cli/test_minimal_fixture.py:127: set REFUTO_FUZZ_LEAN=1 to run the Lean tests
+SKIPPED [1] tests/cli/test_minimal_fixture.py:161: set REFUTO_FUZZ_LEAN=1 to run the Lean tests
+SKIPPED [1] tests/cli/test_minimal_fixture.py:190: set REFUTO_FUZZ_LEAN=1 to run the Lean tests
+SKIPPED [1] tests/cli/test_minimal_fixture.py:231: set REFUTO_FUZZ_LEAN=1 to run the Lean tests
+SKIPPED [1] tests/cli/test_minimal_fixture.py:251: set REFUTO_FUZZ_LEAN=1 to run the Lean tests
+SKIPPED [1] tests/cli/test_minimal_fixture.py:282: set REFUTO_FUZZ_LEAN=1 to run the Lean tests
+SKIPPED [1] tests/cli/test_minimal_fixture.py:302: set REFUTO_FUZZ_LEAN=1 to run the Lean tests
+SKIPPED [3] tests/cli/test_minimal_fixture.py:320: set REFUTO_FUZZ_LEAN=1 to run the Lean tests
+SKIPPED [3] tests/cli/test_minimal_fixture.py:365: set REFUTO_FUZZ_LEAN=1 to run the Lean tests
+SKIPPED [3] tests/cli/test_minimal_fixture.py:378: set REFUTO_FUZZ_LEAN=1 to run the Lean tests
+SKIPPED [2] tests/cli/test_minimal_fixture.py:390: set REFUTO_FUZZ_LEAN=1 to run the Lean tests
+SKIPPED [1] tests/cli/test_minimal_fixture.py:400: set REFUTO_FUZZ_LEAN=1 to run the Lean tests
+SKIPPED [1] tests/cli/test_minimal_fixture.py:429: set REFUTO_FUZZ_LEAN=1 to run the Lean tests
+SKIPPED [1] tests/cli/test_minimal_fixture.py:447: set REFUTO_FUZZ_LEAN=1 to run the Lean tests
+SKIPPED [1] tests/cli/test_minimal_fixture.py:460: set REFUTO_FUZZ_LEAN=1 to run the Lean tests
+SKIPPED [5] tests/cli/test_minimal_fixture.py:521: set REFUTO_FUZZ_LEAN=1 to run the Lean tests
+SKIPPED [1] tests/cli/test_minimal_fixture.py:559: set REFUTO_FUZZ_LEAN=1 to run the Lean tests
+SKIPPED [2] tests/cli/test_minimal_fixture.py:583: set REFUTO_FUZZ_LEAN=1 to run the Lean tests
+SKIPPED [1] tests/cli/test_minimal_fixture.py:621: set REFUTO_FUZZ_LEAN=1 to run the Lean tests
+SKIPPED [1] tests/cli/test_minimal_fixture.py:640: set REFUTO_FUZZ_LEAN=1 to run the Lean tests
+SKIPPED [1] tests/cli/test_minimal_fixture.py:660: set REFUTO_FUZZ_LEAN=1 to run the Lean tests
+SKIPPED [1] tests/cli/test_minimal_fixture.py:682: set REFUTO_FUZZ_LEAN=1 to run the Lean tests
+SKIPPED [1] tests/cli/test_minimal_fixture.py:730: set REFUTO_FUZZ_LEAN=1 to run the Lean tests
+SKIPPED [1] tests/cli/test_minimal_fixture.py:761: set REFUTO_FUZZ_LEAN=1 to run the Lean tests
+SKIPPED [1] tests/cli/test_minimal_fixture.py:785: set REFUTO_FUZZ_LEAN=1 to run the Lean tests
+SKIPPED [1] tests/cli/test_minimal_fixture.py:829: set REFUTO_FUZZ_LEAN=1 to run the Lean tests
+SKIPPED [1] tests/cli/test_minimal_fixture.py:850: set REFUTO_FUZZ_LEAN=1 to run the Lean tests
+SKIPPED [1] tests/cli/test_minimal_fixture.py:866: set REFUTO_FUZZ_LEAN=1 to run the Lean tests
+SKIPPED [1] tests/cli/test_minimal_fixture.py:889: set REFUTO_FUZZ_LEAN=1 to run the Lean tests
+SKIPPED [1] tests/cli/test_skill.py:232: set REFUTO_FUZZ_LEAN=1 to run the Lean tests
+SKIPPED [1] tests/cli/test_test_command.py:575: set REFUTO_FUZZ_LEAN=1 to run the Lean tests
+SKIPPED [1] tests/cli/test_test_command.py:627: set REFUTO_FUZZ_LEAN=1 to run the Lean tests
+SKIPPED [2] tests/install/test_wheel.py:206: set REFUTO_FUZZ_LEAN=1 to run the Lean tests
+SKIPPED [2] tests/install/test_wheel.py:249: set REFUTO_FUZZ_LEAN=1 to run the Lean tests
+SKIPPED [1] tests/install/test_wheel.py:292: set REFUTO_FUZZ_LEAN=1 to run the Lean tests
+SKIPPED [1] tests/install/test_wheel.py:307: set REFUTO_FUZZ_LEAN=1 to run the Lean tests
+SKIPPED [1] tests/kernel/test_lean.py:19: set REFUTO_FUZZ_LEAN=1 to run the Lean tests
+SKIPPED [1] tests/kernel/test_lean.py:36: set REFUTO_FUZZ_LEAN=1 to run the Lean tests
+SKIPPED [1] tests/kernel/test_lean.py:66: set REFUTO_FUZZ_LEAN=1 to run the Lean tests
+SKIPPED [1] tests/kernel/test_lean.py:88: set REFUTO_FUZZ_LEAN=1 to run the Lean tests
+SKIPPED [1] tests/kernel/test_lean.py:158: set REFUTO_FUZZ_LEAN=1 to run the Lean tests
+SKIPPED [1] tests/kernel/test_project.py:113: set REFUTO_FUZZ_LEAN=1 to run the Lean tests
+SKIPPED [1] tests/kernel/test_project.py:136: set REFUTO_FUZZ_LEAN=1 to run the Lean tests
+SKIPPED [1] tests/kernel/test_project.py:406: set REFUTO_FUZZ_LEAN=1 to run the Lean tests
+SKIPPED [1] tests/kernel/test_project.py:479: set REFUTO_FUZZ_LEAN=1 to run the Lean tests
+SKIPPED [1] tests/kernel/test_render.py:214: set REFUTO_FUZZ_LEAN=1 to run the Lean tests
+SKIPPED [3] tests/kernel/test_retain.py:92: set REFUTO_FUZZ_LEAN=1 to run the Lean tests
+SKIPPED [3] tests/kernel/test_retain.py:125: set REFUTO_FUZZ_LEAN=1 to run the Lean tests
+SKIPPED [3] tests/kernel/test_retain.py:153: set REFUTO_FUZZ_LEAN=1 to run the Lean tests
+SKIPPED [3] tests/kernel/test_retain.py:170: set REFUTO_FUZZ_LEAN=1 to run the Lean tests
+SKIPPED [1] tests/kernel/test_runtime.py:166: set REFUTO_FUZZ_LEAN=1 to run the Lean tests
+SKIPPED [1] tests/search/agent/test_session.py:214: set REFUTO_FUZZ_LEAN=1 to run the Lean tests
+SKIPPED [1] tests/search/agent/test_stage.py:418: set REFUTO_FUZZ_LEAN=1 to run the Lean tests
+SKIPPED [1] tests/search/agent/test_stage.py:445: set REFUTO_FUZZ_LEAN=1 to run the Lean tests
+SKIPPED [1] tests/search/agent/test_stage.py:487: set REFUTO_FUZZ_LEAN=1 to run the Lean tests
+SKIPPED [1] tests/search/agent/test_stage.py:525: set REFUTO_FUZZ_LEAN=1 to run the Lean tests
+SKIPPED [1] tests/search/test_catalog.py:588: set REFUTO_FUZZ_LEAN=1 to run the Lean tests
+SKIPPED [1] tests/search/test_catalog.py:666: set REFUTO_FUZZ_LEAN=1 to run the Lean tests
+SKIPPED [1] tests/search/test_catalog.py:695: set REFUTO_FUZZ_LEAN=1 to run the Lean tests
+SKIPPED [1] tests/search/test_catalog.py:758: set REFUTO_FUZZ_LEAN=1 to run the Lean tests
+SKIPPED [1] tests/search/test_certificates.py:85: set REFUTO_FUZZ_LEAN=1 to run the Lean tests
+SKIPPED [1] tests/search/test_certificates.py:97: set REFUTO_FUZZ_LEAN=1 to run the Lean tests
+SKIPPED [2] tests/search/test_certificates.py:108: set REFUTO_FUZZ_LEAN=1 to run the Lean tests
+SKIPPED [1] tests/search/test_certificates.py:126: set REFUTO_FUZZ_LEAN=1 to run the Lean tests
+SKIPPED [1] tests/search/test_certificates.py:139: set REFUTO_FUZZ_LEAN=1 to run the Lean tests
+SKIPPED [1] tests/search/test_certificates.py:154: set REFUTO_FUZZ_LEAN=1 to run the Lean tests
+SKIPPED [2] tests/search/test_certificates.py:165: set REFUTO_FUZZ_LEAN=1 to run the Lean tests
+SKIPPED [1] tests/search/test_certificates.py:179: set REFUTO_FUZZ_LEAN=1 to run the Lean tests
+SKIPPED [1] tests/search/test_loop.py:160: set REFUTO_FUZZ_LEAN=1 to run the Lean tests
+SKIPPED [1] tests/search/test_loop.py:172: set REFUTO_FUZZ_LEAN=1 to run the Lean tests
+SKIPPED [1] tests/search/test_loop.py:194: set REFUTO_FUZZ_LEAN=1 to run the Lean tests
+SKIPPED [1] tests/search/test_loop.py:212: set REFUTO_FUZZ_LEAN=1 to run the Lean tests
+SKIPPED [1] tests/search/test_loop.py:229: set REFUTO_FUZZ_LEAN=1 to run the Lean tests
+SKIPPED [1] tests/search/test_loop.py:246: set REFUTO_FUZZ_LEAN=1 to run the Lean tests
+SKIPPED [1] tests/search/test_loop.py:268: set REFUTO_FUZZ_LEAN=1 to run the Lean tests
+SKIPPED [1] tests/search/test_loop.py:538: set REFUTO_LEAN=<lean executable> to run the local Lean tests
+SKIPPED [1] tests/search/test_object_source.py:78: set REFUTO_FUZZ_LEAN=1 to run the Lean tests
+SKIPPED [1] tests/search/test_object_source.py:121: set REFUTO_FUZZ_LEAN=1 to run the Lean tests
+SKIPPED [1] tests/search/test_object_source.py:141: set REFUTO_FUZZ_LEAN=1 to run the Lean tests
+SKIPPED [1] tests/search/test_object_source.py:150: set REFUTO_FUZZ_LEAN=1 to run the Lean tests
+SKIPPED [1] tests/search/test_rejection.py:46: set REFUTO_FUZZ_LEAN=1 to run the Lean tests
+1177 passed, 176 skipped in 52.73s

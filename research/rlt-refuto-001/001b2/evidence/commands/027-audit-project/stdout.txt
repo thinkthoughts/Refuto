@@ -1,0 +1,26 @@
+run: /home/rlt/b2-ws/runs/project/run (project)
+exit 1
+  1: 4 blocking finding(s) with a certificate
+
+Thirds.Solution:Thirds.main (proved) [audited]
+  hypotheses   nothing-found
+  definitions  not-applicable
+  statement    findings
+Thirds.Solution:Thirds.zero (proved) [audited]
+  hypotheses   nothing-found
+  definitions  findings
+  statement    not-applicable
+Thirds.Open:Thirds.square_small (open) [audited]
+  hypotheses   nothing-found
+  refute       refuted
+
+blocking findings:
+  Thirds.Solution:Thirds.main statement separate mismatch separation: Reference/main_reading under edit small-rejects-1
+    certificate: /home/rlt/b2-ws/runs/project/run/subjects/0001/statement/separate/1-thirds/edits/small-rejects-1/fuzz/findings/c47bcd93469d8e90df0c3748963fcf962929120fbbdb936400edeeb9608372af.lean
+  Thirds.Solution:Thirds.main statement separate mismatch separation: Reference/main_reading under edit small-rejects-1
+    certificate: /home/rlt/b2-ws/runs/project/run/subjects/0001/statement/separate/1-thirds/edits/small-rejects-1/fuzz/findings/ae9271728919a0e04ee25ff0f1aa4873644eb07ca29141f23d10ef9d13d4583d.lean
+  Thirds.Solution:Thirds.zero definitions refute mismatch refuted: Reference/third_agrees
+    certificate: /home/rlt/b2-ws/runs/project/run/subjects/0002/definitions/search/findings/6a08943cf2effdee9d6adbee9b80a2c4c41f297edd993bf5f9ba529eb7e3e1b2.lean
+  Thirds.Open:Thirds.square_small statement refute refuted: Thirds.square_small
+    certificate: /home/rlt/b2-ws/runs/project/run/subjects/0003/statement/refute/search/findings/74641564eefea5233ae5f6cdf7cb880c5cce2c5f8fae454988ee1dda1d352ba7.lean
+  replay: refuto replay /home/rlt/b2-ws/runs/project/run

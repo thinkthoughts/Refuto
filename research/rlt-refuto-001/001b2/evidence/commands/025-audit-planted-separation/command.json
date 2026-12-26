@@ -1,0 +1,31 @@
+{
+ "name": "audit-planted-separation",
+ "argv": [
+  "uv",
+  "run",
+  "--locked",
+  "--project",
+  "/home/rlt/b2-ws/refuto/affected",
+  "refuto",
+  "audit",
+  "parity",
+  "--config",
+  "audit.toml",
+  "--run-dir",
+  "run",
+  "--max-total-time",
+  "12s",
+  "--jobs",
+  "2"
+ ],
+ "cwd": "/home/rlt/b2-ws/runs/planted-separation",
+ "exit": 0,
+ "timed_out": false,
+ "seconds": 93.39,
+ "peak_rss_mb": 2038,
+ "stdout_sha256": "fe6653f890d03dfa52dd75cecc5dfaa78cf0ac022400cfdb3ba2d3d3f0caf609",
+ "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "shell": "uv run --locked --project /home/rlt/b2-ws/refuto/affected refuto audit parity --config audit.toml --run-dir run --max-total-time 12s --jobs 2",
+ "timeout": 1200,
+ "extra_env": {}
+}

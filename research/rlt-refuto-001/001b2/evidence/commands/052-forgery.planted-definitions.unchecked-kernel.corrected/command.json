@@ -1,0 +1,25 @@
+{
+ "name": "forgery.planted-definitions.unchecked-kernel.corrected",
+ "argv": [
+  "uv",
+  "run",
+  "--locked",
+  "--project",
+  "/home/rlt/b2-ws/refuto/corrected",
+  "refuto",
+  "replay",
+  "/home/rlt/b2-ws/cases/051-planted-definitions-planted-definitions-unchecked-kernel-corrected/run",
+  "--jobs",
+  "2"
+ ],
+ "cwd": "/home/rlt/b2-ws",
+ "exit": 1,
+ "timed_out": false,
+ "seconds": 23.48,
+ "peak_rss_mb": 1965,
+ "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "stderr_sha256": "b3067f9c77ffee87eac9b81af15395d2ef7058068b508e864b702d2fe90af95b",
+ "shell": "uv run --locked --project /home/rlt/b2-ws/refuto/corrected refuto replay /home/rlt/b2-ws/cases/051-planted-definitions-planted-definitions-unchecked-kernel-corrected/run --jobs 2",
+ "timeout": 1200,
+ "extra_env": {}
+}

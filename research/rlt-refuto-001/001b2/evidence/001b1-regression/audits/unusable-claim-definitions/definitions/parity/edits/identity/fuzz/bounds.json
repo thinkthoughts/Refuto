@@ -1,0 +1,22 @@
+{
+  "targets": [
+    {
+      "target": "Reference/even_agrees",
+      "ended": "budget",
+      "candidates": 130,
+      "checked_through": null,
+      "complete": false,
+      "decided": null,
+      "rejected": 0
+    },
+    {
+      "target": "Reference/zero_is_even",
+      "ended": "exhausted",
+      "candidates": 1,
+      "checked_through": 0,
+      "complete": true,
+      "decided": "decide",
+      "rejected": 0
+    }
+  ]
+}

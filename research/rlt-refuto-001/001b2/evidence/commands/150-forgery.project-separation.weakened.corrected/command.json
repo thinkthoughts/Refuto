@@ -1,0 +1,25 @@
+{
+ "name": "forgery.project-separation.weakened.corrected",
+ "argv": [
+  "uv",
+  "run",
+  "--locked",
+  "--project",
+  "/home/rlt/b2-ws/refuto/corrected",
+  "refuto",
+  "replay",
+  "/home/rlt/b2-ws/cases/149-project-project-separation-weakened-corrected/run",
+  "--jobs",
+  "2"
+ ],
+ "cwd": "/home/rlt/b2-ws",
+ "exit": 1,
+ "timed_out": false,
+ "seconds": 42.24,
+ "peak_rss_mb": 1955,
+ "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "stderr_sha256": "4647aebfa637b49f556920a649db2214a849926f543053d1261cb63fa7303f37",
+ "shell": "uv run --locked --project /home/rlt/b2-ws/refuto/corrected refuto replay /home/rlt/b2-ws/cases/149-project-project-separation-weakened-corrected/run --jobs 2",
+ "timeout": 1200,
+ "extra_env": {}
+}

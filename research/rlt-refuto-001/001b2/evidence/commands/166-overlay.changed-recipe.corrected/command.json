@@ -1,0 +1,25 @@
+{
+ "name": "overlay.changed-recipe.corrected",
+ "argv": [
+  "uv",
+  "run",
+  "--locked",
+  "--project",
+  "/home/rlt/b2-ws/refuto/corrected",
+  "refuto",
+  "replay",
+  "/home/rlt/b2-ws/cases/165-planted-definitions-changed-recipe-corrected/run",
+  "--jobs",
+  "2"
+ ],
+ "cwd": "/home/rlt/b2-ws",
+ "exit": 1,
+ "timed_out": false,
+ "seconds": 10.82,
+ "peak_rss_mb": 1805,
+ "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "stderr_sha256": "c876c334983fcf4c490247fc3fa70d7f90d144650c8e8aa6ef1daec14e2c3117",
+ "shell": "uv run --locked --project /home/rlt/b2-ws/refuto/corrected refuto replay /home/rlt/b2-ws/cases/165-planted-definitions-changed-recipe-corrected/run --jobs 2",
+ "timeout": 1200,
+ "extra_env": {}
+}

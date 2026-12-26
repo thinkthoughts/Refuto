@@ -1,0 +1,22 @@
+{
+ "name": "clone-affected",
+ "argv": [
+  "git",
+  "clone",
+  "--quiet",
+  "--no-local",
+  "--no-checkout",
+  "/home/rlt/b2-ws/refuto/corrected",
+  "/home/rlt/b2-ws/refuto/affected"
+ ],
+ "cwd": "/home/rlt/b2-ws",
+ "exit": 0,
+ "timed_out": false,
+ "seconds": 0.07,
+ "peak_rss_mb": 0,
+ "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "shell": "git clone --quiet --no-local --no-checkout /home/rlt/b2-ws/refuto/corrected /home/rlt/b2-ws/refuto/affected",
+ "timeout": 600,
+ "extra_env": {}
+}

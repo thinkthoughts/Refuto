@@ -1,0 +1,24 @@
+{
+ "name": "result-control",
+ "argv": [
+  "uv",
+  "run",
+  "--locked",
+  "--project",
+  "/home/rlt/b2-ws/b1/refuto/pr4",
+  "refuto",
+  "result",
+  "/home/rlt/b2-ws/b1/control/run",
+  "--json"
+ ],
+ "cwd": "/home/rlt/b2-ws/b1/control",
+ "exit": 0,
+ "timed_out": false,
+ "seconds": 1.22,
+ "peak_rss_mb": 75,
+ "stdout_sha256": "e273cdb7577150da9245bbeccac3f66a5c905b1d169a50dd4bf54bd1e9934a95",
+ "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "shell": "uv run --locked --project /home/rlt/b2-ws/b1/refuto/pr4 refuto result /home/rlt/b2-ws/b1/control/run --json",
+ "timeout": 600,
+ "extra_env": {}
+}

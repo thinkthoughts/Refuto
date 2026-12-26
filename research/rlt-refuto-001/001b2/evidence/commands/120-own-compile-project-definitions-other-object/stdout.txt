@@ -1,0 +1,11 @@
+/w/RltCertificate.lean:37:8: warning: declaration uses `sorry`
+/w/RltCertificate.lean:39:8: warning: declaration uses `sorry`
+/w/RltCertificate.lean:50:30: warning: This simp argument is unused:
+  Thirds.Small
+
+Hint: Omit it from the simp argument list.
+  [apply] simp at *
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Refuto.Fuzz.Cand.c6a08943cf2effdee9d6adbee' depends on axioms: [propext, Quot.sound]
+refuto.kernel	Refuto.Fuzz.Cand.c6a08943cf2effdee9d6adbee	true

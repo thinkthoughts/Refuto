@@ -1,0 +1,27 @@
+{
+ "name": "infrastructure.no-sandbox.corrected",
+ "argv": [
+  "uv",
+  "run",
+  "--locked",
+  "--project",
+  "/home/rlt/b2-ws/refuto/corrected",
+  "refuto",
+  "replay",
+  "/home/rlt/b2-ws/cases/174-planted-definitions-no-sandbox/run",
+  "--jobs",
+  "2"
+ ],
+ "cwd": "/home/rlt/b2-ws",
+ "exit": 2,
+ "timed_out": false,
+ "seconds": 1.22,
+ "peak_rss_mb": 78,
+ "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "stderr_sha256": "f0de8052bff663ac3081d33403805665e10f10010bdb417e4abcabd4dd21a6ff",
+ "shell": "uv run --locked --project /home/rlt/b2-ws/refuto/corrected refuto replay /home/rlt/b2-ws/cases/174-planted-definitions-no-sandbox/run --jobs 2",
+ "timeout": 1200,
+ "extra_env": {
+  "REFUTO_STAGE0_RUNTIME": "rlt-unavailable"
+ }
+}

@@ -1,0 +1,2 @@
+/home/rlt/b2-ws/b1/tampered-weakened-goal: parity: definitions: edit accepts-odd: certificate 88169d89fa87e89b5e985baa4c6b5cc4036ef7e7e1d7f91f2437011fcbaf26bb replayed as error: certificate verification failed: candidate does not establish expected goal: (kernel) declaration type mismatch, 'Refuto.Fuzz.Cand.c88169d89fa87e89b5e985baa' has type True but it is expected to have type (∀ (n : ℕ), Parity.IsEven n ↔ ¬n % 2 = 1) → False
+Replayed: the search certificates. Not replayed: the certificates of step 1 and of proved readings.

@@ -1,0 +1,2 @@
+/home/rlt/b2-ws/cases/158-planted-definitions-recorded-object-affected/run: parity: definitions: edit accepts-odd: certificate c6c722d48ae76abf7739d0d014039b5e54124990f3db803d26b971df0582a1b5 does not match its recorded candidate, whose key is 34f4f9b979ae90190e997354be5b5cc6e6a4fb6497480f5121652e805c3c257e
+Replayed: the search certificates. Not replayed: the certificates of step 1 and of proved readings.

@@ -1,0 +1,71 @@
+Traceback (most recent call last):
+  File "/home/rlt/b2-ws/refuto/affected/.venv/bin/refuto", line 10, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "/home/rlt/b2-ws/refuto/affected/src/refuto/cli/__init__.py", line 91, in main
+    return invoke(_app, argv)
+  File "/home/rlt/b2-ws/refuto/affected/src/refuto/cli/__init__.py", line 71, in invoke
+    status: int = command.invoke(ctx)
+                  ~~~~~~~~~~~~~~^^^^^
+  File "/home/rlt/b2-ws/refuto/affected/.venv/lib/python3.14/site-packages/typer/core.py", line 1227, in invoke
+    return _process_result(sub_ctx.command.invoke(sub_ctx))
+                           ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "/home/rlt/b2-ws/refuto/affected/.venv/lib/python3.14/site-packages/typer/_click/core.py", line 748, in invoke
+    return ctx.invoke(self.callback, **ctx.params)
+           ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/rlt/b2-ws/refuto/affected/.venv/lib/python3.14/site-packages/typer/_click/core.py", line 490, in invoke
+    return callback(*args, **kwargs)
+  File "/home/rlt/b2-ws/refuto/affected/.venv/lib/python3.14/site-packages/typer/main.py", line 1445, in wrapper
+    return callback(**use_params)
+  File "/home/rlt/b2-ws/refuto/affected/src/refuto/cli/audit.py", line 548, in replay
+    outcome = replay_project(run_dir, jobs if jobs is not None else 8)
+  File "/home/rlt/b2-ws/refuto/affected/src/refuto/audit/replay.py", line 823, in replay
+    failures = _replay_subjects(out, state, project, lean, jobs, Path(tmp))
+  File "/home/rlt/b2-ws/refuto/affected/src/refuto/audit/replay.py", line 856, in _replay_subjects
+    failures += _replay_proved(
+                ~~~~~~~~~~~~~~^
+        out, path, entry.run, project, lean, jobs, refs, shapes, worker.config, work,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        challenges=selected.declaration.challenge_modules,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        spelling=selected.spelling, declarations=worker.declarations, tactic_imports=worker.tactic_imports,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        foreign_axioms=selected.foreign_axioms)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/rlt/b2-ws/refuto/affected/src/refuto/audit/replay.py", line 261, in _replay_proved
+    failures += replay_failures(run, separate, _recheck(
+                                               ~~~~~~~~^
+        out, fuzz, lean, jobs, {key: allowed[key] for key in selected}, overlay=overlay,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        config=edit.search_config, expected=expected), edit=edit.id)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/rlt/b2-ws/refuto/affected/src/refuto/audit/replay.py", line 129, in _recheck
+    loop.recheck(path, lean, overlay, jobs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/rlt/b2-ws/refuto/affected/src/refuto/search/loop.py", line 679, in recheck
+    rows = list(pool.map(replay, sorted((run_dir / "findings").glob("*.lean"))))
+  File "/home/rlt/.local/share/uv/python/cpython-3.14.6-linux-x86_64-gnu/lib/python3.14/concurrent/futures/_base.py", line 645, in result_iterator
+    yield _result_or_cancel(fs.pop())
+          ~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "/home/rlt/.local/share/uv/python/cpython-3.14.6-linux-x86_64-gnu/lib/python3.14/concurrent/futures/_base.py", line 312, in _result_or_cancel
+    return fut.result(timeout)
+           ~~~~~~~~~~^^^^^^^^^
+  File "/home/rlt/.local/share/uv/python/cpython-3.14.6-linux-x86_64-gnu/lib/python3.14/concurrent/futures/_base.py", line 454, in result
+    return self.__get_result()
+           ~~~~~~~~~~~~~~~~~^^
+  File "/home/rlt/.local/share/uv/python/cpython-3.14.6-linux-x86_64-gnu/lib/python3.14/concurrent/futures/_base.py", line 396, in __get_result
+    raise self._exception
+  File "/home/rlt/.local/share/uv/python/cpython-3.14.6-linux-x86_64-gnu/lib/python3.14/concurrent/futures/thread.py", line 86, in run
+    result = ctx.run(self.task)
+  File "/home/rlt/.local/share/uv/python/cpython-3.14.6-linux-x86_64-gnu/lib/python3.14/concurrent/futures/thread.py", line 73, in run
+    return fn(*args, **kwargs)
+  File "/home/rlt/b2-ws/refuto/affected/src/refuto/search/loop.py", line 675, in replay
+    status, detail = _replay(run_dir, lean, overlay, cert.stem, cert.read_text())
+                     ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/rlt/b2-ws/refuto/affected/src/refuto/search/loop.py", line 460, in _replay
+    if not reached(res, f"{KERNEL_REPORT}{name}\t", job / "lean.log") or res.returncode != 0:
+           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/rlt/b2-ws/refuto/affected/src/refuto/kernel/lean.py", line 270, in reached
+    raise LeanInvocationError(
+        f"Lean exited with status {res.returncode} before the end of its file; see {log}")
+refuto.kernel.lean.LeanInvocationError: Lean exited with status 1 before the end of its file; see /home/rlt/b2-ws/cases/170-project-damaged-project-separation-affected/run/subjects/0001/statement/separate/1-thirds/edits/small-rejects-1/fuzz/recheck/ae9271728919a0e04ee25ff0f1aa4873644eb07ca29141f23d10ef9d13d4583d/lean.log

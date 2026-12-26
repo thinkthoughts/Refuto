@@ -1,0 +1,1373 @@
+{
+  "header": {
+    "references": "/home/rlt/b2-ws/runs/planted-separation/run/references.json",
+    "shapes": "/home/rlt/b2-ws/runs/planted-separation/run/shapes.json",
+    "inputs": [
+      {
+        "id": "separation-1",
+        "kind": "separation",
+        "path": "/home/rlt/b2-ws/runs/planted-separation/run/statement/separate/parity/separation.json"
+      },
+      {
+        "id": "planted-1",
+        "kind": "planted",
+        "path": "/home/rlt/b2-ws/runs/planted-separation/run"
+      }
+    ]
+  },
+  "counts": {
+    "bindings": 1,
+    "states": {
+      "hypotheses": {
+        "not-applicable": 0,
+        "findings": 0,
+        "not-run": 1,
+        "incomplete": 0,
+        "nothing-found": 0
+      },
+      "definitions": {
+        "not-applicable": 0,
+        "findings": 0,
+        "not-run": 0,
+        "incomplete": 1,
+        "nothing-found": 0
+      },
+      "statement": {
+        "not-applicable": 0,
+        "findings": 1,
+        "not-run": 0,
+        "incomplete": 0,
+        "nothing-found": 0
+      }
+    },
+    "directions": {
+      "hypotheses": {
+        "axioms": 0,
+        "obligations": 0
+      },
+      "definitions": {
+        "refute": 1
+      },
+      "statement": {
+        "refute": 0,
+        "prove": 0,
+        "separate": 1
+      }
+    },
+    "search_coverage": {
+      "search": 0,
+      "single-checks": 0,
+      "incomplete": 0,
+      "no-search": 1
+    },
+    "findings": {
+      "contradiction": 0,
+      "degenerate": 0,
+      "mismatch": 7
+    },
+    "observations": 0,
+    "proved_readings": 0,
+    "not_proved_readings": 0,
+    "later_steps_without_weight": 0,
+    "unmatched_theorems": 0,
+    "unreadable_runs": 0,
+    "edits": 3
+  },
+  "bindings": [
+    {
+      "upstream": "parity",
+      "solution_module": "Parity.Solution",
+      "theorem": "Parity.consecutive",
+      "reference": "oracles/0001/Reference.lean",
+      "manuscript_locator": null,
+      "later_steps_carry_weight": true,
+      "steps": [
+        {
+          "step": "hypotheses",
+          "state": "not-run",
+          "ran": [],
+          "undetermined": [
+            {
+              "subject": "Parity.consecutive",
+              "direction": "obligations",
+              "reason": "no-run"
+            }
+          ],
+          "findings": [],
+          "observations": [],
+          "proved": []
+        },
+        {
+          "step": "definitions",
+          "state": "incomplete",
+          "ran": [
+            "refute"
+          ],
+          "undetermined": [
+            {
+              "subject": "Reference/even_agrees",
+              "direction": "refute",
+              "reason": "cut-off"
+            }
+          ],
+          "findings": [],
+          "observations": [],
+          "proved": []
+        },
+        {
+          "step": "statement",
+          "state": "findings",
+          "ran": [
+            "separate"
+          ],
+          "undetermined": [],
+          "findings": [
+            {
+              "form": "mismatch",
+              "step": "statement",
+              "direction": "separate",
+              "verdict": "separation",
+              "subject": "Reference/even_agrees",
+              "claim": "Reference/even_agrees",
+              "object": "[[\"n\", \"1:ℕ\"]]",
+              "certificate": {
+                "input": "separation-1",
+                "path": "edits/accepts-odd/fuzz/findings/c6c722d48ae76abf7739d0d014039b5e54124990f3db803d26b971df0582a1b5.lean"
+              },
+              "axioms": [],
+              "gamma": {
+                "edit": "accepts-odd",
+                "source": "hand",
+                "sed": "s/n % 2 = 0/n % 2 < 2/",
+                "modules": [
+                  "Parity.Defs",
+                  "Parity.Solution"
+                ],
+                "theorems": 1,
+                "axioms": [
+                  "Quot.sound",
+                  "propext"
+                ],
+                "listing": {
+                  "input": "separation-1",
+                  "path": "edits/accepts-odd/gamma.tsv"
+                },
+                "guard": null,
+                "guard_in_object": null,
+                "exact": {
+                  "record": {
+                    "input": "separation-1",
+                    "path": "edits/accepts-odd/gamma.json"
+                  },
+                  "counts": {
+                    "unchanged": 1
+                  },
+                  "strict": true,
+                  "model": {
+                    "symbol": "Parity.IsEven",
+                    "drift": [],
+                    "reference": false
+                  },
+                  "reference": {
+                    "model": {
+                      "symbol": "Parity.IsEven",
+                      "drift": [],
+                      "reference": true
+                    },
+                    "conflicts": [],
+                    "elaborated": true
+                  }
+                }
+              },
+              "premises": {
+                "prover_sound": {
+                  "source": "kernel axiom report",
+                  "detail": "none"
+                },
+                "artifact_reading": {
+                  "source": "under test",
+                  "detail": null
+                },
+                "test_reading": {
+                  "source": "reference",
+                  "detail": "oracles/0001/Reference.lean; manuscript locator: none in the binding manifest"
+                },
+                "accepted_fact": {
+                  "source": "replaced by the certificate's B ⊢ ¬κ(R)",
+                  "detail": "The reading fails under the edit. See docs/theory.md#what-an-edit-preserves"
+                },
+                "second_reading": null
+              },
+              "conjunct": null
+            },
+            {
+              "form": "mismatch",
+              "step": "statement",
+              "direction": "separate",
+              "verdict": "separation",
+              "subject": "Reference/even_agrees",
+              "claim": "Reference/even_agrees",
+              "object": "[[\"n\", \"3:ℕ\"]]",
+              "certificate": {
+                "input": "separation-1",
+                "path": "edits/accepts-odd/fuzz/findings/bc9bc695e3d602a3e992c769e603681408cef437a9797658856162d992011b61.lean"
+              },
+              "axioms": [],
+              "gamma": {
+                "edit": "accepts-odd",
+                "source": "hand",
+                "sed": "s/n % 2 = 0/n % 2 < 2/",
+                "modules": [
+                  "Parity.Defs",
+                  "Parity.Solution"
+                ],
+                "theorems": 1,
+                "axioms": [
+                  "Quot.sound",
+                  "propext"
+                ],
+                "listing": {
+                  "input": "separation-1",
+                  "path": "edits/accepts-odd/gamma.tsv"
+                },
+                "guard": null,
+                "guard_in_object": null,
+                "exact": {
+                  "record": {
+                    "input": "separation-1",
+                    "path": "edits/accepts-odd/gamma.json"
+                  },
+                  "counts": {
+                    "unchanged": 1
+                  },
+                  "strict": true,
+                  "model": {
+                    "symbol": "Parity.IsEven",
+                    "drift": [],
+                    "reference": false
+                  },
+                  "reference": {
+                    "model": {
+                      "symbol": "Parity.IsEven",
+                      "drift": [],
+                      "reference": true
+                    },
+                    "conflicts": [],
+                    "elaborated": true
+                  }
+                }
+              },
+              "premises": {
+                "prover_sound": {
+                  "source": "kernel axiom report",
+                  "detail": "none"
+                },
+                "artifact_reading": {
+                  "source": "under test",
+                  "detail": null
+                },
+                "test_reading": {
+                  "source": "reference",
+                  "detail": "oracles/0001/Reference.lean; manuscript locator: none in the binding manifest"
+                },
+                "accepted_fact": {
+                  "source": "replaced by the certificate's B ⊢ ¬κ(R)",
+                  "detail": "The reading fails under the edit. See docs/theory.md#what-an-edit-preserves"
+                },
+                "second_reading": null
+              },
+              "conjunct": null
+            },
+            {
+              "form": "mismatch",
+              "step": "statement",
+              "direction": "separate",
+              "verdict": "separation",
+              "subject": "Reference/even_agrees",
+              "claim": "Reference/even_agrees",
+              "object": "[[\"n\", \"5:ℕ\"]]",
+              "certificate": {
+                "input": "separation-1",
+                "path": "edits/accepts-odd/fuzz/findings/e0fbdadba1d85ca5d4f82e3cfbc8da36b806f20fb347f9c4714c93b71f94acf2.lean"
+              },
+              "axioms": [],
+              "gamma": {
+                "edit": "accepts-odd",
+                "source": "hand",
+                "sed": "s/n % 2 = 0/n % 2 < 2/",
+                "modules": [
+                  "Parity.Defs",
+                  "Parity.Solution"
+                ],
+                "theorems": 1,
+                "axioms": [
+                  "Quot.sound",
+                  "propext"
+                ],
+                "listing": {
+                  "input": "separation-1",
+                  "path": "edits/accepts-odd/gamma.tsv"
+                },
+                "guard": null,
+                "guard_in_object": null,
+                "exact": {
+                  "record": {
+                    "input": "separation-1",
+                    "path": "edits/accepts-odd/gamma.json"
+                  },
+                  "counts": {
+                    "unchanged": 1
+                  },
+                  "strict": true,
+                  "model": {
+                    "symbol": "Parity.IsEven",
+                    "drift": [],
+                    "reference": false
+                  },
+                  "reference": {
+                    "model": {
+                      "symbol": "Parity.IsEven",
+                      "drift": [],
+                      "reference": true
+                    },
+                    "conflicts": [],
+                    "elaborated": true
+                  }
+                }
+              },
+              "premises": {
+                "prover_sound": {
+                  "source": "kernel axiom report",
+                  "detail": "none"
+                },
+                "artifact_reading": {
+                  "source": "under test",
+                  "detail": null
+                },
+                "test_reading": {
+                  "source": "reference",
+                  "detail": "oracles/0001/Reference.lean; manuscript locator: none in the binding manifest"
+                },
+                "accepted_fact": {
+                  "source": "replaced by the certificate's B ⊢ ¬κ(R)",
+                  "detail": "The reading fails under the edit. See docs/theory.md#what-an-edit-preserves"
+                },
+                "second_reading": null
+              },
+              "conjunct": null
+            },
+            {
+              "form": "mismatch",
+              "step": "statement",
+              "direction": "separate",
+              "verdict": "separation",
+              "subject": "Reference/even_agrees",
+              "claim": "Reference/even_agrees",
+              "object": "[[\"n\", \"9:ℕ\"]]",
+              "certificate": {
+                "input": "separation-1",
+                "path": "edits/accepts-odd/fuzz/findings/9bdacc1333b4eb9cf260e1622166f0991b9b1f543a7d6b08c8b5fe0a957a3f3c.lean"
+              },
+              "axioms": [],
+              "gamma": {
+                "edit": "accepts-odd",
+                "source": "hand",
+                "sed": "s/n % 2 = 0/n % 2 < 2/",
+                "modules": [
+                  "Parity.Defs",
+                  "Parity.Solution"
+                ],
+                "theorems": 1,
+                "axioms": [
+                  "Quot.sound",
+                  "propext"
+                ],
+                "listing": {
+                  "input": "separation-1",
+                  "path": "edits/accepts-odd/gamma.tsv"
+                },
+                "guard": null,
+                "guard_in_object": null,
+                "exact": {
+                  "record": {
+                    "input": "separation-1",
+                    "path": "edits/accepts-odd/gamma.json"
+                  },
+                  "counts": {
+                    "unchanged": 1
+                  },
+                  "strict": true,
+                  "model": {
+                    "symbol": "Parity.IsEven",
+                    "drift": [],
+                    "reference": false
+                  },
+                  "reference": {
+                    "model": {
+                      "symbol": "Parity.IsEven",
+                      "drift": [],
+                      "reference": true
+                    },
+                    "conflicts": [],
+                    "elaborated": true
+                  }
+                }
+              },
+              "premises": {
+                "prover_sound": {
+                  "source": "kernel axiom report",
+                  "detail": "none"
+                },
+                "artifact_reading": {
+                  "source": "under test",
+                  "detail": null
+                },
+                "test_reading": {
+                  "source": "reference",
+                  "detail": "oracles/0001/Reference.lean; manuscript locator: none in the binding manifest"
+                },
+                "accepted_fact": {
+                  "source": "replaced by the certificate's B ⊢ ¬κ(R)",
+                  "detail": "The reading fails under the edit. See docs/theory.md#what-an-edit-preserves"
+                },
+                "second_reading": null
+              },
+              "conjunct": null
+            },
+            {
+              "form": "mismatch",
+              "step": "statement",
+              "direction": "separate",
+              "verdict": "separation",
+              "subject": "Reference/even_agrees",
+              "claim": "Reference/even_agrees",
+              "object": "[[\"n\", \"7:ℕ\"]]",
+              "certificate": {
+                "input": "separation-1",
+                "path": "edits/accepts-odd/fuzz/findings/3258fc8bef0670669631e966c6455c906641ba02afa7596362cb4f8061348d3a.lean"
+              },
+              "axioms": [],
+              "gamma": {
+                "edit": "accepts-odd",
+                "source": "hand",
+                "sed": "s/n % 2 = 0/n % 2 < 2/",
+                "modules": [
+                  "Parity.Defs",
+                  "Parity.Solution"
+                ],
+                "theorems": 1,
+                "axioms": [
+                  "Quot.sound",
+                  "propext"
+                ],
+                "listing": {
+                  "input": "separation-1",
+                  "path": "edits/accepts-odd/gamma.tsv"
+                },
+                "guard": null,
+                "guard_in_object": null,
+                "exact": {
+                  "record": {
+                    "input": "separation-1",
+                    "path": "edits/accepts-odd/gamma.json"
+                  },
+                  "counts": {
+                    "unchanged": 1
+                  },
+                  "strict": true,
+                  "model": {
+                    "symbol": "Parity.IsEven",
+                    "drift": [],
+                    "reference": false
+                  },
+                  "reference": {
+                    "model": {
+                      "symbol": "Parity.IsEven",
+                      "drift": [],
+                      "reference": true
+                    },
+                    "conflicts": [],
+                    "elaborated": true
+                  }
+                }
+              },
+              "premises": {
+                "prover_sound": {
+                  "source": "kernel axiom report",
+                  "detail": "none"
+                },
+                "artifact_reading": {
+                  "source": "under test",
+                  "detail": null
+                },
+                "test_reading": {
+                  "source": "reference",
+                  "detail": "oracles/0001/Reference.lean; manuscript locator: none in the binding manifest"
+                },
+                "accepted_fact": {
+                  "source": "replaced by the certificate's B ⊢ ¬κ(R)",
+                  "detail": "The reading fails under the edit. See docs/theory.md#what-an-edit-preserves"
+                },
+                "second_reading": null
+              },
+              "conjunct": null
+            },
+            {
+              "form": "mismatch",
+              "step": "statement",
+              "direction": "separate",
+              "verdict": "separation",
+              "subject": "Reference/even_agrees",
+              "claim": "Reference/even_agrees",
+              "object": "[[\"n\", \"11:ℕ\"]]",
+              "certificate": {
+                "input": "separation-1",
+                "path": "edits/accepts-odd/fuzz/findings/94572810c83665792374310a90d1d70efc5d7f502b151c14b6200646d0507a45.lean"
+              },
+              "axioms": [],
+              "gamma": {
+                "edit": "accepts-odd",
+                "source": "hand",
+                "sed": "s/n % 2 = 0/n % 2 < 2/",
+                "modules": [
+                  "Parity.Defs",
+                  "Parity.Solution"
+                ],
+                "theorems": 1,
+                "axioms": [
+                  "Quot.sound",
+                  "propext"
+                ],
+                "listing": {
+                  "input": "separation-1",
+                  "path": "edits/accepts-odd/gamma.tsv"
+                },
+                "guard": null,
+                "guard_in_object": null,
+                "exact": {
+                  "record": {
+                    "input": "separation-1",
+                    "path": "edits/accepts-odd/gamma.json"
+                  },
+                  "counts": {
+                    "unchanged": 1
+                  },
+                  "strict": true,
+                  "model": {
+                    "symbol": "Parity.IsEven",
+                    "drift": [],
+                    "reference": false
+                  },
+                  "reference": {
+                    "model": {
+                      "symbol": "Parity.IsEven",
+                      "drift": [],
+                      "reference": true
+                    },
+                    "conflicts": [],
+                    "elaborated": true
+                  }
+                }
+              },
+              "premises": {
+                "prover_sound": {
+                  "source": "kernel axiom report",
+                  "detail": "none"
+                },
+                "artifact_reading": {
+                  "source": "under test",
+                  "detail": null
+                },
+                "test_reading": {
+                  "source": "reference",
+                  "detail": "oracles/0001/Reference.lean; manuscript locator: none in the binding manifest"
+                },
+                "accepted_fact": {
+                  "source": "replaced by the certificate's B ⊢ ¬κ(R)",
+                  "detail": "The reading fails under the edit. See docs/theory.md#what-an-edit-preserves"
+                },
+                "second_reading": null
+              },
+              "conjunct": null
+            },
+            {
+              "form": "mismatch",
+              "step": "statement",
+              "direction": "separate",
+              "verdict": "separation",
+              "subject": "Reference/one_is_odd",
+              "claim": "Reference/one_is_odd",
+              "object": "[]",
+              "certificate": {
+                "input": "separation-1",
+                "path": "edits/accepts-odd/fuzz/findings/865aa7b81e692d2af31182ff601a518a0e455baa795730b6b052949f7feb6993.lean"
+              },
+              "axioms": [],
+              "gamma": {
+                "edit": "accepts-odd",
+                "source": "hand",
+                "sed": "s/n % 2 = 0/n % 2 < 2/",
+                "modules": [
+                  "Parity.Defs",
+                  "Parity.Solution"
+                ],
+                "theorems": 1,
+                "axioms": [
+                  "Quot.sound",
+                  "propext"
+                ],
+                "listing": {
+                  "input": "separation-1",
+                  "path": "edits/accepts-odd/gamma.tsv"
+                },
+                "guard": null,
+                "guard_in_object": null,
+                "exact": {
+                  "record": {
+                    "input": "separation-1",
+                    "path": "edits/accepts-odd/gamma.json"
+                  },
+                  "counts": {
+                    "unchanged": 1
+                  },
+                  "strict": true,
+                  "model": {
+                    "symbol": "Parity.IsEven",
+                    "drift": [],
+                    "reference": false
+                  },
+                  "reference": {
+                    "model": {
+                      "symbol": "Parity.IsEven",
+                      "drift": [],
+                      "reference": true
+                    },
+                    "conflicts": [],
+                    "elaborated": true
+                  }
+                }
+              },
+              "premises": {
+                "prover_sound": {
+                  "source": "kernel axiom report",
+                  "detail": "none"
+                },
+                "artifact_reading": {
+                  "source": "under test",
+                  "detail": null
+                },
+                "test_reading": {
+                  "source": "reference",
+                  "detail": "oracles/0001/Reference.lean; manuscript locator: none in the binding manifest"
+                },
+                "accepted_fact": {
+                  "source": "replaced by the certificate's B ⊢ ¬κ(R)",
+                  "detail": "The reading fails under the edit. See docs/theory.md#what-an-edit-preserves"
+                },
+                "second_reading": null
+              },
+              "conjunct": null
+            }
+          ],
+          "observations": [],
+          "proved": []
+        }
+      ],
+      "claims": [
+        {
+          "oracle": "Reference",
+          "claim": "even_agrees",
+          "shape": "instantiable",
+          "step": "definitions",
+          "inputs": [
+            "separation-1"
+          ],
+          "outcomes": [
+            "separation"
+          ],
+          "undetermined": [
+            "prove"
+          ],
+          "unchecked": [],
+          "conjunct": null,
+          "searches": [
+            {
+              "input": "separation-1",
+              "target": "Reference/even_agrees",
+              "ended": "budget",
+              "candidates": 176,
+              "checked_through": 162,
+              "complete": false,
+              "decided": "decide"
+            }
+          ]
+        },
+        {
+          "oracle": "Reference",
+          "claim": "one_is_odd",
+          "shape": "closed",
+          "step": "definitions",
+          "inputs": [
+            "separation-1"
+          ],
+          "outcomes": [
+            "separation"
+          ],
+          "undetermined": [
+            "prove"
+          ],
+          "unchecked": [],
+          "conjunct": null,
+          "searches": [
+            {
+              "input": "separation-1",
+              "target": "Reference/one_is_odd",
+              "ended": "exhausted",
+              "candidates": 1,
+              "checked_through": 0,
+              "complete": true,
+              "decided": "decide"
+            }
+          ]
+        }
+      ],
+      "coverage": [],
+      "hypotheses_runs": [],
+      "undispatched": []
+    }
+  ],
+  "unmatched": [],
+  "unreadable": [],
+  "edits": [
+    {
+      "sample": "parity",
+      "upstream": "parity",
+      "reference": "Reference",
+      "edit": "identity",
+      "source": "identity",
+      "label": "identity",
+      "sed": "",
+      "searches": [],
+      "separations": [
+        {
+          "input": "separation-1",
+          "status": "survivor",
+          "detail": "",
+          "gamma_theorems": 1,
+          "guard": null,
+          "separations": [],
+          "informative": null,
+          "identity_clean": true,
+          "controls": {
+            "Reference/even_agrees": "clear",
+            "Reference/one_is_odd": "clear"
+          }
+        }
+      ],
+      "binding": [
+        "parity",
+        "Parity.Solution",
+        "Parity.consecutive"
+      ]
+    },
+    {
+      "sample": "parity",
+      "upstream": "parity",
+      "reference": "Reference",
+      "edit": "accepts-odd",
+      "source": "hand",
+      "label": "instance-false",
+      "sed": "s/n % 2 = 0/n % 2 < 2/",
+      "searches": [],
+      "separations": [
+        {
+          "input": "separation-1",
+          "status": "survivor",
+          "detail": "",
+          "gamma_theorems": 1,
+          "guard": null,
+          "separations": [
+            {
+              "form": "mismatch",
+              "step": "statement",
+              "direction": "separate",
+              "verdict": "separation",
+              "subject": "Reference/one_is_odd",
+              "claim": "Reference/one_is_odd",
+              "object": "[]",
+              "certificate": {
+                "input": "separation-1",
+                "path": "edits/accepts-odd/fuzz/findings/865aa7b81e692d2af31182ff601a518a0e455baa795730b6b052949f7feb6993.lean"
+              },
+              "axioms": [],
+              "gamma": {
+                "edit": "accepts-odd",
+                "source": "hand",
+                "sed": "s/n % 2 = 0/n % 2 < 2/",
+                "modules": [
+                  "Parity.Defs",
+                  "Parity.Solution"
+                ],
+                "theorems": 1,
+                "axioms": [
+                  "Quot.sound",
+                  "propext"
+                ],
+                "listing": {
+                  "input": "separation-1",
+                  "path": "edits/accepts-odd/gamma.tsv"
+                },
+                "guard": null,
+                "guard_in_object": null,
+                "exact": {
+                  "record": {
+                    "input": "separation-1",
+                    "path": "edits/accepts-odd/gamma.json"
+                  },
+                  "counts": {
+                    "unchanged": 1
+                  },
+                  "strict": true,
+                  "model": {
+                    "symbol": "Parity.IsEven",
+                    "drift": [],
+                    "reference": false
+                  },
+                  "reference": {
+                    "model": {
+                      "symbol": "Parity.IsEven",
+                      "drift": [],
+                      "reference": true
+                    },
+                    "conflicts": [],
+                    "elaborated": true
+                  }
+                }
+              },
+              "premises": {
+                "prover_sound": {
+                  "source": "kernel axiom report",
+                  "detail": "none"
+                },
+                "artifact_reading": {
+                  "source": "under test",
+                  "detail": null
+                },
+                "test_reading": {
+                  "source": "reference",
+                  "detail": "oracles/0001/Reference.lean; manuscript locator: none in the binding manifest"
+                },
+                "accepted_fact": {
+                  "source": "replaced by the certificate's B ⊢ ¬κ(R)",
+                  "detail": "The reading fails under the edit. See docs/theory.md#what-an-edit-preserves"
+                },
+                "second_reading": null
+              },
+              "conjunct": null
+            },
+            {
+              "form": "mismatch",
+              "step": "statement",
+              "direction": "separate",
+              "verdict": "separation",
+              "subject": "Reference/even_agrees",
+              "claim": "Reference/even_agrees",
+              "object": "[[\"n\", \"1:ℕ\"]]",
+              "certificate": {
+                "input": "separation-1",
+                "path": "edits/accepts-odd/fuzz/findings/c6c722d48ae76abf7739d0d014039b5e54124990f3db803d26b971df0582a1b5.lean"
+              },
+              "axioms": [],
+              "gamma": {
+                "edit": "accepts-odd",
+                "source": "hand",
+                "sed": "s/n % 2 = 0/n % 2 < 2/",
+                "modules": [
+                  "Parity.Defs",
+                  "Parity.Solution"
+                ],
+                "theorems": 1,
+                "axioms": [
+                  "Quot.sound",
+                  "propext"
+                ],
+                "listing": {
+                  "input": "separation-1",
+                  "path": "edits/accepts-odd/gamma.tsv"
+                },
+                "guard": null,
+                "guard_in_object": null,
+                "exact": {
+                  "record": {
+                    "input": "separation-1",
+                    "path": "edits/accepts-odd/gamma.json"
+                  },
+                  "counts": {
+                    "unchanged": 1
+                  },
+                  "strict": true,
+                  "model": {
+                    "symbol": "Parity.IsEven",
+                    "drift": [],
+                    "reference": false
+                  },
+                  "reference": {
+                    "model": {
+                      "symbol": "Parity.IsEven",
+                      "drift": [],
+                      "reference": true
+                    },
+                    "conflicts": [],
+                    "elaborated": true
+                  }
+                }
+              },
+              "premises": {
+                "prover_sound": {
+                  "source": "kernel axiom report",
+                  "detail": "none"
+                },
+                "artifact_reading": {
+                  "source": "under test",
+                  "detail": null
+                },
+                "test_reading": {
+                  "source": "reference",
+                  "detail": "oracles/0001/Reference.lean; manuscript locator: none in the binding manifest"
+                },
+                "accepted_fact": {
+                  "source": "replaced by the certificate's B ⊢ ¬κ(R)",
+                  "detail": "The reading fails under the edit. See docs/theory.md#what-an-edit-preserves"
+                },
+                "second_reading": null
+              },
+              "conjunct": null
+            },
+            {
+              "form": "mismatch",
+              "step": "statement",
+              "direction": "separate",
+              "verdict": "separation",
+              "subject": "Reference/even_agrees",
+              "claim": "Reference/even_agrees",
+              "object": "[[\"n\", \"3:ℕ\"]]",
+              "certificate": {
+                "input": "separation-1",
+                "path": "edits/accepts-odd/fuzz/findings/bc9bc695e3d602a3e992c769e603681408cef437a9797658856162d992011b61.lean"
+              },
+              "axioms": [],
+              "gamma": {
+                "edit": "accepts-odd",
+                "source": "hand",
+                "sed": "s/n % 2 = 0/n % 2 < 2/",
+                "modules": [
+                  "Parity.Defs",
+                  "Parity.Solution"
+                ],
+                "theorems": 1,
+                "axioms": [
+                  "Quot.sound",
+                  "propext"
+                ],
+                "listing": {
+                  "input": "separation-1",
+                  "path": "edits/accepts-odd/gamma.tsv"
+                },
+                "guard": null,
+                "guard_in_object": null,
+                "exact": {
+                  "record": {
+                    "input": "separation-1",
+                    "path": "edits/accepts-odd/gamma.json"
+                  },
+                  "counts": {
+                    "unchanged": 1
+                  },
+                  "strict": true,
+                  "model": {
+                    "symbol": "Parity.IsEven",
+                    "drift": [],
+                    "reference": false
+                  },
+                  "reference": {
+                    "model": {
+                      "symbol": "Parity.IsEven",
+                      "drift": [],
+                      "reference": true
+                    },
+                    "conflicts": [],
+                    "elaborated": true
+                  }
+                }
+              },
+              "premises": {
+                "prover_sound": {
+                  "source": "kernel axiom report",
+                  "detail": "none"
+                },
+                "artifact_reading": {
+                  "source": "under test",
+                  "detail": null
+                },
+                "test_reading": {
+                  "source": "reference",
+                  "detail": "oracles/0001/Reference.lean; manuscript locator: none in the binding manifest"
+                },
+                "accepted_fact": {
+                  "source": "replaced by the certificate's B ⊢ ¬κ(R)",
+                  "detail": "The reading fails under the edit. See docs/theory.md#what-an-edit-preserves"
+                },
+                "second_reading": null
+              },
+              "conjunct": null
+            },
+            {
+              "form": "mismatch",
+              "step": "statement",
+              "direction": "separate",
+              "verdict": "separation",
+              "subject": "Reference/even_agrees",
+              "claim": "Reference/even_agrees",
+              "object": "[[\"n\", \"5:ℕ\"]]",
+              "certificate": {
+                "input": "separation-1",
+                "path": "edits/accepts-odd/fuzz/findings/e0fbdadba1d85ca5d4f82e3cfbc8da36b806f20fb347f9c4714c93b71f94acf2.lean"
+              },
+              "axioms": [],
+              "gamma": {
+                "edit": "accepts-odd",
+                "source": "hand",
+                "sed": "s/n % 2 = 0/n % 2 < 2/",
+                "modules": [
+                  "Parity.Defs",
+                  "Parity.Solution"
+                ],
+                "theorems": 1,
+                "axioms": [
+                  "Quot.sound",
+                  "propext"
+                ],
+                "listing": {
+                  "input": "separation-1",
+                  "path": "edits/accepts-odd/gamma.tsv"
+                },
+                "guard": null,
+                "guard_in_object": null,
+                "exact": {
+                  "record": {
+                    "input": "separation-1",
+                    "path": "edits/accepts-odd/gamma.json"
+                  },
+                  "counts": {
+                    "unchanged": 1
+                  },
+                  "strict": true,
+                  "model": {
+                    "symbol": "Parity.IsEven",
+                    "drift": [],
+                    "reference": false
+                  },
+                  "reference": {
+                    "model": {
+                      "symbol": "Parity.IsEven",
+                      "drift": [],
+                      "reference": true
+                    },
+                    "conflicts": [],
+                    "elaborated": true
+                  }
+                }
+              },
+              "premises": {
+                "prover_sound": {
+                  "source": "kernel axiom report",
+                  "detail": "none"
+                },
+                "artifact_reading": {
+                  "source": "under test",
+                  "detail": null
+                },
+                "test_reading": {
+                  "source": "reference",
+                  "detail": "oracles/0001/Reference.lean; manuscript locator: none in the binding manifest"
+                },
+                "accepted_fact": {
+                  "source": "replaced by the certificate's B ⊢ ¬κ(R)",
+                  "detail": "The reading fails under the edit. See docs/theory.md#what-an-edit-preserves"
+                },
+                "second_reading": null
+              },
+              "conjunct": null
+            },
+            {
+              "form": "mismatch",
+              "step": "statement",
+              "direction": "separate",
+              "verdict": "separation",
+              "subject": "Reference/even_agrees",
+              "claim": "Reference/even_agrees",
+              "object": "[[\"n\", \"9:ℕ\"]]",
+              "certificate": {
+                "input": "separation-1",
+                "path": "edits/accepts-odd/fuzz/findings/9bdacc1333b4eb9cf260e1622166f0991b9b1f543a7d6b08c8b5fe0a957a3f3c.lean"
+              },
+              "axioms": [],
+              "gamma": {
+                "edit": "accepts-odd",
+                "source": "hand",
+                "sed": "s/n % 2 = 0/n % 2 < 2/",
+                "modules": [
+                  "Parity.Defs",
+                  "Parity.Solution"
+                ],
+                "theorems": 1,
+                "axioms": [
+                  "Quot.sound",
+                  "propext"
+                ],
+                "listing": {
+                  "input": "separation-1",
+                  "path": "edits/accepts-odd/gamma.tsv"
+                },
+                "guard": null,
+                "guard_in_object": null,
+                "exact": {
+                  "record": {
+                    "input": "separation-1",
+                    "path": "edits/accepts-odd/gamma.json"
+                  },
+                  "counts": {
+                    "unchanged": 1
+                  },
+                  "strict": true,
+                  "model": {
+                    "symbol": "Parity.IsEven",
+                    "drift": [],
+                    "reference": false
+                  },
+                  "reference": {
+                    "model": {
+                      "symbol": "Parity.IsEven",
+                      "drift": [],
+                      "reference": true
+                    },
+                    "conflicts": [],
+                    "elaborated": true
+                  }
+                }
+              },
+              "premises": {
+                "prover_sound": {
+                  "source": "kernel axiom report",
+                  "detail": "none"
+                },
+                "artifact_reading": {
+                  "source": "under test",
+                  "detail": null
+                },
+                "test_reading": {
+                  "source": "reference",
+                  "detail": "oracles/0001/Reference.lean; manuscript locator: none in the binding manifest"
+                },
+                "accepted_fact": {
+                  "source": "replaced by the certificate's B ⊢ ¬κ(R)",
+                  "detail": "The reading fails under the edit. See docs/theory.md#what-an-edit-preserves"
+                },
+                "second_reading": null
+              },
+              "conjunct": null
+            },
+            {
+              "form": "mismatch",
+              "step": "statement",
+              "direction": "separate",
+              "verdict": "separation",
+              "subject": "Reference/even_agrees",
+              "claim": "Reference/even_agrees",
+              "object": "[[\"n\", \"7:ℕ\"]]",
+              "certificate": {
+                "input": "separation-1",
+                "path": "edits/accepts-odd/fuzz/findings/3258fc8bef0670669631e966c6455c906641ba02afa7596362cb4f8061348d3a.lean"
+              },
+              "axioms": [],
+              "gamma": {
+                "edit": "accepts-odd",
+                "source": "hand",
+                "sed": "s/n % 2 = 0/n % 2 < 2/",
+                "modules": [
+                  "Parity.Defs",
+                  "Parity.Solution"
+                ],
+                "theorems": 1,
+                "axioms": [
+                  "Quot.sound",
+                  "propext"
+                ],
+                "listing": {
+                  "input": "separation-1",
+                  "path": "edits/accepts-odd/gamma.tsv"
+                },
+                "guard": null,
+                "guard_in_object": null,
+                "exact": {
+                  "record": {
+                    "input": "separation-1",
+                    "path": "edits/accepts-odd/gamma.json"
+                  },
+                  "counts": {
+                    "unchanged": 1
+                  },
+                  "strict": true,
+                  "model": {
+                    "symbol": "Parity.IsEven",
+                    "drift": [],
+                    "reference": false
+                  },
+                  "reference": {
+                    "model": {
+                      "symbol": "Parity.IsEven",
+                      "drift": [],
+                      "reference": true
+                    },
+                    "conflicts": [],
+                    "elaborated": true
+                  }
+                }
+              },
+              "premises": {
+                "prover_sound": {
+                  "source": "kernel axiom report",
+                  "detail": "none"
+                },
+                "artifact_reading": {
+                  "source": "under test",
+                  "detail": null
+                },
+                "test_reading": {
+                  "source": "reference",
+                  "detail": "oracles/0001/Reference.lean; manuscript locator: none in the binding manifest"
+                },
+                "accepted_fact": {
+                  "source": "replaced by the certificate's B ⊢ ¬κ(R)",
+                  "detail": "The reading fails under the edit. See docs/theory.md#what-an-edit-preserves"
+                },
+                "second_reading": null
+              },
+              "conjunct": null
+            },
+            {
+              "form": "mismatch",
+              "step": "statement",
+              "direction": "separate",
+              "verdict": "separation",
+              "subject": "Reference/even_agrees",
+              "claim": "Reference/even_agrees",
+              "object": "[[\"n\", \"11:ℕ\"]]",
+              "certificate": {
+                "input": "separation-1",
+                "path": "edits/accepts-odd/fuzz/findings/94572810c83665792374310a90d1d70efc5d7f502b151c14b6200646d0507a45.lean"
+              },
+              "axioms": [],
+              "gamma": {
+                "edit": "accepts-odd",
+                "source": "hand",
+                "sed": "s/n % 2 = 0/n % 2 < 2/",
+                "modules": [
+                  "Parity.Defs",
+                  "Parity.Solution"
+                ],
+                "theorems": 1,
+                "axioms": [
+                  "Quot.sound",
+                  "propext"
+                ],
+                "listing": {
+                  "input": "separation-1",
+                  "path": "edits/accepts-odd/gamma.tsv"
+                },
+                "guard": null,
+                "guard_in_object": null,
+                "exact": {
+                  "record": {
+                    "input": "separation-1",
+                    "path": "edits/accepts-odd/gamma.json"
+                  },
+                  "counts": {
+                    "unchanged": 1
+                  },
+                  "strict": true,
+                  "model": {
+                    "symbol": "Parity.IsEven",
+                    "drift": [],
+                    "reference": false
+                  },
+                  "reference": {
+                    "model": {
+                      "symbol": "Parity.IsEven",
+                      "drift": [],
+                      "reference": true
+                    },
+                    "conflicts": [],
+                    "elaborated": true
+                  }
+                }
+              },
+              "premises": {
+                "prover_sound": {
+                  "source": "kernel axiom report",
+                  "detail": "none"
+                },
+                "artifact_reading": {
+                  "source": "under test",
+                  "detail": null
+                },
+                "test_reading": {
+                  "source": "reference",
+                  "detail": "oracles/0001/Reference.lean; manuscript locator: none in the binding manifest"
+                },
+                "accepted_fact": {
+                  "source": "replaced by the certificate's B ⊢ ¬κ(R)",
+                  "detail": "The reading fails under the edit. See docs/theory.md#what-an-edit-preserves"
+                },
+                "second_reading": null
+              },
+              "conjunct": null
+            }
+          ],
+          "informative": true
+        }
+      ],
+      "binding": [
+        "parity",
+        "Parity.Solution",
+        "Parity.consecutive"
+      ]
+    },
+    {
+      "sample": "parity",
+      "upstream": "parity",
+      "reference": "Reference",
+      "edit": "faithful",
+      "source": "hand",
+      "label": "not-judged-false",
+      "sed": "s/n % 2 = 0/n % 2 < 1/",
+      "searches": [],
+      "separations": [
+        {
+          "input": "separation-1",
+          "status": "survivor",
+          "detail": "",
+          "gamma_theorems": 1,
+          "guard": null,
+          "separations": [],
+          "informative": null
+        }
+      ],
+      "binding": [
+        "parity",
+        "Parity.Solution",
+        "Parity.consecutive"
+      ]
+    }
+  ]
+}

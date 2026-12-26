@@ -1,0 +1,22 @@
+{
+ "name": "fetch-pr4",
+ "argv": [
+  "git",
+  "-C",
+  "/home/rlt/b2-ws/b1/refuto/pr4",
+  "fetch",
+  "--quiet",
+  "https://github.com/pae-labs/Refuto",
+  "5abbb9936ce8aa7b93cf6d761fcb93e158a6c887"
+ ],
+ "cwd": "/home/rlt/b2-ws",
+ "exit": 0,
+ "timed_out": false,
+ "seconds": 0.22,
+ "peak_rss_mb": 0,
+ "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "shell": "git -C /home/rlt/b2-ws/b1/refuto/pr4 fetch --quiet https://github.com/pae-labs/Refuto 5abbb9936ce8aa7b93cf6d761fcb93e158a6c887",
+ "timeout": 600,
+ "extra_env": {}
+}

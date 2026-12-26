@@ -1,0 +1,31 @@
+{
+ "name": "audit-control",
+ "argv": [
+  "uv",
+  "run",
+  "--locked",
+  "--project",
+  "/home/rlt/b2-ws/b1/refuto/pr4",
+  "refuto",
+  "audit",
+  "/home/rlt/b2-ws/b1/control/parity",
+  "--config",
+  "audit.toml",
+  "--run-dir",
+  "run",
+  "--max-total-time",
+  "20s",
+  "--jobs",
+  "2"
+ ],
+ "cwd": "/home/rlt/b2-ws/b1/control",
+ "exit": 0,
+ "timed_out": false,
+ "seconds": 204.17,
+ "peak_rss_mb": 2569,
+ "stdout_sha256": "0cc9651737d12042382a0a1d672276d7f9f493285b34e5c340c5784d3bb8027f",
+ "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "shell": "uv run --locked --project /home/rlt/b2-ws/b1/refuto/pr4 refuto audit /home/rlt/b2-ws/b1/control/parity --config audit.toml --run-dir run --max-total-time 20s --jobs 2",
+ "timeout": 1800,
+ "extra_env": {}
+}

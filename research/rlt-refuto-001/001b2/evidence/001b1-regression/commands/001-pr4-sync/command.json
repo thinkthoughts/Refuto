@@ -1,0 +1,18 @@
+{
+ "name": "pr4-sync",
+ "argv": [
+  "uv",
+  "sync",
+  "--locked"
+ ],
+ "cwd": "/home/rlt/b2-ws/b1/refuto/pr4",
+ "exit": 0,
+ "timed_out": false,
+ "seconds": 0.62,
+ "peak_rss_mb": 42,
+ "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "stderr_sha256": "a76cf09d217905f3f3635b810b4b0bbc5c9b5d2c07c50730df3ed8fcde901016",
+ "shell": "uv sync --locked",
+ "timeout": 900,
+ "extra_env": {}
+}

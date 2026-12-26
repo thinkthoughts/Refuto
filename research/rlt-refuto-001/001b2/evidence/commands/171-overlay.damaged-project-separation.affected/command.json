@@ -1,0 +1,25 @@
+{
+ "name": "overlay.damaged-project-separation.affected",
+ "argv": [
+  "uv",
+  "run",
+  "--locked",
+  "--project",
+  "/home/rlt/b2-ws/refuto/affected",
+  "refuto",
+  "replay",
+  "/home/rlt/b2-ws/cases/170-project-damaged-project-separation-affected/run",
+  "--jobs",
+  "2"
+ ],
+ "cwd": "/home/rlt/b2-ws",
+ "exit": 1,
+ "timed_out": false,
+ "seconds": 11.41,
+ "peak_rss_mb": 1947,
+ "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "stderr_sha256": "a12d4aba8673f01822446e27b4ea8d2a711f22ceb3d05acf94fc08d0d9aa79a5",
+ "shell": "uv run --locked --project /home/rlt/b2-ws/refuto/affected refuto replay /home/rlt/b2-ws/cases/170-project-damaged-project-separation-affected/run --jobs 2",
+ "timeout": 1200,
+ "extra_env": {}
+}

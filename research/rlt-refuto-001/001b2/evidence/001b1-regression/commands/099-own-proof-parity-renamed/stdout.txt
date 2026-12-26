@@ -1,0 +1,14 @@
+✖ [3/3] Building Parity.Solution (218ms)
+trace: .> LEAN_PATH=/w/.lake/build/lib/lean /toolchain/bin/lean /w/Parity/Solution.lean -o /w/.lake/build/lib/lean/Parity/Solution.olean -i /w/.lake/build/lib/lean/Parity/Solution.ilean -c /w/.lake/build/ir/Parity/Solution.c --setup /w/.lake/build/ir/Parity/Solution.setup.json --json
+error: Parity/Solution.lean:6:32: Function expected at
+  IsEven
+but this term has type
+  ?m.1
+
+Note: Expected a function because this term is being applied to the argument
+  (n * (n + 1))
+
+Hint: The identifier `IsEven` is unknown, and Lean's `autoImplicit` option causes an unknown identifier to be treated as an implicitly bound variable with an unknown type. However, the unknown type cannot be a function, and a function is what Lean expects here. This is often the result of a typo or a missing `import` or `open` statement.
+error: Parity/Solution.lean:9:13: Invalid argument: Variable `IsEven` is not a proposition or let-declaration
+Some required targets logged failures:
+- Parity.Solution

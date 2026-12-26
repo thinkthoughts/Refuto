@@ -1,0 +1,6 @@
+Reference/one_is_odd	c485ad4238b1e5c3a446d59570160baa3520e1c558f337e84d5877e070ef2b28	1.0	1	first	[]
+Reference/even_agrees	88169d89fa87e89b5e985baa4c6b5cc4036ef7e7e1d7f91f2437011fcbaf26bb	1.0	2	first	[["n", "1:ℕ"]]
+Reference/even_agrees	00de9396a1ebf20db62e80dc579b063acf215e724d19ef9b251b5d706667bc3a	1.0	5	again	[["n", "3:ℕ"]]
+Reference/even_agrees	7125bf76c1ad1a9740d41378d2322f4149e31eb2332ed57106dea1b43712e3ea	0.9	7	again	[["n", "5:ℕ"]]
+Reference/even_agrees	deed7baf7e2d20f9a57763e6e951878d01d7c0e567c35d128b905f6ec8850090	0.9	8	again	[["n", "9:ℕ"]]
+Reference/even_agrees	70f3bb6bdf31a5238300e1054a297201b43c9f348965d38e1df453610728551b	0.9	9	again	[["n", "7:ℕ"]]

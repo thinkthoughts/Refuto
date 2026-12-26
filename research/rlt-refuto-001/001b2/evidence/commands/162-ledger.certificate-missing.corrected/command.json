@@ -1,0 +1,25 @@
+{
+ "name": "ledger.certificate-missing.corrected",
+ "argv": [
+  "uv",
+  "run",
+  "--locked",
+  "--project",
+  "/home/rlt/b2-ws/refuto/corrected",
+  "refuto",
+  "replay",
+  "/home/rlt/b2-ws/cases/161-planted-definitions-certificate-missing-corrected/run",
+  "--jobs",
+  "2"
+ ],
+ "cwd": "/home/rlt/b2-ws",
+ "exit": 1,
+ "timed_out": false,
+ "seconds": 19.9,
+ "peak_rss_mb": 1865,
+ "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "stderr_sha256": "f7827139ba88038fc7433b6ae3fe6669e5bf54ed4d2ff0717dff05d41f556798",
+ "shell": "uv run --locked --project /home/rlt/b2-ws/refuto/corrected refuto replay /home/rlt/b2-ws/cases/161-planted-definitions-certificate-missing-corrected/run --jobs 2",
+ "timeout": 1200,
+ "extra_env": {}
+}

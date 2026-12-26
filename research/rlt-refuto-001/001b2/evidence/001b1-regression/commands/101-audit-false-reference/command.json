@@ -1,0 +1,31 @@
+{
+ "name": "audit-false-reference",
+ "argv": [
+  "uv",
+  "run",
+  "--locked",
+  "--project",
+  "/home/rlt/b2-ws/b1/refuto/pr4",
+  "refuto",
+  "audit",
+  "/home/rlt/b2-ws/b1/false-reference/parity",
+  "--config",
+  "audit.toml",
+  "--run-dir",
+  "run",
+  "--max-total-time",
+  "10s",
+  "--jobs",
+  "2"
+ ],
+ "cwd": "/home/rlt/b2-ws/b1/false-reference",
+ "exit": 2,
+ "timed_out": false,
+ "seconds": 169.44,
+ "peak_rss_mb": 2526,
+ "stdout_sha256": "726c6da29590c04c7520dea2eed043a347b3f6d232c7df82843156d36d3f1b68",
+ "stderr_sha256": "b3841049227c850af395d955ebd0c1a697d0033e9c8c61c55c83459e2d018561",
+ "shell": "uv run --locked --project /home/rlt/b2-ws/b1/refuto/pr4 refuto audit /home/rlt/b2-ws/b1/false-reference/parity --config audit.toml --run-dir run --max-total-time 10s --jobs 2",
+ "timeout": 1200,
+ "extra_env": {}
+}

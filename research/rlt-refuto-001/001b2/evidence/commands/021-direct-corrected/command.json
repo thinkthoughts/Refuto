@@ -1,0 +1,23 @@
+{
+ "name": "direct-corrected",
+ "argv": [
+  "uv",
+  "run",
+  "--locked",
+  "--project",
+  "/home/rlt/b2-ws/refuto/corrected",
+  "refuto",
+  "replay",
+  "run"
+ ],
+ "cwd": "/home/rlt/b2-ws/reproducer/corrected",
+ "exit": 1,
+ "timed_out": false,
+ "seconds": 10.01,
+ "peak_rss_mb": 1904,
+ "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "stderr_sha256": "bf4ee89646f53958711b31ba414ce72dff14d37682f364773c3e649439c2f7dc",
+ "shell": "uv run --locked --project /home/rlt/b2-ws/refuto/corrected refuto replay run",
+ "timeout": 1200,
+ "extra_env": {}
+}

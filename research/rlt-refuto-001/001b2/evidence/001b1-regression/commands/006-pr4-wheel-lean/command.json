@@ -1,0 +1,31 @@
+{
+ "name": "pr4-wheel-lean",
+ "argv": [
+  "uv",
+  "run",
+  "--locked",
+  "python",
+  "-m",
+  "pytest",
+  "-q",
+  "-rs",
+  "-p",
+  "no:cacheprovider",
+  "--junitxml=/home/rlt/b2-ws/evidence/001b1-regression/junit/pr4-wheel-lean.xml",
+  "tests/install/test_wheel.py::test_the_installed_wheel_audits_and_replays_a_git_project[explicit]",
+  "tests/install/test_wheel.py::test_the_installed_wheel_tests_the_minimal_fixture[recipe]"
+ ],
+ "cwd": "/home/rlt/b2-ws/b1/refuto/pr4",
+ "exit": 0,
+ "timed_out": false,
+ "seconds": 239.08,
+ "peak_rss_mb": 2356,
+ "stdout_sha256": "3db19cacd26e5c85277565bf5d5752bccc30cd1f571a925e12adcfd8260a0b53",
+ "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "shell": "uv run --locked python -m pytest -q -rs -p no:cacheprovider --junitxml=/home/rlt/b2-ws/evidence/001b1-regression/junit/pr4-wheel-lean.xml 'tests/install/test_wheel.py::test_the_installed_wheel_audits_and_replays_a_git_project[explicit]' 'tests/install/test_wheel.py::test_the_installed_wheel_tests_the_minimal_fixture[recipe]'",
+ "timeout": 1800,
+ "extra_env": {
+  "REFUTO_TEST_DIST": "dist",
+  "REFUTO_FUZZ_LEAN": "1"
+ }
+}

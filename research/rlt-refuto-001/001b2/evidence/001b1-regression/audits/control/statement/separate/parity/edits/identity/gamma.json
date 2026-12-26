@@ -1,0 +1,35 @@
+{
+  "baseline": "original-gamma.json",
+  "modules": [
+    "Parity.Defs",
+    "Parity.Solution"
+  ],
+  "rows": [
+    {
+      "module": "Parity.Solution",
+      "name": "Parity.consecutive",
+      "status": "unchanged",
+      "axioms": [
+        "propext"
+      ]
+    }
+  ],
+  "axioms": [
+    "propext"
+  ],
+  "strict": true,
+  "model": {
+    "symbol": null,
+    "drift": [],
+    "reference": false
+  },
+  "reference": {
+    "model": {
+      "symbol": null,
+      "drift": [],
+      "reference": true
+    },
+    "conflicts": [],
+    "elaborated": true
+  }
+}

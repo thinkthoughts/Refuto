@@ -1,0 +1,31 @@
+{
+ "name": "audit-calibration",
+ "argv": [
+  "uv",
+  "run",
+  "--locked",
+  "--project",
+  "/home/rlt/b2-ws/b1/refuto/pr4",
+  "refuto",
+  "audit",
+  "/home/rlt/b2-ws/b1/calibration/openai-math",
+  "--config",
+  "audit.toml",
+  "--run-dir",
+  "run",
+  "--max-total-time",
+  "60s",
+  "--jobs",
+  "2"
+ ],
+ "cwd": "/home/rlt/b2-ws/b1/calibration",
+ "exit": 0,
+ "timed_out": false,
+ "seconds": 1120.05,
+ "peak_rss_mb": 5085,
+ "stdout_sha256": "e6804420a227eb6b9cb60c7936770e8383639e625c661366a3840e0093318d4b",
+ "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "shell": "uv run --locked --project /home/rlt/b2-ws/b1/refuto/pr4 refuto audit /home/rlt/b2-ws/b1/calibration/openai-math --config audit.toml --run-dir run --max-total-time 60s --jobs 2",
+ "timeout": 7200,
+ "extra_env": {}
+}

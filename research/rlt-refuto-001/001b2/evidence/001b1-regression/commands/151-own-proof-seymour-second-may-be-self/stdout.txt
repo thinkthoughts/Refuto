@@ -1,0 +1,29 @@
+✔ [741/753] Built OAI.Combinatorics.SecondNeighborhood.SubsetAugmentation (1.1s)
+✖ [743/753] Building OAI.Combinatorics.SecondNeighborhood.Basic (1.3s)
+trace: .> LEAN_PATH=/w/.lake/packages/Cli/.lake/build/lib/lean:/w/.lake/packages/batteries/.lake/build/lib/lean:/w/.lake/packages/Qq/.lake/build/lib/lean:/w/.lake/packages/aesop/.lake/build/lib/lean:/w/.lake/packages/proofwidgets/.lake/build/lib/lean:/w/.lake/packages/importGraph/.lake/build/lib/lean:/w/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/w/.lake/packages/plausible/.lake/build/lib/lean:/w/.lake/packages/mathlib/.lake/build/lib/lean:/w/.lake/build/lib/lean /toolchain/bin/lean /w/OAI/Combinatorics/SecondNeighborhood/Basic.lean -o /w/.lake/build/lib/lean/OAI/Combinatorics/SecondNeighborhood/Basic.olean -i /w/.lake/build/lib/lean/OAI/Combinatorics/SecondNeighborhood/Basic.ilean -c /w/.lake/build/ir/OAI/Combinatorics/SecondNeighborhood/Basic.c --setup /w/.lake/build/ir/OAI/Combinatorics/SecondNeighborhood/Basic.setup.json --json
+error: OAI/Combinatorics/SecondNeighborhood/Basic.lean:43:70: unsolved goals
+V : Type u_1
+inst✝¹ : Fintype V
+inst✝ : DecidableEq V
+r : V → V → Prop
+v w : V
+⊢ ¬r v w → ∀ (x : V), r v x → r x w → ¬w = v
+warning: OAI/Combinatorics/SecondNeighborhood/Basic.lean:174:0: automatically included section variable(s) unused in theorem `OAI.SeymourSecondNeighborhood.sink_goodVertex`:
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [1797/1803] Built OAI.Combinatorics.SecondNeighborhood.Matching (1.4s)
+✔ [1799/1839] Built OAI.Combinatorics.SecondNeighborhood.MatchingExchange (1.4s)
+✔ [1800/1839] Built OAI.Combinatorics.SecondNeighborhood.GenericRankMatching (2.2s)
+✔ [1835/1839] Built OAI.Combinatorics.SecondNeighborhood.GenericRankSupport (1.7s)
+✔ [1836/1842] Built OAI.Combinatorics.SecondNeighborhood.GenericRank (1.7s)
+✔ [1838/1842] Built OAI.Combinatorics.SecondNeighborhood.MatchingCover (1.5s)
+✔ [1839/1858] Built OAI.Combinatorics.SecondNeighborhood.MatchingAugmented (1.8s)
+✔ [1851/1871] Built OAI.Combinatorics.SecondNeighborhood.GenericRankFamily (1.8s)
+✔ [1852/1871] Built OAI.Combinatorics.SecondNeighborhood.MaxSupportKernel (1.6s)
+✔ [1865/1871] Built OAI.Combinatorics.SecondNeighborhood.GenericRankColumns (1.4s)
+✔ [1867/1871] Built OAI.Combinatorics.SecondNeighborhood.KernelBasisLifts (1.6s)
+Some required targets logged failures:
+- OAI.Combinatorics.SecondNeighborhood.Basic

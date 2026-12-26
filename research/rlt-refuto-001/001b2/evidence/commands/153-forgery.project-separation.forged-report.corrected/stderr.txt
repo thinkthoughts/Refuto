@@ -1,0 +1,6 @@
+/home/rlt/b2-ws/cases/152-project-project-separation-forged-report-corrected/run: subjects/0001: statement/separate/1-thirds: Reference/main_reading at edit small-rejects-1: the certificate does not check: certificate proof extraction failed: it left no proof term (subjects/0001/statement/separate/1-thirds/edits/small-rejects-1/fuzz/findings/c47bcd93469d8e90df0c3748963fcf962929120fbbdb936400edeeb9608372af.lean)
+Claimed proofs: 6 expected, 5 checked, 1 failed, 0 unsupported.
+  refute: 3 expected, 3 checked, 0 failed, 0 unsupported
+  prove: 1 expected, 1 checked, 0 failed, 0 unsupported
+  separate: 2 expected, 1 checked, 1 failed, 0 unsupported
+Replay checks recorded proofs only: it does not finish interrupted work, and a run without findings is not shown to have no counterexample.

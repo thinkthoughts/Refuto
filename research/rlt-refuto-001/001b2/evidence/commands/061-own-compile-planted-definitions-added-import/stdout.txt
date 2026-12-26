@@ -1,0 +1,4 @@
+/w/RltCertificate.lean:38:8: warning: declaration uses `sorry`
+/w/RltCertificate.lean:40:8: warning: declaration uses `sorry`
+'Refuto.Fuzz.Cand.cc6c722d48ae76abf7739d0d0' does not depend on any axioms
+refuto.kernel	Refuto.Fuzz.Cand.cc6c722d48ae76abf7739d0d0	true

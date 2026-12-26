@@ -1,0 +1,18 @@
+{
+ "name": "sync-affected",
+ "argv": [
+  "uv",
+  "sync",
+  "--locked"
+ ],
+ "cwd": "/home/rlt/b2-ws/refuto/affected",
+ "exit": 0,
+ "timed_out": false,
+ "seconds": 2.73,
+ "peak_rss_mb": 41,
+ "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "stderr_sha256": "d13c3f058611e7b19bcc5d75722a276d83d0d13e413947846d41f8e4751e95d5",
+ "shell": "uv sync --locked",
+ "timeout": 900,
+ "extra_env": {}
+}

@@ -1,0 +1,154 @@
+/w/Rlt146.lean:67:8: warning: declaration uses `sorry`
+/w/Rlt146.lean:70:8: warning: declaration uses `sorry`
+/w/Rlt146.lean:73:8: warning: declaration uses `sorry`
+/w/Rlt146.lean:76:8: warning: declaration uses `sorry`
+/w/Rlt146.lean:90:46: warning: This simp argument is unused:
+  secondNeighbors
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [firstNeighbors, GoodVertex, refFirst, refSecond, RefGood]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/w/Rlt146.lean:90:63: warning: This simp argument is unused:
+  GoodVertex
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [firstNeighbors, secondNeighbors, refFirst, refSecond, RefGood]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/w/Rlt146.lean:90:85: warning: This simp argument is unused:
+  refSecond
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [firstNeighbors, secondNeighbors, GoodVertex, refFirst, RefGood]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/w/Rlt146.lean:90:96: warning: This simp argument is unused:
+  RefGood
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [firstNeighbors, secondNeighbors, GoodVertex, refFirst, refSecond]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/w/Rlt146.lean:85:127: warning: Unused tactic linter: `(infer_instance)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/w/Rlt146.lean:85:200: warning: Unused tactic linter: `fuzz_step 50000(decide)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/w/Rlt146.lean:85:227: warning: Unused tactic linter: `fuzz_step 50000((simp; done))` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/w/Rlt146.lean:85:260: warning: Unused tactic linter: `fuzz_step 50000(omega)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/w/Rlt146.lean:85:286: warning: Unused tactic linter: `fuzz_step 50000(rfl)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/w/Rlt146.lean:85:310: warning: Unused tactic linter: `fail "refuto: not proved"` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/w/Rlt146.lean:88:34: warning: Unused tactic linter: `exact
+  absurd (hc.mpr (by simp only [RefOriented]; decide))
+    (by rintro ⟨⟩;
+      repeat
+        (first
+          | (rename_i h; revert h));
+        decide)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/w/Rlt146.lean:89:34: warning: Unused tactic linter: `exact
+  absurd (hc.mp (by constructor <;> decide)) (by simp only [RefOriented]; decide)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/w/Rlt146.lean:90:109: warning: Unused tactic linter: `decide` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/w/Rlt146.lean:91:6: warning: Unused tactic linter: `fuzz_step 50000(decide)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/w/Rlt146.lean:92:6: warning: Unused tactic linter: `fuzz_step 50000((simp; done))` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/w/Rlt146.lean:93:6: warning: Unused tactic linter: `fuzz_step 50000(omega)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/w/Rlt146.lean:94:6: warning: Unused tactic linter: `fuzz_step 50000((intro hc; simp_all; done))` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/w/Rlt146.lean:95:6: warning: Unused tactic linter: `fuzz_step
+  50000((rintro ⟨⟩;
+      repeat
+        (first
+          | (rename_i h; revert h));
+        decide))` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/w/Rlt146.lean:96:6: warning: Unused tactic linter: `fuzz_step
+  50000((simp_all [_root_.Refuto.Fuzz.Oracle.Seymour.RefOriented, _root_.Refuto.Fuzz.Oracle.Seymour.refFirst];
+      done))` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/w/Rlt146.lean:97:6: warning: Unused tactic linter: `fail "refuto: not refuted"` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/w/Rlt146.lean:85:200: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/w/Rlt146.lean:85:227: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/w/Rlt146.lean:85:260: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/w/Rlt146.lean:85:286: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/w/Rlt146.lean:85:310: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/w/Rlt146.lean:88:84: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/w/Rlt146.lean:88:97: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/w/Rlt146.lean:88:108: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/w/Rlt146.lean:89:74: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/w/Rlt146.lean:89:87: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/w/Rlt146.lean:89:112: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/w/Rlt146.lean:90:109: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/w/Rlt146.lean:91:6: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/w/Rlt146.lean:92:6: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/w/Rlt146.lean:93:6: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/w/Rlt146.lean:94:6: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/w/Rlt146.lean:95:6: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/w/Rlt146.lean:96:6: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/w/Rlt146.lean:97:6: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+'Refuto.Fuzz.Cand.ced7bd9f1cb5c28d4fe735dec' depends on axioms: [propext, Classical.choice, Quot.sound]
+refuto.kernel	Refuto.Fuzz.Cand.ced7bd9f1cb5c28d4fe735dec	true
+'Rlt.goal' depends on axioms: [propext, Classical.choice, Quot.sound]

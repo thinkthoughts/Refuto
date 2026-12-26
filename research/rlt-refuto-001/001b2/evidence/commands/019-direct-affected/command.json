@@ -1,0 +1,23 @@
+{
+ "name": "direct-affected",
+ "argv": [
+  "uv",
+  "run",
+  "--locked",
+  "--project",
+  "/home/rlt/b2-ws/refuto/affected",
+  "refuto",
+  "replay",
+  "run"
+ ],
+ "cwd": "/home/rlt/b2-ws/reproducer/affected",
+ "exit": 0,
+ "timed_out": false,
+ "seconds": 14.99,
+ "peak_rss_mb": 2094,
+ "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "stderr_sha256": "01c62f7bc437ff106a839a73cc71a9cd90266d7c033b6aa7dfe1a062659b8f28",
+ "shell": "uv run --locked --project /home/rlt/b2-ws/refuto/affected refuto replay run",
+ "timeout": 1200,
+ "extra_env": {}
+}

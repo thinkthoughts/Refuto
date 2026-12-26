@@ -1,0 +1,6 @@
+/home/rlt/b2-ws/cases/140-project-project-open-other-object-corrected/run: subjects/0003: statement/refute: certificate 74641564eefea5233ae5f6cdf7cb880c5cce2c5f8fae454988ee1dda1d352ba7 replayed as error: the certificate is not the candidate of its recorded assignment
+Claimed proofs: 6 expected, 4 checked, 2 failed, 0 unsupported.
+  refute: 3 expected, 1 checked, 2 failed, 0 unsupported
+  prove: 1 expected, 1 checked, 0 failed, 0 unsupported
+  separate: 2 expected, 2 checked, 0 failed, 0 unsupported
+Replay checks recorded proofs only: it does not finish interrupted work, and a run without findings is not shown to have no counterexample.

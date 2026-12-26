@@ -1,0 +1,6 @@
+/home/rlt/b2-ws/cases/149-project-project-separation-weakened-corrected/run: subjects/0001: statement/separate/1-thirds: Reference/main_reading at edit small-rejects-1: the certificate does not check: certificate verification failed: candidate does not establish expected goal: (kernel) declaration type mismatch, 'Refuto.Fuzz.Cand.cc47bcd93469d8e90df0c3748' has type True but it is expected to have type ((∀ (n : ℕ), Thirds.IsThird (3 * n)) ∧ Thirds.Small 0 ↔ (∀ (n : ℕ), Thirds.IsThird (3 * n)) ∧ Thirds.Small 0 ∧ Thirds.Small 1) → False (subjects/0001/statement/separate/1-thirds/edits/small-rejects-1/fuzz/findings/c47bcd93469d8e90df0c3748963fcf962929120fbbdb936400edeeb9608372af.lean)
+Claimed proofs: 6 expected, 5 checked, 1 failed, 0 unsupported.
+  refute: 3 expected, 3 checked, 0 failed, 0 unsupported
+  prove: 1 expected, 1 checked, 0 failed, 0 unsupported
+  separate: 2 expected, 1 checked, 1 failed, 0 unsupported
+Replay checks recorded proofs only: it does not finish interrupted work, and a run without findings is not shown to have no counterexample.

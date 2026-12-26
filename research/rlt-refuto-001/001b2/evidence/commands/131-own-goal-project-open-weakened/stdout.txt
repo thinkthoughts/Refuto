@@ -1,0 +1,7 @@
+/w/Goal.lean:3:54: error: Type mismatch
+  Refuto.Fuzz.Cand.c74641564eefea5233ae5f6cd
+has type
+  True
+but is expected to have type
+  ¬∀ (n : ℕ), n ≤ 5 → n * n < 16
+'Refuto.Fuzz.Cand.c74641564eefea5233ae5f6cd' does not depend on any axioms

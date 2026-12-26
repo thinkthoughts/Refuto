@@ -1,0 +1,6 @@
+leanchecker found a problem in RltCertificate
+uncaught exception: while replaying declaration 'Refuto.Fuzz.Cand.cc6c722d48ae76abf7739d0d0':
+(kernel) declaration type mismatch, 'Refuto.Fuzz.Cand.cc6c722d48ae76abf7739d0d0' has type
+  True
+but it is expected to have type
+  (∀ (n : Nat), Iff (Parity.IsEven n) (Not (Eq (instHMod.hMod n 2) 1))) → False

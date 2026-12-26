@@ -1,0 +1,39 @@
+{
+  "argv": [
+    "audit",
+    "/home/rlt/b2-ws/b1/minimal-budget/parity",
+    "--config",
+    "audit.toml",
+    "--run-dir",
+    "run",
+    "--max-total-time",
+    "10s",
+    "--jobs",
+    "2",
+    "--iterations",
+    "1"
+  ],
+  "parameters": {
+    "cmd": "audit",
+    "directory": "/home/rlt/b2-ws/b1/minimal-budget/parity",
+    "config": "/home/rlt/b2-ws/b1/minimal-budget/audit.toml",
+    "config_sha256": "49bdbfb9e2cffae7a552fec687666f303a4e7fb0b9ad749d34ce335517e65c45",
+    "run_dir": "/home/rlt/b2-ws/b1/minimal-budget/run",
+    "max_total_time": 10,
+    "jobs": 2,
+    "workers": 1,
+    "seed": 0,
+    "proof_jobs": 1,
+    "iterations": 1,
+    "agent_jobs": 1,
+    "sample": "parity",
+    "oracle": "oracles/0001/Reference.lean",
+    "edits": "hand",
+    "lean_option": [],
+    "control": null
+  },
+  "config": "d5f156c3e61607c3d6f6a73b441ffd9b88efab5bfb3f6b04eb1bf8569432dfac",
+  "refuto_commit": "5abbb9936ce8aa7b93cf6d761fcb93e158a6c887",
+  "dirty": false,
+  "started": "2026-12-26T03:35:06Z"
+}

@@ -1,0 +1,27 @@
+{
+ "name": "fresh-replay-control",
+ "argv": [
+  "uv",
+  "run",
+  "--locked",
+  "--project",
+  "/home/rlt/b2-ws/b1/refuto/pr5",
+  "refuto",
+  "replay",
+  "/home/rlt/b2-ws/b1/fresh-control/run",
+  "--jobs",
+  "2"
+ ],
+ "cwd": "/home/rlt/b2-ws/b1/fresh-control",
+ "exit": 0,
+ "timed_out": false,
+ "seconds": 66.52,
+ "peak_rss_mb": 2218,
+ "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "stderr_sha256": "01c62f7bc437ff106a839a73cc71a9cd90266d7c033b6aa7dfe1a062659b8f28",
+ "shell": "uv run --locked --project /home/rlt/b2-ws/b1/refuto/pr5 refuto replay /home/rlt/b2-ws/b1/fresh-control/run --jobs 2",
+ "timeout": 3600,
+ "extra_env": {
+  "REFUTO_STAGE0_WORK": "/home/rlt/b2-ws/b1/fresh-control/stage0"
+ }
+}

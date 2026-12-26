@@ -1,0 +1,15 @@
+run: /home/rlt/b2-ws/runs/project/run
+[1/3] Thirds.Solution:Thirds.main: started
+[1/3] Thirds.Solution:Thirds.main: hypotheses
+[1/3] Thirds.Solution:Thirds.main: statement/refute
+[1/3] Thirds.Solution:Thirds.main: statement/prove
+[1/3] Thirds.Solution:Thirds.main: statement/separate
+[1/3] Thirds.Solution:Thirds.main: done
+[2/3] Thirds.Solution:Thirds.zero: started
+[2/3] Thirds.Solution:Thirds.zero: hypotheses
+[2/3] Thirds.Solution:Thirds.zero: definitions
+[2/3] Thirds.Solution:Thirds.zero: done
+[3/3] Thirds.Open:Thirds.square_small: started
+[3/3] Thirds.Open:Thirds.square_small: hypotheses
+[3/3] Thirds.Open:Thirds.square_small: statement/refute
+[3/3] Thirds.Open:Thirds.square_small: done

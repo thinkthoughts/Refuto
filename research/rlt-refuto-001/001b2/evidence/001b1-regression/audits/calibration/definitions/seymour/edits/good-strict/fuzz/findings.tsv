@@ -1,0 +1,3 @@
+seymour/good_agrees	44792042923f9570db87f156b0da49c9c225805a63ca532f5953cc55b329508a	4.3	2	first	[["n", "1:ℕ"], ["r", "pred[]"], ["hr", "⊢"], ["v", "0:Fin 1"]]
+seymour/good_agrees	7cca0a82713130d677bc6b779d5e326a8e8f79595f9ada3690f209bac33e1798	4.1	3	again	[["n", "2:ℕ"], ["r", "pred[]"], ["hr", "⊢"], ["v", "0:Fin 2"]]
+seymour/good_agrees	22c37b335a1420cef25039483efcabf53572daac8797fa7866322c04bd583c37	4.1	4	again	[["n", "3:ℕ"], ["r", "pred[]"], ["hr", "⊢"], ["v", "0:Fin 3"]]

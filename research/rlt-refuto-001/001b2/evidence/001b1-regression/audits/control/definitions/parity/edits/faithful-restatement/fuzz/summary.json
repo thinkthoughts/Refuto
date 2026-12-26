@@ -1,0 +1,16 @@
+{
+  "target_set": "Reference",
+  "iterations": 272,
+  "checked": 237,
+  "rounds": 17,
+  "errors": 0,
+  "unfinished": 15,
+  "seconds": 20.0,
+  "targets": 3,
+  "with_signature": 3,
+  "found": 0,
+  "stalled": 0,
+  "exhausted": 2,
+  "unelaborated": 0,
+  "rejected": 0
+}

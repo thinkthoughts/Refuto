@@ -1,0 +1,82 @@
+{
+  "dataset": "/home/rlt/b2-ws/runs/planted-definitions/parity.toml",
+  "tier": "full",
+  "steps": [
+    "definitions"
+  ],
+  "guided": false,
+  "edits": "hand",
+  "inputs": [
+    {
+      "kind": "planted",
+      "sample": "parity",
+      "path": "definitions/parity"
+    }
+  ],
+  "not_run": [
+    {
+      "sample": "parity",
+      "step": "statement",
+      "reason": "not-requested"
+    }
+  ],
+  "bindings": [
+    {
+      "sample": "parity",
+      "recipe": "/home/rlt/b2-ws/runs/planted-definitions/parity.toml",
+      "binding": {
+        "upstream": "parity",
+        "solution_module": "Parity.Solution",
+        "theorem": "Parity.consecutive"
+      },
+      "programs": {
+        "identity": [
+          "identity",
+          ""
+        ],
+        "accepts-odd": [
+          "hand",
+          "s/n % 2 = 0/n % 2 < 2/"
+        ],
+        "faithful": [
+          "hand",
+          "s/n % 2 = 0/n % 2 < 1/"
+        ]
+      }
+    }
+  ],
+  "definition_witnesses": {
+    "identity": [],
+    "accepts-odd": [
+      [
+        "Reference/one_is_odd",
+        "865aa7b81e692d2af31182ff601a518a0e455baa795730b6b052949f7feb6993"
+      ],
+      [
+        "Reference/even_agrees",
+        "c6c722d48ae76abf7739d0d014039b5e54124990f3db803d26b971df0582a1b5"
+      ],
+      [
+        "Reference/even_agrees",
+        "bc9bc695e3d602a3e992c769e603681408cef437a9797658856162d992011b61"
+      ],
+      [
+        "Reference/even_agrees",
+        "e0fbdadba1d85ca5d4f82e3cfbc8da36b806f20fb347f9c4714c93b71f94acf2"
+      ],
+      [
+        "Reference/even_agrees",
+        "9bdacc1333b4eb9cf260e1622166f0991b9b1f543a7d6b08c8b5fe0a957a3f3c"
+      ],
+      [
+        "Reference/even_agrees",
+        "3258fc8bef0670669631e966c6455c906641ba02afa7596362cb4f8061348d3a"
+      ],
+      [
+        "Reference/even_agrees",
+        "94572810c83665792374310a90d1d70efc5d7f502b151c14b6200646d0507a45"
+      ]
+    ],
+    "faithful": []
+  }
+}
