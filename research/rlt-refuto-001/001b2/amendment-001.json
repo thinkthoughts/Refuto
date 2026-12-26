@@ -1,0 +1,14 @@
+{
+ "schema": "rlt-refuto-001b2/amendment/1",
+ "amends": "registration.json",
+ "registration_commit": "a2a3179ac98c8ac8d3508631651c98576df118df",
+ "written": "2026-12-25, after a rehearsal of the harness and before the candidate commit and the formal run",
+ "case": "overlay.damaged-project-separation.corrected",
+ "registered": "ACCEPTED (exit 0)",
+ "registered_in_error": "The outcome was registered from a rehearsal log that had been read before this row was written. It was an untested prediction.",
+ "observed": "exit 1",
+ "observed_reason": "the goals do not rebuild",
+ "cause": "For the separation of a project audit, src/refuto/audit/replay.py, _replay_proved, still rebuilds the goals over the compiled modules saved in the run. The planted audit does not.",
+ "effect_on_contract": "The registered expectation stays, and its check reports FAIL, so H4 is not met for project separations. The check is no longer required for exit 0. A new required check, findings.F-015, asks that the observed behaviour is reproduced.",
+ "finding": "F-015"
+}
