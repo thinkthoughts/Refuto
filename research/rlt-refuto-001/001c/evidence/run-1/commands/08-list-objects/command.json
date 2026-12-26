@@ -1,0 +1,15 @@
+{
+ "name": "list-objects",
+ "argv": [
+  "git",
+  "-C",
+  "/home/claude/c1ws/refuto.git",
+  "rev-list",
+  "--all",
+  "--objects"
+ ],
+ "cwd": "/home/claude/c1ws",
+ "exit": 0,
+ "seconds": 0.03,
+ "peak_memory_mb": 0
+}

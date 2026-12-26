@@ -1,0 +1,482 @@
+{
+ "schema": "rlt-refuto-001c/results/1",
+ "candidate_commit": "a5f287dcadda0a6842330634e3fb90f2fcee4097",
+ "registration_sha256": "908cac2453c526a0f0fa2abdd31bc1d4c105a396d7d15d93fe86cba01ae7dd6e",
+ "harness_sha256": "ad9d3078e3c9ca3af6f8d91d95e947446d1e3cfc8e19d2a18960a5f68ce7bbce",
+ "started_utc": "2026-12-26T13:55:24Z",
+ "seconds": 40,
+ "exit": 1,
+ "counts": {
+  "PASS": 9,
+  "BLOCKED": 2,
+  "FAIL": 1
+ },
+ "resources": {
+  "disk_used_mb": 33,
+  "peak_memory_mb": 849
+ },
+ "facts": {
+  "host": {
+   "os": "Ubuntu 24.04.5 LTS",
+   "machine": "x86_64",
+   "cpus": 2,
+   "memory_available_mb": 7633,
+   "disk_free_mb": 5644,
+   "temporary_path": "/tmp/rlt1c.ku49lgwa"
+  },
+  "naming_helpers": [
+   "seymour/in-neighbors",
+   "seymour/second-may-be-first",
+   "seymour/second-any-predecessor",
+   "seymour/good-strict",
+   "seymour/good-reversed",
+   "two-degenerate/all-vertices",
+   "two-degenerate/some-subset",
+   "two-degenerate/closed-neighbourhood",
+   "two-degenerate/two-means-three",
+   "egyptian/max-range-short",
+   "hadamard/sign-only-plus-one",
+   "hadamard/no-sign-condition",
+   "hadamard/gram-identity",
+   "hadamard/no-transpose",
+   "hadamard/index-sum",
+   "non-sofic/identity-must-move",
+   "non-sofic/separation-threshold-epsilon",
+   "non-sofic/product-reversed",
+   "non-sofic/every-model",
+   "ramsey/some-colour-class",
+   "ramsey/some-colouring",
+   "ramsey/one-more-colour",
+   "ramsey/infimum-to-supremum",
+   "van-der-waerden/zero-difference",
+   "van-der-waerden/last-term-one-further",
+   "van-der-waerden/interval-closed",
+   "van-der-waerden/one-extra-term",
+   "zeta23/multiplicity-of-derivative",
+   "zeta23/count-without-multiplicity",
+   "zeta23/simple-as-at-most-one",
+   "zeta23/cmt-denominator"
+  ]
+ },
+ "checks": [
+  {
+   "id": "identity.tag",
+   "status": "PASS",
+   "detail": "annotated tag v1.1.0, its commit, and the untouched v1.0.0",
+   "expected": [
+    "5c244c56c726bccfbe613f1912c369ac1921a9e7",
+    "d49e1e2b0c82884b5c1b3ab559ac803b8a95a497",
+    "07b3002b7f4b8d6c8098507ef27667a9113ebf53"
+   ],
+   "observed": [
+    "5c244c56c726bccfbe613f1912c369ac1921a9e7",
+    "d49e1e2b0c82884b5c1b3ab559ac803b8a95a497",
+    "07b3002b7f4b8d6c8098507ef27667a9113ebf53"
+   ]
+  },
+  {
+   "id": "sums.entries",
+   "status": "PASS",
+   "detail": "every SHA256SUMS entry matches our own digest",
+   "expected": 151,
+   "observed": {
+    "entries": 151,
+    "mismatched": []
+   }
+  },
+  {
+   "id": "sums.unchanged-main",
+   "status": "PASS",
+   "detail": "entries of the previous revision db737b0",
+   "expected": {
+    "previous": 141,
+    "unchanged": 140,
+    "changed": [
+     "NOTICE"
+    ],
+    "added": 10
+   },
+   "observed": {
+    "previous": 141,
+    "unchanged": 140,
+    "changed": [
+     "NOTICE"
+    ],
+    "added": 10
+   }
+  },
+  {
+   "id": "sums.unchanged-tag",
+   "status": "PASS",
+   "detail": "entries of the previous release v1.0.0",
+   "expected": {
+    "previous": 141,
+    "unchanged": 140,
+    "changed": [
+     "NOTICE"
+    ],
+    "added": 10
+   },
+   "observed": {
+    "previous": 141,
+    "unchanged": 140,
+    "changed": [
+     "NOTICE"
+    ],
+    "added": 10
+   }
+  },
+  {
+   "id": "helpers.count",
+   "status": "PASS",
+   "detail": "helper modules supplied",
+   "expected": 10,
+   "observed": [
+    "EgyptianFractions.lean",
+    "Hadamard.lean",
+    "Jacobsthal.lean",
+    "NonSofic.lean",
+    "Ramsey.lean",
+    "Seymour.lean",
+    "TwoDegenerate.lean",
+    "VanDerWaerden.lean",
+    "VpVnp.lean",
+    "Zeta23.lean"
+   ]
+  },
+  {
+   "id": "helpers.frozen",
+   "status": "BLOCKED",
+   "detail": "no public ref of Refuto reaches 8d6d290, so byte identity cannot be checked independently",
+   "expected": 10,
+   "observed": {
+    "commits_reached": false,
+    "stage0_lean_files_in_public_history": []
+   }
+  },
+  {
+   "id": "inventory.witnesses",
+   "status": "PASS",
+   "detail": "65 witnesses: 60 negations and the five named re-proofs",
+   "expected": [
+    65,
+    60,
+    [
+     "seymour/loops-allowed",
+     "vp-vnp/gates-valid-through-s",
+     "vp-vnp/vnp-bits-flipped",
+     "zeta23/count-without-multiplicity",
+     "zeta23/simple-as-at-most-one"
+    ]
+   ],
+   "observed": [
+    65,
+    60,
+    [
+     "seymour/loops-allowed",
+     "vp-vnp/gates-valid-through-s",
+     "vp-vnp/vnp-bits-flipped",
+     "zeta23/count-without-multiplicity",
+     "zeta23/simple-as-at-most-one"
+    ]
+   ]
+  },
+  {
+   "id": "inventory.naming-helpers",
+   "status": "FAIL",
+   "detail": "witnesses that name a helper",
+   "expected": 38,
+   "observed": 31
+  },
+  {
+   "id": "inventory.binding",
+   "status": "PASS",
+   "detail": "every target instance is a theorem declared in the development's helper module, so all 65 need that module",
+   "expected": [],
+   "observed": []
+  },
+  {
+   "id": "specification.export",
+   "status": "PASS",
+   "detail": "the exported counts",
+   "expected": [
+    65,
+    60,
+    5,
+    65
+   ],
+   "observed": [
+    65,
+    60,
+    5,
+    65
+   ]
+  },
+  {
+   "id": "specification.content",
+   "status": "PASS",
+   "detail": "every exported row equals the one we build from the frozen data, in 11 fields",
+   "expected": [],
+   "observed": []
+  },
+  {
+   "id": "replay.provision",
+   "status": "BLOCKED",
+   "detail": "mathlib-cache failed",
+   "expected": null,
+   "observed": null
+  }
+ ],
+ "commands": [
+  {
+   "name": "clone-errata",
+   "argv": [
+    "git",
+    "clone",
+    "--quiet",
+    "https://github.com/pae-labs/Errata",
+    "/home/claude/c1ws/errata"
+   ],
+   "cwd": "/home/claude/c1ws",
+   "exit": 0,
+   "seconds": 0.52,
+   "peak_memory_mb": 0
+  },
+  {
+   "name": "tags",
+   "argv": [
+    "git",
+    "-C",
+    "/home/claude/c1ws/errata",
+    "show-ref",
+    "--tags",
+    "-d"
+   ],
+   "cwd": "/home/claude/c1ws",
+   "exit": 0,
+   "seconds": 0.06,
+   "peak_memory_mb": 0
+  },
+  {
+   "name": "checkout",
+   "argv": [
+    "git",
+    "-C",
+    "/home/claude/c1ws/errata",
+    "checkout",
+    "--quiet",
+    "--detach",
+    "d49e1e2b0c82884b5c1b3ab559ac803b8a95a497"
+   ],
+   "cwd": "/home/claude/c1ws",
+   "exit": 0,
+   "seconds": 0.01,
+   "peak_memory_mb": 0
+  },
+  {
+   "name": "previous-sums-main",
+   "argv": [
+    "git",
+    "-C",
+    "/home/claude/c1ws/errata",
+    "show",
+    "db737b049306e207c1b3573a0de71a0f396a1091:SHA256SUMS"
+   ],
+   "cwd": "/home/claude/c1ws",
+   "exit": 0,
+   "seconds": 0.07,
+   "peak_memory_mb": 0
+  },
+  {
+   "name": "previous-sums-tag",
+   "argv": [
+    "git",
+    "-C",
+    "/home/claude/c1ws/errata",
+    "show",
+    "07b3002b7f4b8d6c8098507ef27667a9113ebf53:SHA256SUMS"
+   ],
+   "cwd": "/home/claude/c1ws",
+   "exit": 0,
+   "seconds": 0.07,
+   "peak_memory_mb": 0
+  },
+  {
+   "name": "clone-refuto",
+   "argv": [
+    "git",
+    "clone",
+    "--quiet",
+    "--bare",
+    "https://github.com/pae-labs/Refuto",
+    "/home/claude/c1ws/refuto.git"
+   ],
+   "cwd": "/home/claude/c1ws",
+   "exit": 0,
+   "seconds": 0.47,
+   "peak_memory_mb": 0
+  },
+  {
+   "name": "fetch-refuto-all",
+   "argv": [
+    "git",
+    "-C",
+    "/home/claude/c1ws/refuto.git",
+    "fetch",
+    "--quiet",
+    "origin",
+    "+refs/*:refs/all/*"
+   ],
+   "cwd": "/home/claude/c1ws",
+   "exit": 0,
+   "seconds": 0.37,
+   "peak_memory_mb": 0
+  },
+  {
+   "name": "resolve-frozen",
+   "argv": [
+    "git",
+    "-C",
+    "/home/claude/c1ws/refuto.git",
+    "rev-parse",
+    "--verify",
+    "8d6d290^{commit}"
+   ],
+   "cwd": "/home/claude/c1ws",
+   "exit": 128,
+   "seconds": 0.01,
+   "peak_memory_mb": 0
+  },
+  {
+   "name": "list-objects",
+   "argv": [
+    "git",
+    "-C",
+    "/home/claude/c1ws/refuto.git",
+    "rev-list",
+    "--all",
+    "--objects"
+   ],
+   "cwd": "/home/claude/c1ws",
+   "exit": 0,
+   "seconds": 0.03,
+   "peak_memory_mb": 0
+  },
+  {
+   "name": "export-spec",
+   "argv": [
+    "uv",
+    "run",
+    "--locked",
+    "python",
+    "scripts/replay_witnesses.py",
+    "spec",
+    "--out",
+    "/home/claude/c1ws/evidence/witness-spec.json"
+   ],
+   "cwd": "/home/claude/c1ws/errata",
+   "exit": 0,
+   "seconds": 3.23,
+   "peak_memory_mb": 68
+  },
+  {
+   "name": "errata-verify",
+   "argv": [
+    "uv",
+    "run",
+    "--locked",
+    "errata",
+    "verify"
+   ],
+   "cwd": "/home/claude/c1ws/errata",
+   "exit": 0,
+   "seconds": 0.52,
+   "peak_memory_mb": 0
+  },
+  {
+   "name": "up-init",
+   "argv": [
+    "git",
+    "init",
+    "--quiet"
+   ],
+   "cwd": "/home/claude/c1ws/up/openai-math-stage0",
+   "exit": 0,
+   "seconds": 0.01,
+   "peak_memory_mb": 0
+  },
+  {
+   "name": "up-remote",
+   "argv": [
+    "git",
+    "remote",
+    "add",
+    "origin",
+    "https://github.com/openai/math.git"
+   ],
+   "cwd": "/home/claude/c1ws/up/openai-math-stage0",
+   "exit": 0,
+   "seconds": 0.0,
+   "peak_memory_mb": 0
+  },
+  {
+   "name": "up-sparse",
+   "argv": [
+    "git",
+    "sparse-checkout",
+    "set",
+    "lean/OAI/Combinatorics/SecondNeighborhood"
+   ],
+   "cwd": "/home/claude/c1ws/up/openai-math-stage0",
+   "exit": 0,
+   "seconds": 0.0,
+   "peak_memory_mb": 0
+  },
+  {
+   "name": "up-fetch",
+   "argv": [
+    "git",
+    "fetch",
+    "--quiet",
+    "--depth",
+    "1",
+    "--filter=blob:none",
+    "origin",
+    "adc7f1241b42e322a6451854ab7e4b4c146bf78a"
+   ],
+   "cwd": "/home/claude/c1ws/up/openai-math-stage0",
+   "exit": 0,
+   "seconds": 0.52,
+   "peak_memory_mb": 6
+  },
+  {
+   "name": "up-checkout",
+   "argv": [
+    "git",
+    "checkout",
+    "--quiet",
+    "--detach",
+    "adc7f1241b42e322a6451854ab7e4b4c146bf78a"
+   ],
+   "cwd": "/home/claude/c1ws/up/openai-math-stage0",
+   "exit": 0,
+   "seconds": 0.47,
+   "peak_memory_mb": 0
+  },
+  {
+   "name": "mathlib-cache",
+   "argv": [
+    "lake",
+    "exe",
+    "cache",
+    "get",
+    "Mathlib.Data.Fintype.Card",
+    "Mathlib.Data.Finset.Union"
+   ],
+   "cwd": "/home/claude/c1ws/up/openai-math-stage0/lean",
+   "exit": 1,
+   "seconds": 33.69,
+   "peak_memory_mb": 849
+  }
+ ]
+}

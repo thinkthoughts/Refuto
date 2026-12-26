@@ -1,0 +1,6 @@
+warning: The `UV_NATIVE_TLS` environment variable is deprecated and will be removed in a future release. Use `UV_SYSTEM_CERTS` instead.
+Using CPython 3.14.6
+Creating virtual environment at: .venv
+   Building errata @ file:///home/claude/c1ws/errata
+      Built errata @ file:///home/claude/c1ws/errata
+Installed 22 packages in 27ms

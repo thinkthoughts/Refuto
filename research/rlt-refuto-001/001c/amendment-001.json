@@ -1,0 +1,11 @@
+{
+ "schema": "rlt-refuto-001c/amendment/1", "amends": "registration.json", "registration_commit": "aa8ffbbb4dfcf3de29902fc6f2059c3ed0a6f114",
+ "written": "2026-12-26, after run 1 of candidate a5f287d, which is kept in evidence/run-1",
+ "changes": [
+  {"id": "A1", "what": "A witness names a helper if it uses the qualified name or opens the helper namespace. The harness looked for the qualified name only.",
+   "run_1": "31 of 65, reported as FAIL", "cause": "Seven vp-vnp witnesses use `open ... Refuto.Stage0.VpVnp`.", "expected_count": "unchanged, 38"},
+  {"id": "A2", "what": "The sparse checkout of openai/math also contains lean/patches.",
+   "run_1": "replay BLOCKED: upstream's lakefile.lean stops without its compatibility patches", "sparse": ["lean/OAI/Combinatorics/SecondNeighborhood", "lean/patches"]}
+ ],
+ "nature": "Both are errors of our harness. No expected outcome changed."
+}

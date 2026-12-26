@@ -1,0 +1,2 @@
+error: /home/claude/c1ws/up/openai-math-stage0/lean/lakefile.lean:263:0: Missing compatibility patch: /home/claude/c1ws/up/openai-math-stage0/lean/patches/iut-lean4341.patch
+error: /home/claude/c1ws/up/openai-math-stage0/lean/lakefile.lean: package configuration has errors

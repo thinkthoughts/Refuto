@@ -1,0 +1,40 @@
+warning: The `UV_NATIVE_TLS` environment variable is deprecated and will be removed in a future release. Use `UV_SYSTEM_CERTS` instead.
+
+== integrity
+  $ clone-errata: exit 0 0.52s 0MB
+  $ tags: exit 0 0.06s 0MB
+[PASS] identity.tag: annotated tag v1.1.0, its commit, and the untouched v1.0.0
+  $ checkout: exit 0 0.01s 0MB
+[PASS] sums.entries: every SHA256SUMS entry matches our own digest
+  $ previous-sums-main: exit 0 0.07s 0MB
+[PASS] sums.unchanged-main: entries of the previous revision db737b0
+  $ previous-sums-tag: exit 0 0.07s 0MB
+[PASS] sums.unchanged-tag: entries of the previous release v1.0.0
+[PASS] helpers.count: helper modules supplied
+  $ clone-refuto: exit 0 0.47s 0MB
+  $ fetch-refuto-all: exit 0 0.37s 0MB
+  $ resolve-frozen: exit 128 0.01s 0MB
+  $ list-objects: exit 0 0.03s 0MB
+[BLOCKED] helpers.frozen: no public ref of Refuto reaches 8d6d290, so byte identity cannot be checked independently
+
+== inventory
+[PASS] inventory.witnesses: 65 witnesses: 60 negations and the five named re-proofs
+[FAIL] inventory.naming-helpers: witnesses that name a helper
+[PASS] inventory.binding: every target instance is a theorem declared in the development's helper module, so all 65 need that module
+  $ export-spec: exit 0 3.23s 68MB
+[PASS] specification.export: the exported counts
+[PASS] specification.content: every exported row equals the one we build from the frozen data, in 11 fields
+  $ errata-verify: exit 0 0.52s 0MB
+
+== replay
+  $ up-init: exit 0 0.01s 0MB
+  $ up-remote: exit 0 0.0s 0MB
+  $ up-sparse: exit 0 0.0s 0MB
+  $ up-fetch: exit 0 0.52s 6MB
+  $ up-checkout: exit 0 0.47s 0MB
+  $ mathlib-cache: exit 1 33.69s 849MB
+[BLOCKED] replay.provision: mathlib-cache failed
+
+{'PASS': 9, 'BLOCKED': 2, 'FAIL': 1}  40s  {'disk_used_mb': 33, 'peak_memory_mb': 849}
+manifest sha256: 8e891c048b79463726d28493e46db25868dae182fa206f74c60b6e8828991004
+exit 1

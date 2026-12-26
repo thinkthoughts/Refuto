@@ -1,0 +1,15 @@
+{
+ "name": "mathlib-cache",
+ "argv": [
+  "lake",
+  "exe",
+  "cache",
+  "get",
+  "Mathlib.Data.Fintype.Card",
+  "Mathlib.Data.Finset.Union"
+ ],
+ "cwd": "/home/claude/c1ws/up/openai-math-stage0/lean",
+ "exit": 1,
+ "seconds": 33.69,
+ "peak_memory_mb": 849
+}

@@ -1,0 +1,14 @@
+{
+ "name": "previous-sums-tag",
+ "argv": [
+  "git",
+  "-C",
+  "/home/claude/c1ws/errata",
+  "show",
+  "07b3002b7f4b8d6c8098507ef27667a9113ebf53:SHA256SUMS"
+ ],
+ "cwd": "/home/claude/c1ws",
+ "exit": 0,
+ "seconds": 0.07,
+ "peak_memory_mb": 0
+}

@@ -1,0 +1,17 @@
+{
+ "name": "export-spec",
+ "argv": [
+  "uv",
+  "run",
+  "--locked",
+  "python",
+  "scripts/replay_witnesses.py",
+  "spec",
+  "--out",
+  "/home/claude/c1ws/evidence/witness-spec.json"
+ ],
+ "cwd": "/home/claude/c1ws/errata",
+ "exit": 0,
+ "seconds": 3.23,
+ "peak_memory_mb": 68
+}

@@ -25,6 +25,7 @@ from typing import Any
 HERE: Path = Path(__file__).resolve().parent.parent
 REG: dict[str, Any] = json.loads((HERE / "registration.json").read_text())
 WANT: dict[str, Any] = REG["expected"]
+SPARSE: list[str] = json.loads((HERE / "amendment-001.json").read_text())["changes"][1]["sparse"]
 
 
 def digest(data: bytes) -> str:
@@ -180,8 +181,10 @@ def inventory(run: Run) -> None:
         [edit] = [row for row in manifest["mutation"]["edit"] if row["id"] == item["edit_id"].partition("/")[2]]
         evidence = manifest["evidence"]
         witness, helper = ((errata / path).read_text() for path in (item["witness_file"], evidence["file"]))
-        if f"{evidence['namespace']}." in witness:
-            naming.append(item["edit_id"])
+        qualified = f"{evidence['namespace']}." in witness
+        opened = any(line.startswith("open ") and evidence["namespace"] in line.split() for line in witness.splitlines())
+        if qualified or opened:
+            naming.append({"edit_id": item["edit_id"], "how": "qualified" if qualified else "opened"})
         words = helper.split()
         declared = any(words[i] == "theorem" and words[i + 1].rstrip(":") == edit["instance"] for i in range(len(words) - 1))
         if not declared or edit["instance"] not in evidence["match"]:
@@ -196,8 +199,8 @@ def inventory(run: Run) -> None:
     seen = [len(rows), len(rows) - len(positive), positive]
     run.check("inventory.witnesses", seen == [WANT["witnesses"], WANT["negations"], WANT["reproofs"]],
               "65 witnesses: 60 negations and the five named re-proofs", [65, 60, WANT["reproofs"]], seen)
-    run.check("inventory.naming-helpers", len(naming) == WANT["naming_helpers"], "witnesses that name a helper",
-              WANT["naming_helpers"], len(naming))
+    run.check("inventory.naming-helpers", len(naming) == WANT["naming_helpers"], "witnesses that name a helper, qualified or through `open`",
+              WANT["naming_helpers"], {"all": len(naming), **Counter(row["how"] for row in naming)})
     run.check("inventory.binding", not unbound, "every target instance is a theorem declared in the development's helper module, "
               "so all 65 need that module", [], unbound)
     run.facts["naming_helpers"] = naming
@@ -224,7 +227,7 @@ def provision(run: Run) -> Path | None:
     steps: list[tuple[str, list[str | Path], Path]] = [
         ("up-init", ["git", "init", "--quiet"], project),
         ("up-remote", ["git", "remote", "add", "origin", pin["repository"]], project),
-        ("up-sparse", ["git", "sparse-checkout", "set", *pin["sparse"]], project),
+        ("up-sparse", ["git", "sparse-checkout", "set", *SPARSE], project),
         ("up-fetch", ["git", "fetch", "--quiet", "--depth", "1", "--filter=blob:none", "origin", pin["commit"]], project),
         ("up-checkout", ["git", "checkout", "--quiet", "--detach", pin["commit"]], project)]
     for name, argv, cwd in steps:

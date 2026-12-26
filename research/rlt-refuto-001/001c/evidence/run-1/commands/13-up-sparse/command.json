@@ -1,0 +1,13 @@
+{
+ "name": "up-sparse",
+ "argv": [
+  "git",
+  "sparse-checkout",
+  "set",
+  "lean/OAI/Combinatorics/SecondNeighborhood"
+ ],
+ "cwd": "/home/claude/c1ws/up/openai-math-stage0",
+ "exit": 0,
+ "seconds": 0.0,
+ "peak_memory_mb": 0
+}
