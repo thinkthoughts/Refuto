@@ -1,0 +1,6 @@
+name = "thirds"
+defaultTargets = ["Thirds"]
+
+[[lean_lib]]
+name = "Thirds"
+globs = ["Thirds.+"]

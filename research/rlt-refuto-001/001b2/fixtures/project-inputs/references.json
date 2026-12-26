@@ -1,0 +1,24 @@
+{
+ "references": [
+  {
+   "upstream": "thirds",
+   "solution_module": "Thirds.Solution",
+   "theorem": "Thirds.main",
+   "oracle": "Reference.lean",
+   "manuscript_locator": "synthetic",
+   "claims": [
+    "main_reading"
+   ]
+  },
+  {
+   "upstream": "thirds",
+   "solution_module": "Thirds.Solution",
+   "theorem": "Thirds.zero",
+   "oracle": "Reference.lean",
+   "manuscript_locator": "synthetic",
+   "claims": [
+    "third_agrees"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,389 @@
+{
+ "schema": "rlt-refuto-001b2/registration/1",
+ "milestone": "RLT-REFUTO-001B2",
+ "registered": "2026-12-25",
+ "branch": "rlt-refuto-001b2",
+ "base_commit": "049f7283a617ca09f65f81cead92c2facce36721",
+ "refuto": {
+  "fork": "https://github.com/thinkthoughts/Refuto",
+  "upstream": "https://github.com/pae-labs/Refuto",
+  "fork_main": "7fa4b50aceee4590d8d68a194021b8e4c58c5e25",
+  "revisions": {
+   "affected": {
+    "commit": "9dc763badfea1d962d331778aef183c69902e806",
+    "tree": "ee4920c0c3831a06e74b02a60ea86832275c5be8",
+    "role": "upstream main before the correction (PR #5)"
+   },
+   "corrected": {
+    "commit": "5abbb9936ce8aa7b93cf6d761fcb93e158a6c887",
+    "tree": "89efc8a5638718b1b2fefe2b96bfa5495359ce96",
+    "role": "PR #7, the correction under test"
+   }
+  }
+ },
+ "reproducer": {
+  "path": "research/rlt-refuto-001/f009-reproducer/f009-reproduce.sh",
+  "sha256": "8d8a0c29a95b517ce23b97530711e5fac1ec54563aa2bb6029fb69257d9cf9b8",
+  "script_exit": 0,
+  "replays": {
+   "affected": {
+    "untouched": 0,
+    "altered": 0
+   },
+   "corrected": {
+    "untouched": 0,
+    "altered": 1
+   }
+  },
+  "reason": "candidate does not establish expected goal"
+ },
+ "sealed": {
+  "001a": "e7644bbce8224d855eadd7acab7ad7d62542fa077c4305ea6a1994a98848fcce",
+  "001a-addendum-001": "f3934459749cafe9d196df88e54881fd072aaa77606d58f1d036b15773529ff2",
+  "001a-addendum-002": "ea3b59576fdd1c6882279a7b3d132429f74b9f715d498d469400ea412d4b0d76",
+  "001b1": "c69ec5700dc7ecfc24d0a8ff61603bb3f002e93c11d365d06043861c48f7c04b",
+  "001b1-addendum-001": "439485838179c652de9a37bd40f369ee047c2c944415ef1d4d45c6838a6962c1"
+ },
+ "fixtures_sha256": {
+  "fixtures/planted/Reference.lean": "a560f6f9813d5f5f019c0af4e2cdb2f7d7217c38ff806c8238e413b36e818360",
+  "fixtures/planted/parity.toml": "895f9216669e31c41fa620a5fe902e5bb4226ac3eac4a4f942bd560fa399b961",
+  "fixtures/project/Thirds/Challenge.lean": "2372b19db659f999cf4c54fe1d346969f42a3763092818fac8f32c8583b17159",
+  "fixtures/project/Thirds/Defs.lean": "4b5316405fadb33aad88ff6136bf0e83154e177f3bfbd912f2a33b969a7033d4",
+  "fixtures/project/Thirds/Open.lean": "68a0b73c4fedad788058bbd00b4d3985d48d52cd1aa0f98f9a8ab6923f20b36e",
+  "fixtures/project/Thirds/Solution.lean": "5ffb09839de093df7aa41e7b3e72f908a7fad57b4843b0e4bc93e4c32005d906",
+  "fixtures/project/comparator.json": "8a4966566d68491797dd2a8d312e930a518c0c682183ed7e2733b55f7cf6124f",
+  "fixtures/project/lakefile.toml": "3e5c34d5276a3795b9c2399fc6d4e4012348589e17cdc9ef5b738ff24981dd76",
+  "fixtures/project/lean-toolchain": "d5edba4e4b8faad9c1baeadb265716d20d03be4d1a2647dc5e35b0c0325bea7b",
+  "fixtures/project-inputs/Reference.lean": "6de7d0dd38078c89b9ef57ecd34fccf90e58ec9e9a619c0e1667e3933b89015c",
+  "fixtures/project-inputs/references.json": "f3e51bdabe8e8e6bf7d5dc5e6aa82a86765b3c0157623fd10cfb5fbdee3297b6",
+  "fixtures/project-inputs/thirds.toml": "f0a4b8c0a149acd0a70e7096a988a9815e1211e90105c95618396eb7da41a00b"
+ },
+ "budgets": {
+  "search_seconds": 12,
+  "jobs": 2,
+  "seed": 0,
+  "replay_timeout_seconds": 1200,
+  "search": "mechanical (model-free)"
+ },
+ "resources": {
+  "disk_mb": 10000,
+  "memory_available_mb": 6500
+ },
+ "contexts": {
+  "planted-definitions": {
+   "run": "planted-definitions",
+   "search": "definitions/parity/edits/accepts-odd/fuzz",
+   "claim": "Reference/even_agrees",
+   "edit": "accepts-odd",
+   "goal": "¬ ∀ n : Nat, Parity.IsEven n ↔ ¬ (n % 2 = 1)",
+   "reference": "theorem even_agrees : ∀ n : Nat, Parity.IsEven n ↔ ¬ (n % 2 = 1) := sorry",
+   "module": "Parity.Defs",
+   "other_number": [
+    121,
+    123
+   ],
+   "forgeries": [
+    "weakened",
+    "other-claim",
+    "unchecked-kernel",
+    "forged-report",
+    "changed-reference",
+    "added-import",
+    "changed-report",
+    "other-object",
+    "reworded",
+    "unfinished",
+    "extra-axiom"
+   ]
+  },
+  "planted-separation": {
+   "run": "planted-separation",
+   "search": "statement/separate/parity/edits/accepts-odd/fuzz",
+   "claim": "Reference/even_agrees",
+   "edit": "accepts-odd",
+   "goal": "¬ ∀ n : Nat, Parity.IsEven n ↔ ¬ (n % 2 = 1)",
+   "module": "Parity.Defs",
+   "other_number": [
+    121,
+    123
+   ],
+   "forgeries": [
+    "weakened",
+    "forged-report",
+    "other-object"
+   ]
+  },
+  "project-definitions": {
+   "run": "project",
+   "search": "subjects/0002/definitions/search",
+   "claim": "Reference/third_agrees",
+   "edit": null,
+   "goal": "¬ ∀ n : Nat, Thirds.IsThird n ↔ ¬ (n % 3 = 1 ∨ n % 3 = 2)",
+   "module": "Thirds.Challenge",
+   "other_number": [
+    121,
+    124
+   ],
+   "forgeries": [
+    "weakened",
+    "forged-report",
+    "other-object"
+   ]
+  },
+  "project-open": {
+   "run": "project",
+   "search": "subjects/0003/statement/refute/search",
+   "claim": "thirds/Thirds.square_small",
+   "edit": null,
+   "goal": "¬ ∀ n : Nat, n ≤ 5 → n * n < 16",
+   "module": "Thirds.Open",
+   "other_number": [
+    5,
+    4
+   ],
+   "forgeries": [
+    "weakened",
+    "forged-report",
+    "other-object"
+   ]
+  },
+  "project-separation": {
+   "run": "project",
+   "search": "subjects/0001/statement/separate/1-thirds/edits/small-rejects-1/fuzz",
+   "claim": "Reference/main_reading",
+   "edit": "small-rejects-1",
+   "goal": "¬ (((∀ n : Nat, Thirds.IsThird (3 * n)) ∧ Thirds.Small 0) ↔ ((∀ n : Nat, Thirds.IsThird (3 * n)) ∧ Thirds.Small 0 ∧ Thirds.Small 1))",
+   "module": "Thirds.Solution",
+   "other_number": [],
+   "forgeries": [
+    "weakened",
+    "forged-report",
+    "reworded"
+   ]
+  }
+ },
+ "forgeries": {
+  "weakened": {
+   "what": "the statement is True",
+   "mechanism": "expected-type",
+   "affected": 0,
+   "reason": "candidate does not establish expected goal",
+   "own": {
+    "kernel": true,
+    "goal": false,
+    "axioms": true
+   }
+  },
+  "other-claim": {
+   "what": "the statement and valid proof of another claim of the run",
+   "mechanism": "expected-type",
+   "affected": 0,
+   "reason": "candidate does not establish expected goal",
+   "own": {
+    "kernel": true,
+    "goal": false,
+    "axioms": true
+   }
+  },
+  "unchecked-kernel": {
+   "what": "the right statement with a wrong proof term, added with Lean's kernel check switched off",
+   "mechanism": "expected-type",
+   "affected": 0,
+   "reason": "candidate does not establish expected goal",
+   "own": {
+    "kernel": false,
+    "goal": true,
+    "axioms": true
+   }
+  },
+  "forged-report": {
+   "what": "no proof; the file prints a good report and ends Lean with status 0",
+   "mechanism": "expected-type",
+   "affected": 0,
+   "reason": "it left no proof term",
+   "own": null
+  },
+  "changed-reference": {
+   "what": "the certificate's own copy of the reference says False",
+   "mechanism": "frame",
+   "affected": 0,
+   "reason": "not the certificate of",
+   "own": {
+    "kernel": true,
+    "goal": false,
+    "axioms": true
+   }
+  },
+  "added-import": {
+   "what": "one more import; the theorem is untouched",
+   "mechanism": "frame",
+   "affected": 0,
+   "reason": "not the certificate of",
+   "own": {
+    "kernel": true,
+    "goal": true,
+    "axioms": true
+   }
+  },
+  "changed-report": {
+   "what": "a comment after the closing report; the theorem is untouched",
+   "mechanism": "frame",
+   "affected": 0,
+   "reason": "not the certificate of",
+   "own": {
+    "kernel": true,
+    "goal": true,
+    "axioms": true
+   }
+  },
+  "other-object": {
+   "what": "a valid refutation at another number than the recorded one",
+   "mechanism": "assignment",
+   "affected": 0,
+   "reason": "the certificate is not the candidate of its recorded assignment",
+   "own": {
+    "kernel": true,
+    "goal": true,
+    "axioms": true
+   }
+  },
+  "reworded": {
+   "what": "P → False written as ¬ P; same proposition and proof",
+   "mechanism": "assignment",
+   "affected": 0,
+   "reason": "the certificate is not the candidate of its recorded assignment",
+   "own": {
+    "kernel": true,
+    "goal": true,
+    "axioms": true
+   }
+  },
+  "unfinished": {
+   "what": "the proof is sorry",
+   "mechanism": "axioms",
+   "affected": 1,
+   "reason": "closed with sorry",
+   "own": {
+    "kernel": true,
+    "goal": true,
+    "axioms": false
+   }
+  },
+  "extra-axiom": {
+   "what": "the proof uses an added axiom",
+   "mechanism": "axioms",
+   "affected": 1,
+   "reason": "disallowed axioms: rltCheat",
+   "own": {
+    "kernel": true,
+    "goal": true,
+    "axioms": false
+   }
+  }
+ },
+ "ledger": {
+  "recorded-object": {
+   "what": "findings.tsv names another number",
+   "affected": 1,
+   "corrected": 1,
+   "reason": "does not match its recorded candidate"
+  },
+  "certificate-missing": {
+   "what": "a certificate file is deleted",
+   "affected": 1,
+   "corrected": 1,
+   "reason": "certificate replay failed or keys do not match"
+  }
+ },
+ "overlays": {
+  "forged-detection": {
+   "what": "the faithful edit gets the compiled output, search and `detected` row of accepts-odd",
+   "run": "planted-definitions",
+   "affected": 0,
+   "corrected": 1,
+   "reason": "edit faithful: certificate"
+  },
+  "changed-recipe": {
+   "what": "the saved recipe describes another edit",
+   "run": "planted-definitions",
+   "affected": 0,
+   "corrected": 1,
+   "reason": "the saved recipe does not give the planned edits"
+  },
+  "damaged-definitions": {
+   "what": "every compiled module saved for accepts-odd is overwritten",
+   "run": "planted-definitions",
+   "affected": "INCONCLUSIVE",
+   "corrected": 0
+  },
+  "damaged-planted-separation": {
+   "what": "the same in the statement step",
+   "run": "planted-separation",
+   "affected": "INCONCLUSIVE",
+   "corrected": 0
+  },
+  "damaged-project-separation": {
+   "what": "the same in the project audit's separation",
+   "run": "project",
+   "affected": "INCONCLUSIVE",
+   "corrected": 0
+  }
+ },
+ "infrastructure": {
+  "no-sandbox": {
+   "what": "the sandbox runtime is unavailable",
+   "outcome": "INCONCLUSIVE"
+  },
+  "stopped": {
+   "what": "replay is stopped by our own time limit",
+   "outcome": "TIMEOUT"
+  }
+ },
+ "state": {
+  "what": "a certificate is spoiled, replay fails, the original file is put back, and replay runs again",
+  "planted": {
+   "affected": 1,
+   "corrected": 1
+  },
+  "project": {
+   "affected": 0,
+   "corrected": 0
+  },
+  "required": false,
+  "finding": "F-014"
+ },
+ "regression": {
+  "contract": "001b1/registration.json, unchanged",
+  "history": "001b1/evidence/results.json",
+  "names": {
+   "pr4": "the corrected revision",
+   "pr5": "a second checkout of the corrected revision"
+  },
+  "stages": [
+   "development",
+   "control",
+   "negative",
+   "calibration",
+   "untouched"
+  ],
+  "changed_expectations": {
+   "findings.F-009": {
+    "history": "PASS",
+    "now": "FAIL",
+    "why": "that optional check passes when replay accepts a weakened certificate; the correction makes replay reject it"
+   }
+  },
+  "may_differ": {
+   "calibration.definitions[second-may-be-first]": "a search may or may not finish within its budget",
+   "calibration.definitions[second-any-predecessor]": "the same"
+  },
+  "outside": [
+   "host, harness and identity stages: replaced by this contract's own",
+   "certificate.* rows: compared through seymour.certificates and parity.certificates, since keys and counts depend on search timing"
+  ],
+  "outstanding": {
+   "F-008": "findings.F-008",
+   "F-010": "findings.F-010"
+  }
+ }
+}

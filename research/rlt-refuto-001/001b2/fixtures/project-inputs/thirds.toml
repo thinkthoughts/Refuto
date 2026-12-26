@@ -1,0 +1,13 @@
+upstream = "thirds"
+
+[solution]
+module = "Thirds.Solution"
+declaration = "Thirds.main"
+
+[mutation]
+chain = ["Thirds/Defs.lean"]
+
+[[mutation.edit]]
+id = "small-rejects-1"
+sed = "s/: Prop := n ≤ 5/: Prop := if n = 1 then False else n ≤ 5/"
+instance_false = false

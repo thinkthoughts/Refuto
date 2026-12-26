@@ -1,0 +1,18 @@
+upstream = "parity"
+
+[solution]
+module = "Parity.Solution"
+declaration = "Parity.consecutive"
+
+[mutation]
+chain = ["Parity/Defs.lean"]
+
+[[mutation.edit]]
+id = "accepts-odd"
+sed = 's/n % 2 = 0/n % 2 < 2/'
+instance_false = true
+
+[[mutation.edit]]
+id = "faithful"
+sed = 's/n % 2 = 0/n % 2 < 1/'
+instance_false = false
