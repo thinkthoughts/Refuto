@@ -1,0 +1,62 @@
+{
+ "schema": "rlt-refuto-001b2/acceptance/1",
+ "milestone": "RLT-REFUTO-001B2",
+ "recorded_on": "2026-12-26",
+ "decision": "ACCEPTED WITH LIMITED SCOPE",
+ "decision_basis": "the original VPS run and the corrective retest together; the original run alone is a FAIL",
+ "requested_by": "Dan Hawkley (thinkthoughts), subject to the combined evidence justifying it",
+ "source_of_vps_figures": "reported by the operator; the VPS evidence, logs and retest registration were not read by the author of this addendum",
+ "pins": {
+  "registration": "a2a3179ac98c8ac8d3508631651c98576df118df",
+  "candidate": "26d94f867a288608f56cb837ff34a2f6eae7bbe4",
+  "evidence": "746bb4786733804f84f6034da251d4a6aca2df92",
+  "evidence_manifest_sha256": "68a8bb314a11b0426cffd91c1267598dfe0070c9a1a6044bca6b34241cf398b7",
+  "refuto_affected": "9dc763badfea1d962d331778aef183c69902e806",
+  "refuto_corrected": "5abbb9936ce8aa7b93cf6d761fcb93e158a6c887"
+ },
+ "original_vps_run": {
+  "verdict": "FAIL",
+  "preserved": true,
+  "required": {"PASS": 140, "FAIL": 2},
+  "seconds": 9055,
+  "workspace": "/home/dan/rlt-refuto-001b2.mk6GgC",
+  "manifest_sha256": "6ed9d79228d8743909eae157ee2bad27406af2472fac4d5086738cb6f6a6e547",
+  "unregistered_differences": 2,
+  "diagnosis": "AF_UNIX socket paths over the system's length limit, in three pytest tests on each checkout",
+  "inferred_from_the_harness": {
+   "failed_required_checks": ["regression.outcomes", "regression.required"],
+   "differing_regression_rows": ["pr4.pytest", "pr5.pytest"]
+  }
+ },
+ "corrective_retest": {
+  "id": "RLT-REFUTO-001B2-RETEST-001",
+  "registered": "before its execution, after the original failure was diagnosed",
+  "workspace": "/home/dan/refuto-b2-retest.ofvgWg",
+  "manifest_sha256": "53d1fd4c8698727d75a3bf41ce10cfea7d5eaa60ab374fe86b622e209cfe4f1a",
+  "manifest_entries_verified": 14,
+  "changed": "shorter temporary paths",
+  "unchanged": ["test selection", "locked dependencies", "source status across each retest"],
+  "runs": {
+   "pr4": {"passed": 1177, "skipped": 176, "exit": 0, "seconds": 68.87},
+   "pr5": {"passed": 1177, "skipped": 176, "exit": 0, "seconds": 58.17}
+  },
+  "names": "pr4 and pr5 are two checkouts of the corrected revision 5abbb99, in the places that PR #4 and PR #5 had in 001B1"
+ },
+ "hypotheses": {
+  "H1": {"original_vps_run": "PASS", "adjudicated": "PASS"},
+  "H2": {"original_vps_run": "PASS", "adjudicated": "PASS"},
+  "H3": {"original_vps_run": "PASS", "adjudicated": "PASS"},
+  "H4": {"original_vps_run": "FAIL", "adjudicated": "FAIL"},
+  "H5": {"original_vps_run": "FAIL", "adjudicated": "FAIL as registered in the original run; supported by the combined evidence"},
+  "H6": {"original_vps_run": "not reported separately", "adjudicated": "F-008 and F-010 remain outstanding"}
+ },
+ "hypotheses_note": "H1 to H3 follow from the 140 required PASS, because their checks are all required and the two failed ones belong to H5. H4 and H5 follow from the contract's rules.",
+ "findings": {
+  "F-009": "independently reproduced at 9dc763b; corrected upstream by PR #7 at 5abbb99",
+  "F-015": "OPEN; dedicated independent reproduction pending",
+  "F-014": "open; low severity",
+  "F-008": "outstanding",
+  "F-010": "outstanding",
+  "F-016": "new; defect of our own acceptance harness, not of Refuto"
+ }
+}
