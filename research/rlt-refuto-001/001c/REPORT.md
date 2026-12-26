@@ -27,7 +27,7 @@ Run 1 is kept in [evidence/run-1](evidence/run-1). Its FAIL and one BLOCKED were
 
 ## Resources
 
-Run 2 took 258 s on 2 CPUs: 195 s to fetch the pinned packages and Mathlib modules, 14 s to build the target, and 38 s for the replay command. Peak sampled memory was 2.1 GB, and the disk used was 3.4 GB. The temporary path had 23 characters.
+Run 2 took 258 s on 2 CPUs: 195 s to fetch the pinned packages and Mathlib modules, 14 s to build the target, and 38 s for the replay command. Peak sampled memory was 2.1 GB, and the disk used was 3.4 GB. The temporary path had 19 characters.
 
 ## Time budget
 
