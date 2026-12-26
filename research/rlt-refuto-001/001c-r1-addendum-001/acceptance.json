@@ -1,0 +1,26 @@
+{
+ "schema": "rlt-refuto-001c/acceptance/1", "milestone": "RLT-REFUTO-001C-R1", "recorded_on": "2026-12-26",
+ "decision": "ACCEPTED WITH LIMITED SCOPE", "accepted_by": "Dan Hawkley (thinkthoughts)",
+ "source_of_vps_figures": "reported by the operator; the VPS evidence and logs were not read by the author of this addendum",
+ "pins": {
+  "registration": "aa8ffbbb4dfcf3de29902fc6f2059c3ed0a6f114", "original_candidate": "176f1053b19bd40dbb29838a109f1ddaac66a909",
+  "original_evidence": "2c36ab2e73fb2f5e6e68a96e9a8faf98ffe3cceb", "r1_candidate": "7705dd961886c21bcb93a44640695c77bc35d94b",
+  "r1_manifest_sha256": "d413d0e7bab35e797157dc38ff00c6cf7b89ebd925374678d050087e8e4b5d36",
+  "errata": "d49e1e2b0c82884b5c1b3ab559ac803b8a95a497", "development": "adc7f1241b42e322a6451854ab7e4b4c146bf78a"},
+ "vps_run_r1": {
+  "workspace": "/home/dan/r1cr1.es5FCO", "git": "2.34.1", "counts": {"PASS": 22, "BLOCKED": 1, "FAIL": 0}, "exit": 3, "seconds": 546,
+  "peak_memory_mb": 2059, "disk_used_mb": 3385,
+  "manifest_sha256": "18568769c6d108bad6658a7e7e71305867779861baef996c209f013b8d95028a", "manifest_verified_by_operator": true,
+  "blocked": {"check": "helpers.frozen", "in_this_run": "the clone of Refuto exited 128, so this run shows nothing about the frozen revision",
+   "earlier_runs": "clones succeeded and could not locate 8d6d290"}},
+ "earlier_vps_runs": {
+  "status": "preserved as BLOCKED", "outcome_of_each": {"PASS": 10, "BLOCKED": 2},
+  "original_manifest_sha256": "55e1980715317b10cb7c7337cef39b4c8451b3436ef30bf153f9123a07636c8c",
+  "corrective_retest_manifest_sha256": "14d64e87fca4c893b02b6a78dd6fcb4a26a32125f54d54b1ee91bd0bc203d6d8",
+  "note": "This completes the digest that amendment 002 records as received incomplete; the first 35 digits agree."},
+ "findings": {
+  "missing_helpers_001A": "resolved within the tested scope",
+  "helper_provenance": "BLOCKED: byte identity with Refuto 8d6d290 is unverified",
+  "F-017": "corrected; confirmed on Git 2.34.1",
+  "F-018": "open, our own harness: helpers.frozen reports a failed clone of Refuto in the words meant for an absent revision"}
+}
