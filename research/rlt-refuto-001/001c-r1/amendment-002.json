@@ -1,0 +1,19 @@
+{
+ "schema": "rlt-refuto-001c/amendment/2", "id": "RLT-REFUTO-001C-R1", "amends": "001c/registration.json and 001c/amendment-001.json, both unchanged",
+ "written": "2026-12-26, after two blocked VPS executions of the original candidate",
+ "original": {"registration": "aa8ffbbb4dfcf3de29902fc6f2059c3ed0a6f114", "candidate": "176f1053b19bd40dbb29838a109f1ddaac66a909", "evidence": "2c36ab2e73fb2f5e6e68a96e9a8faf98ffe3cceb"},
+ "blocked_executions": {
+  "source": "reported by the operator; the evidence stays on the VPS and was not read by the author",
+  "outcome_of_each": {"PASS": 10, "BLOCKED": 2}, "status": "preserved as BLOCKED",
+  "original_manifest_sha256": "55e1980715317b10cb7c7337cef39b4c8451b3436ef30bf153f9123a07636c8c",
+  "corrective_retest_manifest_sha256": {"value_as_received": "14d64e87fca4c893b02b6a78dd6fcb4a26a", "complete": false, "note": "35 of 64 digits were received. The full digest is to be supplied."}},
+ "defect": {
+  "id": "F-017", "scope": "our own harness; neither Errata nor openai/math",
+  "summary": "The harness ran `git sparse-checkout set` with directories only, and relied on Git's default cone mode to add the files beside them. Git 2.34.1 on the VPS left out the Lake configuration files.",
+  "attempted_workaround": "a cone-mode wrapper on the VPS; reported as ineffective, and its cause is not established here"},
+ "change": {
+  "sparse_patterns": ["/lean/lakefile.lean", "/lean/lean-toolchain", "/lean/lake-manifest.json", "/lean/patches/", "/lean/OAI/Combinatorics/SecondNeighborhood/"],
+  "how": "Written to .git/info/sparse-checkout with core.sparseCheckoutCone=false, so that no version's default applies.",
+  "preflight": "Before Lake runs, every file that the pinned commit holds at these paths must exist. Missing files are named, and the result is BLOCKED."},
+ "acceptance_criteria": "unchanged. The preflight adds no check of its own to the count, so the developer outcome to compare with stays 22 PASS and 1 BLOCKED (helpers.frozen)."
+}
