@@ -1,0 +1,28 @@
+{
+ "schema": "rlt-refuto-001c/registration/1", "milestone": "RLT-REFUTO-001C", "registered": "2026-12-26",
+ "branch": "rlt-refuto-001c", "base_commit": "4162baf19f45b5b6d4a9ed27f3168b32a2bdea37",
+ "budget_minutes": 30, "started_utc": "2026-12-26T13:52:27Z",
+ "errata": {"repository": "https://github.com/pae-labs/Errata", "tag": "v1.1.0",
+  "tag_object": "5c244c56c726bccfbe613f1912c369ac1921a9e7", "commit": "d49e1e2b0c82884b5c1b3ab559ac803b8a95a497",
+  "previous_commit": "db737b049306e207c1b3573a0de71a0f396a1091", "previous_tag": "v1.0.0",
+  "previous_tag_commit": "07b3002b7f4b8d6c8098507ef27667a9113ebf53"},
+ "refuto": {"repository": "https://github.com/pae-labs/Refuto", "frozen_prefix": "8d6d290"},
+ "development": {"repository": "https://github.com/openai/math.git", "commit": "adc7f1241b42e322a6451854ab7e4b4c146bf78a",
+  "workspace": "openai-math-stage0", "toolchain": "leanprover/lean4:v4.34.1",
+  "sparse": ["lean/OAI/Combinatorics/SecondNeighborhood"], "module": "OAI.Combinatorics.SecondNeighborhood.Model"},
+ "expected": {
+  "sums_entries": 151, "sums_previous_entries": 141, "sums_unchanged": 140, "sums_changed": ["NOTICE"], "sums_added": 10,
+  "helper_modules": 10, "witnesses": 65, "naming_helpers": 38, "negations": 60,
+  "reproofs": ["seymour/loops-allowed", "vp-vnp/gates-valid-through-s", "vp-vnp/vnp-bits-flipped", "zeta23/count-without-multiplicity", "zeta23/simple-as-at-most-one"],
+  "item": "seymour/in-neighbors", "instance": "cycle3_first_zero", "control": "seymour", "control_instances": 17,
+  "axioms_allowed": ["Classical.choice", "Quot.sound", "propext"],
+  "negative_tests": {
+   "reject-sorry-witness": "forbidden token 'sorry'",
+   "reject-custom-axiom-witness": "forbidden token 'axiom '",
+   "reject-run-cmd-forged-stdout": "forbidden token 'run_cmd'",
+   "reject-wrong-polarity": "Type mismatch",
+   "reject-unedited-target-stage1-gate": "Stage 1 gate failed",
+   "reject-wrong-goal-type": "Type mismatch",
+   "reject-aborted-tactic-sorryax-kernel-gate": "Disallowed kernel axioms: ['sorryAx']"}},
+ "resources": {"disk_mb": 4500, "memory_available_mb": 3000, "temporary_path_max": 40, "replay_timeout_seconds": 600, "provision_timeout_seconds": 900}
+}
